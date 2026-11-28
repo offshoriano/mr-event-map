@@ -48,6 +48,54 @@
     ]
   },
   {
+    "id": "breeze-hotelaria-offshore",
+    "titulo": "Hotelaria offshore: cozinha, taifa, saloneiro, governança e mais",
+    "empresa": "Breeze Catering & Ship Chandler",
+    "logo": "",
+    "local": "Offshore",
+    "regime": "Embarcado",
+    "contrato": "A confirmar com a empresa",
+    "area": "Hotelaria",
+    "nivel": "Experiência na função e cursos de embarque",
+    "publicada": "2026-11-28",
+    "inscricoesAte": "2026-12-28",
+    "link": "mailto:recrutamento@breezeservices.com.br?subject=Hotelaria%20offshore%20-%20(coloque%20aqui%20a%20fun%C3%A7%C3%A3o)",
+    "resumo": "A Breeze, empresa de catering e ship chandler, abriu vagas para hotelaria offshore em várias funções: da cozinha à taifa, passando por saloneiro, paioleiro, governança e recepção. Pede experiência na função e os cursos de embarque válidos: CBSP, T-HUET, CPSO e o curso específico de cada cargo. A candidatura é só por e-mail. Mande um currículo para a função certa, com o nome dela no assunto, porque a triagem olha experiência e aderência a cada vaga.",
+    "atividades": [
+      "Comissário nutricionista e nutricionista",
+      "Chefe de cozinha, cozinheiro e ajudante de cozinha",
+      "Padeiro e confeiteiro (turno da noite)",
+      "Saloneiro, taifeiro e paioleiro",
+      "Reparador",
+      "Governança e recepcionista"
+    ],
+    "requisitos": [
+      "Experiência na função",
+      "CBSP, T-HUET e CPSO válidos",
+      "Curso específico da função e demais certificações exigidas",
+      "Currículo só por e-mail para recrutamento@breezeservices.com.br, com a função no assunto"
+    ],
+    "beneficios": [],
+    "pcd": false,
+    "videos": [
+      {
+        "id": "lz5Da9ACjyY",
+        "titulo": "O que é taifeiro e o que é saloneiro",
+        "porque": "Como funciona a hotelaria a bordo e o que cada função faz."
+      },
+      {
+        "id": "31OGhlFoE9Y",
+        "titulo": "Iniciar como taifeiro, banco de talentos e idade para embarcar",
+        "porque": "As dúvidas mais comuns de quem quer começar pela hotelaria."
+      },
+      {
+        "id": "Vn2yBVRC-t0",
+        "titulo": "CBSP, o curso básico para trabalhar embarcado",
+        "porque": "A vaga pede CBSP e T-HUET válidos. Veja como tirar ou renovar."
+      }
+    ]
+  },
+  {
     "id": "tecnogera-tecnico-compressores-offshore-jr-macae",
     "titulo": "Técnico de Manutenção de Compressores Offshore Jr",
     "empresa": "Tecnogera",
