@@ -48,6 +48,55 @@
     ]
   },
   {
+    "id": "tecnogera-tecnico-compressores-offshore-jr-macae",
+    "titulo": "Técnico de Manutenção de Compressores Offshore Jr",
+    "empresa": "Tecnogera",
+    "logo": "",
+    "local": "Macaé, RJ",
+    "regime": "Offshore e em clientes em terra",
+    "contrato": "A confirmar com a empresa",
+    "area": "Mecânica e manutenção",
+    "nivel": "Técnico em elétrica, nível júnior",
+    "publicada": "2026-11-28",
+    "inscricoesAte": "2026-12-28",
+    "link": "https://tecnogera.gupy.io/jobs/12719266",
+    "resumo": "A Tecnogera, que aluga geradores e compressores para a indústria, procura técnico júnior em Macaé para instalar, comissionar e manter compressores de ar, lubrificados e isentos de óleo, em embarcações offshore e em clientes em terra. É vaga de nível júnior, mas pede bastante base: técnico em elétrica, mecânica diesel, comandos elétricos, CLP e instrumentos de medição como megômetro e Hipot. Para quem tem esse perfil, é um caminho para começar a embarcar.",
+    "atividades": [
+      "Comissionar compressores isentos de óleo e lubrificados, tanque diesel, mangotes e vaso de pressão",
+      "Manutenção preditiva, preventiva e corretiva em compressores, secadores e válvulas de segurança",
+      "Ajustar pressão de trabalho e monitorar pressão e vazão para o cliente",
+      "Atender embarcações offshore e clientes em terra",
+      "Preencher relatórios de manutenção, reembolso e ponto"
+    ],
+    "requisitos": [
+      "Ensino médio completo e curso técnico na área de elétrica",
+      "Elétrica e eletrônica intermediária e mecânica diesel intermediária",
+      "Sistemas de aterramento e dimensionamento de grupos geradores",
+      "Programação de CLP e comandos elétricos",
+      "Instrumentos de medição como TTR, megômetro e Hipot",
+      "Noção de proteção e seletividade e instalações em alta tensão"
+    ],
+    "beneficios": [],
+    "pcd": false,
+    "videos": [
+      {
+        "id": "vN0tv-N_fSo",
+        "titulo": "Manutenção offshore, cursos que fazem diferença",
+        "porque": "Os cursos que separam quem embarca de quem fica na fila."
+      },
+      {
+        "id": "-35oTYToV2A",
+        "titulo": "Eletricista marítimo, tudo que você precisa saber",
+        "porque": "A vaga é de técnico de elétrica trabalhando a bordo."
+      },
+      {
+        "id": "Vn2yBVRC-t0",
+        "titulo": "CBSP, o curso básico para trabalhar embarcado",
+        "porque": "Para atender embarcações offshore você vai precisar do CBSP e do T-HUET."
+      }
+    ]
+  },
+  {
     "id": "slb-operador-de-equipamentos-macae",
     "titulo": "Operador de Equipamentos (bombeio offshore)",
     "empresa": "SLB",
