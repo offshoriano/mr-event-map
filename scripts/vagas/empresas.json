@@ -6758,5 +6758,19 @@
   },
   "manter_local": ", (RJ|ES)$",
   "obs": "Inclui Actemium e Omexom; base offshore em Macaé."
+ },
+ {
+  "nome": "Tecnogera",
+  "origem": [
+   "MR"
+  ],
+  "site": "tecnogera.com.br",
+  "ats": {
+   "tipo": "gupy",
+   "cfg": "tecnogera"
+  },
+  "manter_local": "maca[eé]|rio das ostras|campos dos goytacazes|s[aã]o jo[aã]o da barra",
+  "manter_estrito": true,
+  "obs": "Aluguel de geradores, compressores e plataformas elevatórias; só entram as vagas da região de Macaé e as offshore."
  }
 ]

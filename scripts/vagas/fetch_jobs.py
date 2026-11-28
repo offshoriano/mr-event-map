@@ -20,6 +20,8 @@ CADASTRO = Path(__file__).parent / 'empresas.json'
 LOCAL_PADRAO = {}
 # Empresas de vários setores: fica só a vaga cujo local bate com "manter_local" ou cujo título é de óleo e gás
 MANTER_LOCAL = {}
+# Com "manter_estrito": só o local ou um título offshore/embarcado seguram a vaga (empresa com "plataforma elevatória" e afins)
+MANTER_ESTRITO = set()
 
 def carregar_empresas():
     """(tipo, nome, cfg, somente óleo e gás) das empresas com sistema de vagas que sabemos ler."""
@@ -33,6 +35,8 @@ def carregar_empresas():
                 LOCAL_PADRAO[e['nome']] = e['local_padrao']
             if e.get('manter_local'):
                 MANTER_LOCAL[e['nome']] = re.compile(e['manter_local'], re.I)
+                if e.get('manter_estrito'):
+                    MANTER_ESTRITO.add(e['nome'])
     return out
 
 OG = re.compile(r'offshore|embarc|plataforma|fpso|sonda|navio|mar[ií]tim|rebocador|conv[eé]s|m[aá]quinas|'
@@ -425,7 +429,8 @@ def main():
                     i['local'] = LOCAL_PADRAO[nome]
                 if not re.search(r'bra[sz]il|,\s*(rj|sp|es|ba|se|rn|ce|am|mg|pr|sc|rs|pe|al|ma|pa)\b|^BR-|maca[eé]|rio de janeiro|niter[oó]i|vit[oó]ria|santos|remoto|itagua[ií]|aracaju|salvador|mossor[oó]|s[aã]o paulo|angra|campos|serra', arruma_local(i['local']), re.I):
                     continue
-                if nome in MANTER_LOCAL and not (MANTER_LOCAL[nome].search(i['local']) or OG.search(i['titulo'])):
+                titulo_ok = re.search(r'offshore|embarc', i['titulo'], re.I) if nome in MANTER_ESTRITO else OG.search(i['titulo'])
+                if nome in MANTER_LOCAL and not (MANTER_LOCAL[nome].search(i['local']) or titulo_ok):
                     continue
                 area = classifica(i['titulo'])
                 vagas.append(dict(
