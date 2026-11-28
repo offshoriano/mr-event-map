@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-28T16:30:43+00:00",
+ "atualizado": "2026-11-28T18:20:10+00:00",
  "fontes": [
   {
    "empresa": "PRIO",
@@ -193,8 +193,8 @@
   },
   {
    "empresa": "BW Energy",
-   "vagas": 0,
-   "ok": false
+   "vagas": 26,
+   "ok": true
   },
   {
    "empresa": "Mota-Engil",
@@ -309,7 +309,7 @@
   {
    "empresa": "Rystad",
    "vagas": 0,
-   "ok": false
+   "ok": true
   },
   {
    "empresa": "Supergasbras Energia",
@@ -4430,6 +4430,32 @@
    ]
   },
   {
+   "id": "bw-energy-bosun-72225",
+   "titulo": "Bosun",
+   "empresa": "BW Energy",
+   "local": "Rio de Janeiro, RJ",
+   "link": "https://apply.workable.com/bw-energy/j/653DE4D7CF/",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-11-28",
+   "videos": [
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ],
+    [
+     "eHqY18dRP8Q",
+     "As perguntas que mais aparecem na entrevista e como responder."
+    ]
+   ]
+  },
+  {
    "id": "bw-energy-control-room-operator-67176",
    "titulo": "Control Room Operator",
    "empresa": "BW Energy",
@@ -4790,6 +4816,32 @@
     [
      "eHqY18dRP8Q",
      "As perguntas que mais aparecem na entrevista e como responder."
+    ]
+   ]
+  },
+  {
+   "id": "bw-energy-safety-officer-46381",
+   "titulo": "Safety Officer",
+   "empresa": "BW Energy",
+   "local": "Rio de Janeiro, RJ",
+   "link": "https://apply.workable.com/bw-energy/j/830F7E1A12/",
+   "regime": "Onshore",
+   "area": "Segurança",
+   "tema": "seguranca",
+   "banco": false,
+   "vistaEm": "2026-11-28",
+   "videos": [
+    [
+     "VzHXNdUlHVA",
+     "Fala de técnico de segurança, a função desta vaga."
+    ],
+    [
+     "0uMWC3VBm8A",
+     "Fala de técnico de segurança, a função desta vaga."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
     ]
    ]
   },
