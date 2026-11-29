@@ -24,7 +24,7 @@ O governador eleito do Amapá, Dr. Furlan, anunciou a criação de uma Secretari
 
 Segundo o anúncio, a missão da nova secretaria é preparar o estado para aproveitar as oportunidades do petróleo e do gás, cuidando de planejamento, infraestrutura e formação profissional.
 
-{{imagem:/assets/artigos/novembro-2026/print-amapa.jpg|Reportagem sobre a escolha de Rodrigo Vianna para a nova secretaria do Amapá.|Fonte: [Manchete RJ](https://mancheterj.com/secretario-de-macae-e-escolhido-para-comandar-pasta-de-oleo-gas-e-energia-no-amapa/) e [Diário do Amapá](https://www.diariodoamapa.com.br/cadernos/politica/furlan-anuncia-criacao-da-secretaria-de-oleo-gas-e-energia-para-2027-e-apresenta-rodrigo-vianna-como-titular/)}}
+{{imagem:/assets/artigos/novembro-2026/print-amapa.jpg|Manchetes do Diário do Amapá e da Manchete RJ sobre a nova secretaria e a escolha de Rodrigo Vianna.|Fonte: [Diário do Amapá](https://www.diariodoamapa.com.br/cadernos/politica/furlan-anuncia-criacao-da-secretaria-de-oleo-gas-e-energia-para-2027-e-apresenta-rodrigo-vianna-como-titular/) e [Manchete RJ](https://mancheterj.com/secretario-de-macae-e-escolhido-para-comandar-pasta-de-oleo-gas-e-energia-no-amapa/)}}
 
 **O que isso muda para o setor.** A escolha diz muito. Macaé é a cidade que mais entende, no Brasil, o que acontece com um município quando a indústria do petróleo chega: base de apoio, porto, aeroporto, hotel, escola técnica, fornecedor local, trânsito, aluguel caro. Trazer alguém que viveu isso do lado da gestão pública é trazer quem já sabe onde estão os gargalos antes de eles aparecerem.
 
