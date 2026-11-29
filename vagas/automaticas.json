@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-28T18:20:10+00:00",
+ "atualizado": "2026-11-29T18:48:49+00:00",
  "fontes": [
   {
    "empresa": "PRIO",
@@ -8,7 +8,7 @@
   },
   {
    "empresa": "Brava Energia",
-   "vagas": 21,
+   "vagas": 19,
    "ok": true
   },
   {
@@ -68,7 +68,7 @@
   },
   {
    "empresa": "Ferroport",
-   "vagas": 17,
+   "vagas": 20,
    "ok": true
   },
   {
@@ -453,7 +453,7 @@
   },
   {
    "empresa": "Vinci Energies",
-   "vagas": 33,
+   "vagas": 32,
    "ok": true
   },
   {
@@ -5418,58 +5418,6 @@
    ]
   },
   {
-   "id": "brava-energia-engenheiro-a-de-manuten-o-el-trica-pl-64330",
-   "titulo": "Engenheiro (a) de Manutenção Elétrica Pl.",
-   "empresa": "Brava Energia",
-   "local": "Alto do Rodrigues, RN",
-   "link": "https://bravaenergia.gupy.io/jobs/12698288",
-   "regime": "Onshore",
-   "area": "Elétrica e instrumentação",
-   "tema": "eletrica",
-   "banco": false,
-   "vistaEm": "2026-10-22",
-   "videos": [
-    [
-     "-35oTYToV2A",
-     "Fala de eletricista, a função desta vaga."
-    ],
-    [
-     "TSUnVzxiBjU",
-     "Fala de eletricista, a função desta vaga."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
-   "id": "brava-energia-engenheiro-a-de-produ-o-pl-36154",
-   "titulo": "Engenheiro (a) de Produção Pl.",
-   "empresa": "Brava Energia",
-   "local": "Mossoró, RN",
-   "link": "https://bravaenergia.gupy.io/jobs/12748875",
-   "regime": "Onshore",
-   "area": "Operação e produção",
-   "tema": "operacao",
-   "banco": false,
-   "vistaEm": "2026-10-23",
-   "videos": [
-    [
-     "9ZlICqIBUMg",
-     "Fala de engenharia, a função desta vaga."
-    ],
-    [
-     "0uMWC3VBm8A",
-     "Fala de engenharia, a função desta vaga."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
    "id": "brava-energia-engenheiro-a-de-seguran-a-de-processos-s-nior-44551",
    "titulo": "Engenheiro (a) de Segurança de Processos Sênior",
    "empresa": "Brava Energia",
@@ -7498,6 +7446,32 @@
    ]
   },
   {
+   "id": "ferroport-eletricista-i-64851",
+   "titulo": "Eletricista I",
+   "empresa": "Ferroport",
+   "local": "São João da Barra, RJ",
+   "link": "https://ferroport.inhire.com.br/vagas/597cffbf-0b1f-4ae4-80ac-17e34d4ead58",
+   "regime": "Onshore",
+   "area": "Elétrica e instrumentação",
+   "tema": "eletrica",
+   "banco": false,
+   "vistaEm": "2026-11-29",
+   "videos": [
+    [
+     "-35oTYToV2A",
+     "Fala de eletricista, a função desta vaga."
+    ],
+    [
+     "TSUnVzxiBjU",
+     "Fala de eletricista, a função desta vaga."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ]
+   ]
+  },
+  {
    "id": "ferroport-engenheiro-de-manuten-o-el-trica-sr-66119",
    "titulo": "Engenheiro de Manutenção Elétrica Sr",
    "empresa": "Ferroport",
@@ -7546,6 +7520,32 @@
     [
      "sMTU-gjxcLU",
      "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ]
+   ]
+  },
+  {
+   "id": "ferroport-lider-de-turno-14139",
+   "titulo": "Lider de Turno",
+   "empresa": "Ferroport",
+   "local": "São João da Barra, RJ",
+   "link": "https://ferroport.inhire.com.br/vagas/cea2d9a6-5fd2-4ae5-b63c-d263b0114216",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-11-29",
+   "videos": [
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ],
+    [
+     "eHqY18dRP8Q",
+     "As perguntas que mais aparecem na entrevista e como responder."
     ]
    ]
   },
@@ -7716,6 +7716,32 @@
    "tema": "mecanica",
    "banco": false,
    "vistaEm": "2026-10-24",
+   "videos": [
+    [
+     "3yOdA-HnSeg",
+     "Fala de mecânico e manutenção, a função desta vaga."
+    ],
+    [
+     "AFQCQwo_5Kc",
+     "Fala de mecânico e manutenção, a função desta vaga."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ]
+   ]
+  },
+  {
+   "id": "ferroport-t-cnico-de-planejamento-de-manuten-o-mec-nica-iii-23527",
+   "titulo": "Técnico de Planejamento de Manutenção Mecânica III",
+   "empresa": "Ferroport",
+   "local": "São João da Barra, RJ",
+   "link": "https://ferroport.inhire.com.br/vagas/7b4080ec-a8e5-4629-a6db-ccf8cd959371",
+   "regime": "Onshore",
+   "area": "Mecânica e manutenção",
+   "tema": "mecanica",
+   "banco": false,
+   "vistaEm": "2026-11-29",
    "videos": [
     [
      "3yOdA-HnSeg",
@@ -8824,11 +8850,11 @@
    ]
   },
   {
-   "id": "halliburton-landmark-59080",
+   "id": "halliburton-landmark-57194",
    "titulo": "Landmark",
    "empresa": "Halliburton",
    "local": "Rio de Janeiro, RJ",
-   "link": "https://jobs.halliburton.com/job/Rio-de-Janeiro-Brazil-RJ-Data-Management-Consultant-Landmark-RJ-20011-000/1450023000/",
+   "link": "https://jobs.halliburton.com/job/Rio-de-Janeiro-Brazil-RJ-Geology-Consultant-Landmark-RJ-20011-000/1449783200/",
    "regime": "Onshore",
    "area": "Outras",
    "tema": "geral",
@@ -8902,11 +8928,11 @@
    ]
   },
   {
-   "id": "halliburton-landmark-57194",
+   "id": "halliburton-landmark-59080",
    "titulo": "Landmark",
    "empresa": "Halliburton",
    "local": "Rio de Janeiro, RJ",
-   "link": "https://jobs.halliburton.com/job/Rio-de-Janeiro-Brazil-RJ-Geology-Consultant-Landmark-RJ-20011-000/1449783200/",
+   "link": "https://jobs.halliburton.com/job/Rio-de-Janeiro-Brazil-RJ-Data-Management-Consultant-Landmark-RJ-20011-000/1450023000/",
    "regime": "Onshore",
    "area": "Outras",
    "tema": "geral",
@@ -8980,37 +9006,11 @@
    ]
   },
   {
-   "id": "halliburton-operator-asst-ii-cementing-87880",
+   "id": "halliburton-operator-asst-ii-cementing-16508",
    "titulo": "Operator Asst II-Cementing",
    "empresa": "Halliburton",
    "local": "Catu, BA",
-   "link": "https://jobs.halliburton.com/job/Catu-Operator-Asst-II-Cementing-BA-48110-000/1453110400/",
-   "regime": "Onshore",
-   "area": "Operação e produção",
-   "tema": "operacao",
-   "banco": false,
-   "vistaEm": "2026-11-19",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
-   "id": "halliburton-operator-asst-ii-cementing-50288",
-   "titulo": "Operator Asst II-Cementing",
-   "empresa": "Halliburton",
-   "local": "Catu, BA",
-   "link": "https://jobs.halliburton.com/job/Catu-Operator-Asst-II-Cementing-BA-48110-000/1452167700/",
+   "link": "https://jobs.halliburton.com/job/Catu-Operator-Asst-II-Cementing-BA-48110-000/1452170000/",
    "regime": "Onshore",
    "area": "Operação e produção",
    "tema": "operacao",
@@ -9058,11 +9058,11 @@
    ]
   },
   {
-   "id": "halliburton-operator-asst-ii-cementing-16508",
+   "id": "halliburton-operator-asst-ii-cementing-50288",
    "titulo": "Operator Asst II-Cementing",
    "empresa": "Halliburton",
    "local": "Catu, BA",
-   "link": "https://jobs.halliburton.com/job/Catu-Operator-Asst-II-Cementing-BA-48110-000/1452170000/",
+   "link": "https://jobs.halliburton.com/job/Catu-Operator-Asst-II-Cementing-BA-48110-000/1452167700/",
    "regime": "Onshore",
    "area": "Operação e produção",
    "tema": "operacao",
@@ -9089,6 +9089,32 @@
    "empresa": "Halliburton",
    "local": "Catu, BA",
    "link": "https://jobs.halliburton.com/job/Catu-Operator-Asst-II-Cementing-BA-48110-000/1453725000/",
+   "regime": "Onshore",
+   "area": "Operação e produção",
+   "tema": "operacao",
+   "banco": false,
+   "vistaEm": "2026-11-19",
+   "videos": [
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ],
+    [
+     "eHqY18dRP8Q",
+     "As perguntas que mais aparecem na entrevista e como responder."
+    ]
+   ]
+  },
+  {
+   "id": "halliburton-operator-asst-ii-cementing-87880",
+   "titulo": "Operator Asst II-Cementing",
+   "empresa": "Halliburton",
+   "local": "Catu, BA",
+   "link": "https://jobs.halliburton.com/job/Catu-Operator-Asst-II-Cementing-BA-48110-000/1453110400/",
    "regime": "Onshore",
    "area": "Operação e produção",
    "tema": "operacao",
@@ -15116,11 +15142,11 @@
    ]
   },
   {
-   "id": "subsea7-project-operations-manager-30190",
+   "id": "subsea7-project-operations-manager-34347",
    "titulo": "Project Operations Manager",
    "empresa": "Subsea7",
    "local": "Brasil",
-   "link": "https://careers.subsea7.com/job/Houston-Project-Operations-Manager-TX-77001/1378518455/",
+   "link": "https://careers.subsea7.com/job/Houston-Project-Operations-Manager-TX-77001/1378518555/",
    "regime": "Onshore",
    "area": "Outras",
    "tema": "geral",
@@ -15142,11 +15168,11 @@
    ]
   },
   {
-   "id": "subsea7-project-operations-manager-34347",
+   "id": "subsea7-project-operations-manager-30190",
    "titulo": "Project Operations Manager",
    "empresa": "Subsea7",
    "local": "Brasil",
-   "link": "https://careers.subsea7.com/job/Houston-Project-Operations-Manager-TX-77001/1378518555/",
+   "link": "https://careers.subsea7.com/job/Houston-Project-Operations-Manager-TX-77001/1378518455/",
    "regime": "Onshore",
    "area": "Outras",
    "tema": "geral",
@@ -15932,32 +15958,6 @@
    "tema": "geral",
    "banco": false,
    "vistaEm": "2026-11-27",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
-   "id": "vinci-energies-analista-de-meio-ambiente-55110",
-   "titulo": "Analista de Meio Ambiente",
-   "empresa": "Vinci Energies",
-   "local": "Macaé, RJ",
-   "link": "https://vinci-energies.gupy.io/jobs/12625881",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-10-25",
    "videos": [
     [
      "lttRYy_P8T8",
