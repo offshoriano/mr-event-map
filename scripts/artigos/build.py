@@ -8,6 +8,7 @@ O corpo usa uma marcação simples:
     - item de lista / 1. item numerado
     **negrito**, [texto](link), > citação
     Cabeçalho opcional capa_pronta: /caminho.jpg, capa de compartilhamento feita à mão (1200x630), no lugar da gerada
+    Cabeçalho opcional capa_topo: sim, mostra a capa_pronta no topo do artigo
     Cabeçalho opcional foto: /caminho/no/site.jpg ou link, para a imagem de compartilhamento (sem ela usa a capa do 1º vídeo)
     {{video:ID_DO_YOUTUBE|Título do vídeo}}  vídeo do canal que abre no clique
     {{imagem:/caminho.jpg|Legenda|Crédito}}  foto com legenda e crédito da fonte (sempre dê o crédito)
@@ -244,6 +245,8 @@ def pagina_artigo(a, publicados=()):
         f'<a class="card" href="/artigos/{e(x["slug"])}/">' + (f'<img src="{e(x["capa"])}" alt="" width="1200" height="630" loading="lazy">' if x.get('capa') else '')
         + f'<span class="tema">{e(x.get("tema", "Carreira offshore"))}</span><b>{e(x["titulo"])}</b></a>' for x in outros) + '</div></section>') if outros else ''
     atualizado = f" · atualizado em {data_br(a['atualizado'])}" if a.get('atualizado') and a['atualizado'] != a['data'] else ''
+    # capa_topo: sim mostra a capa feita à mão (capa_pronta) logo abaixo do autor, como primeira página
+    topo = f'<figure class="capa-topo"><img src="{e(a["capa_pronta"])}" alt="{e(a["titulo"])}" width="1200" height="630"></figure>' if a.get('capa_topo', '').lower() == 'sim' and a.get('capa_pronta') else ''
     return cabeca(f"{a['titulo']} · MR Group", a['descricao'], url, imagem, extra, noindex=a['rascunho']) + f"""
 <main class="artigo">
 {aviso}
@@ -251,6 +254,7 @@ def pagina_artigo(a, publicados=()):
 <h1>{e(a['titulo'])}</h1>
 <p class="lead">{e(a['descricao'])}</p>
 <div class="autor"><img src="/guia/img/matheus-embarcado.jpg" alt="Matheus Rangel" width="48" height="48"><div><b>Matheus Rangel</b><span>14 anos offshore · {data_br(a['data'])}{atualizado} · {minutos} min de leitura</span></div></div>
+{topo}
 {sumario}
 <article>{corpo}</article>
 <div class="interagir" data-slug="{e(a['slug'])}" data-titulo="{e(a['titulo'])}">
