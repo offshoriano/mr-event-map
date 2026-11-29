@@ -3,12 +3,12 @@ titulo: O que aconteceu no óleo e gás em novembro de 2026 e o que isso muda pa
 descricao: Um estado novo entrando no jogo, duas decisões de investimento bilionárias no Suriname e na Guiana, o plano de US$ 122 bilhões da Petrobras e a produção brasileira acima de 6 milhões de barris por dia. O resumo do mês e a leitura de quem esteve na ADIPEC, na China e em Mossoró.
 slug: oleo-e-gas-novembro-2026
 data: 2026-11-29
-rascunho: sim
+rascunho: não
 tema: Mercado
-foto: /assets/artigos/novembro-2026/adipec-pavilhao.jpg
+foto: /assets/artigos/novembro-2026/china-cimc-selfie.jpg
 capa_pronta: /assets/artigos/novembro-2026/capa-compartilhamento.jpg
 capa_topo: sim
-palavras: notícias óleo e gás novembro 2026, resumo do setor de petróleo, secretaria de óleo gás e energia amapá, rodrigo vianna, petronas fid suriname, sloanea krakawi, exxonmobil longtail fid, plano de negócios petrobras 2027-2031, p-88 albacora yinson, recorde produção anp, adipec 2026, mossoró oil & gas energy 2026
+palavras: brava energia sanhaçu, notícias óleo e gás novembro 2026, resumo do setor de petróleo, secretaria de óleo gás e energia amapá, rodrigo vianna, petronas fid suriname, sloanea krakawi, exxonmobil longtail fid, plano de negócios petrobras 2027-2031, p-88 albacora yinson, recorde produção anp, adipec 2026, mossoró oil & gas energy 2026
 ---
 Novembro foi um daqueles meses em que o setor andou rápido demais para acompanhar só pelo feed.
 
@@ -20,7 +20,7 @@ Juntei aqui o que mais pesou, com a fonte de cada notícia e a leitura que eu fa
 
 ## 1. Amapá cria a Secretaria de Óleo, Gás e Energia
 
-O governador eleito do Amapá, Dr. Furlan, anunciou a criação de uma Secretaria de Óleo, Gás e Energia, que passa a existir na reforma administrativa do governo a partir de 2027. Para comandar a pasta, ele escolheu **Rodrigo Vianna**, que hoje está no governo de Macaé. Rodrigo segue no cargo municipal até dezembro e assume o desafio no Amapá no ano que vem.
+O governador eleito do Amapá, Dr. Furlan, anunciou a criação de uma Secretaria de Óleo, Gás e Energia, que passa a existir na reforma administrativa do governo a partir de 2027. Para comandar a pasta, ele escolheu **Rodrigo Vianna**, hoje secretário de Políticas Energéticas de Macaé. Rodrigo segue no cargo municipal até dezembro e assume o desafio no Amapá no ano que vem.
 
 Segundo o anúncio, a missão da nova secretaria é preparar o estado para aproveitar as oportunidades do petróleo e do gás, cuidando de planejamento, infraestrutura e formação profissional.
 
@@ -87,7 +87,9 @@ Repare também na produção estável em 3,2 milhões a partir de 2028. Para man
 
 A **P-88** é a plataforma que vai revitalizar o campo de Albacora, na Bacia de Campos. A malaia Yinson ficou em primeiro lugar na licitação, com proposta de cerca de US$ 2,3 bilhões, no modelo BOT, em que a empresa constrói, opera por um período e depois transfere a unidade para a Petrobras. A capacidade prevista é de 120 mil barris de óleo por dia.
 
-Em setembro, a Petrobras entrou na fase de negociação comercial com a Yinson para buscar condições melhores sobre o preço oferecido. Até o fechamento deste texto, eu não encontrei confirmação oficial da assinatura do contrato.
+Em setembro, a Petrobras entrou na fase de negociação comercial com a Yinson para buscar condições melhores sobre o preço oferecido. A disputa não terminou tranquila: segundo a Agência iNFRA, empresas que ficaram atrás na licitação questionaram a proposta da Yinson, e fontes da Petrobras afirmaram que o projeto atende ao que foi pedido. A chinesa COOEC, segunda colocada com cerca de US$ 2,84 bilhões, segue mirando o primeiro contrato de FPSO no Brasil.
+
+No mercado, a informação que circula é de que o contrato já foi assinado. Até o fechamento deste texto, porém, eu não encontrei comunicado oficial da Petrobras ou da Yinson confirmando a assinatura. Assim que sair, atualizo aqui.
 
 {{imagem:/assets/artigos/novembro-2026/print-p88.jpg|Cobertura da Agência iNFRA sobre a negociação entre Petrobras e Yinson para a P-88.|Fonte: [Agência iNFRA](https://agenciainfra.com/blog/tag/yinson/) e [Upstream](https://www.upstreamonline.com/rigs-and-vessels/yinson-production-pushes-to-seal-2-3-billion-brazil-fpso-contract/2-1-2057540)}}
 
@@ -115,9 +117,13 @@ Comecei o mês na ADIPEC, em Abu Dhabi, de 2 a 5 de novembro. É uma das maiores
 
 {{imagem:/assets/artigos/novembro-2026/adipec-pavilhao.jpg|No pavilhão principal da ADIPEC, em Abu Dhabi.|Foto: Matheus Rangel / MR Group}}
 
-O que mais chama atenção ali é a escala. Você anda pelos corredores e encontra o Oriente Médio, a Ásia, a Europa e as Américas falando de investimento, gás, descarbonização e eficiência ao mesmo tempo.
+A edição deste ano teve uma marca que não dá para ignorar. O momento de conflito no Oriente Médio pesou, e dava para ver estandes vazios pelos pavilhões, de empresas que preferiram não viajar.
 
-[[O que mais te marcou na ADIPEC? Uma conversa, um tema que dominou os painéis ou algo que você viu e quer trazer para o Brasil]]
+Mesmo assim, foi uma excelente feira. Conversei com empresas dos Emirados, da China, da Índia e de outros países da Ásia, e estive com a comunidade brasileira que vai à ADIPEC justamente para abrir porta lá fora.
+
+Tivemos reunião com a equipe da ApexBrasil em Dubai, com o Felipe Fittipaldi, e conversamos com a Ana Beatriz Fernandes, da InvestSP, sobre uma futura missão brasileira para os Emirados e para a própria ADIPEC. Estivemos também com o Giovanni e o Matheus Soares, da MFX, e com o Felipe Oliveira, da Oil Equipe. Nessa viagem eu estava com o Luiz Gustavo Meirelles, diretor de novos negócios da QLP Group, empresa parceira da MR Group.
+
+{{imagem:/assets/artigos/novembro-2026/adipec-encontro.jpg|Com Ateeq Al Qubaisi, chairman da SDS, e Luiz Gustavo Meirelles, da QLP Group, nos corredores da ADIPEC.|Foto: MR Group}}
 
 {{imagem:/assets/artigos/novembro-2026/adipec-comitiva.jpg|Com a comitiva brasileira na ADIPEC.|Foto: MR Group}}
 
@@ -137,9 +143,13 @@ Fechei o mês em Mossoró, no Rio Grande do Norte, na Mossoró Oil & Gas Energy,
 
 {{imagem:/assets/artigos/novembro-2026/mossoro-arena.jpg|Abertura da Arena Petróleo & Gás na Mossoró Oil & Gas Energy 2026.|Foto: Matheus Rangel / MR Group}}
 
-Depois de Abu Dhabi e da China, Mossoró tem outro ritmo, e é justamente por isso que vale ir. Ali estão as operadoras independentes que assumiram campos maduros em terra, os fornecedores locais e as universidades da região formando gente para a Bacia Potiguar. E a Bacia Potiguar também tem pé na Margem Equatorial: a sonda que perfurou o Morpho, no Amapá, seguiu para lá.
+Depois de Abu Dhabi e da China, Mossoró tem outro ritmo, e é justamente por isso que vale ir. A feira é importante para o Nordeste, mas o peso dela é nacional. Ali estão as operadoras independentes que assumiram campos maduros em terra, os fornecedores locais e as universidades da região formando gente para a Bacia Potiguar.
 
-[[O que mais te marcou em Mossoró? Algum anúncio, painel ou conversa que mostre o momento do onshore]]
+A Brava Energia estava lá com um assunto quente. Em outubro, a empresa comunicou à ANP a presença de gás natural no poço 3-SAN-6D-RN, no campo de Sanhaçu, a 2.230 metros de profundidade. Foi o primeiro poço exploratório em terra da companhia, e a descoberta ainda está em avaliação. Se o volume se confirmar, é mais gás e mais trabalho para a região.
+
+Somando a Brava a operadoras como a PetroReconcavo e a Mandacaru Energia, que também tocam campos no Rio Grande do Norte, o onshore potiguar vive um momento de investimento que pouca gente fora do Nordeste está acompanhando. E a Bacia Potiguar também tem pé na Margem Equatorial: a sonda que perfurou o Morpho, no Amapá, seguiu para lá.
+
+{{imagem:/assets/artigos/novembro-2026/print-brava.jpg|Notícia sobre a descoberta de gás da Brava Energia no campo de Sanhaçu.|Fonte: [Agora RN](https://agorarn.com.br/economia/gas-no-rn-brava-sanhacu/)}}
 
 {{imagem:/assets/artigos/novembro-2026/mossoro-entrevista.jpg|Entrevista para a TV durante a feira, em frente ao estande da Brava Energia.|Foto: MR Group}}
 
