@@ -488,7 +488,11 @@
    "IBP"
   ],
   "site": "oceanica.com.br",
-  "obs": "Sem sistema de vagas legível na última checagem; divulga vagas pelo LinkedIn ou formulário próprio.",
+  "ats": {
+   "tipo": "gupy",
+   "cfg": "sejaoceanica"
+  },
+  "obs": "Vagas no Gupy (sejaoceanica.gupy.io). Bases em Macaé, Rio das Ostras e Niterói.",
   "mapeado_em": "2026-11-01",
   "linkedin": "https://www.linkedin.com/company/oceanica"
  },

@@ -1,5 +1,59 @@
 [
   {
+    "id": "oceanica-auxiliar-rov-trainee",
+    "titulo": "Auxiliar de ROV (Trainee)",
+    "empresa": "Oceânica",
+    "logo": "",
+    "local": "Rio das Ostras, RJ (base) e embarque",
+    "regime": "Base e embarcado",
+    "contrato": "Efetivo (CLT)",
+    "area": "Subsea / ROV",
+    "nivel": "Técnico, porta de entrada",
+    "publicada": "2026-11-30",
+    "destaque": true,
+    "link": "https://sejaoceanica.gupy.io/jobs/12683454",
+    "resumo": "A Oceânica abriu o programa de trainee de ROV, a porta de entrada para quem quer trabalhar com os robôs submarinos que operam no fundo do mar. Você começa ajudando os operadores na manutenção e na operação do ROV e das ferramentas, aprende sob supervisão e vai ganhando base para crescer na função. Não pede experiência offshore. O filtro está no curso técnico industrial completo com CFT válido e no inglês intermediário, que vai ser testado. CBSP, T-HUET e conhecimento de elétrica e eletrônica contam a favor. Precisa morar em Macaé, Rio das Ostras ou perto.",
+    "atividades": [
+      "Auxiliar os operadores na manutenção, operação e conservação do ROV, das ferramentas e dos sistemas ligados a ele",
+      "Fazer, sob supervisão, manutenção de compressores, motores, guinchos hidráulicos e pneumáticos, blocos de manifold e unidades hidráulicas",
+      "Executar pintura e conservação dos sistemas e ferramentas do ROV",
+      "Acompanhar testes e verificar o funcionamento das máquinas",
+      "Seguir o checklist do plano de manutenção e manter o local de trabalho organizado"
+    ],
+    "requisitos": [
+      "Curso técnico industrial completo, com registro no CFT válido",
+      "Inglês intermediário (vai ser testado)",
+      "Morar em Macaé, Rio das Ostras ou proximidades",
+      "Desejável: CBSP e T-HUET",
+      "Desejável: conhecimento em eletrônica e elétrica"
+    ],
+    "beneficios": [
+      "Vale alimentação ou refeição",
+      "Plano de saúde e odontológico",
+      "Seguro de vida",
+      "Gympass",
+      "Curso de inglês"
+    ],
+    "pcd": false,
+    "videos": [
+      {
+        "id": "XlYqMgV9xZ4",
+        "titulo": "Como a Petrobras começou a mapear o fundo do oceano",
+        "porque": "Mostra na prática o que é um ROV e como ele trabalha no fundo do mar."
+      },
+      {
+        "id": "Zi2bo-dNjRY",
+        "titulo": "As portas que o inglês abre no mercado offshore",
+        "porque": "A vaga testa o seu inglês. Vale chegar preparado."
+      },
+      {
+        "id": "L4tLtbXr37A",
+        "titulo": "A prova prática do CBSP e T-HUET",
+        "porque": "São os cursos que a vaga coloca como diferencial."
+      }
+    ]
+  },
+  {
     "id": "halliburton-deep-program-2027",
     "titulo": "DEEP Program Brazil 2027 (programa para recém-formados)",
     "empresa": "Halliburton",
