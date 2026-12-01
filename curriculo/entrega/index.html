@@ -37,6 +37,12 @@ ul{margin:8px 0 0 20px}
 footer{text-align:center;font-size:12px;color:var(--muted);padding:24px;border-top:1px solid var(--border)}
 footer a{color:inherit}
 a{color:var(--gold-l)}
+.passos{margin:8px 0 0 20px}.passos li{margin-bottom:6px}
+.videos{display:grid;gap:12px;margin-top:12px}
+.video{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--border);border-radius:3px;padding:10px;text-decoration:none}
+.video img{width:160px;height:90px;object-fit:cover;border-radius:2px;flex:none}
+.video span{font-size:14px;line-height:1.5;color:var(--muted2)}.video b{display:block;color:var(--white);font-size:15px;margin-bottom:4px}
+@media(max-width:520px){.video img{width:120px;height:68px}}
 @media(max-width:520px){.notas{grid-template-columns:1fr 1fr}.nota b{font-size:42px}}
 </style>
 </head>
@@ -58,7 +64,7 @@ fetch('/api/curriculo.php', {method:'POST', headers:{'Content-Type':'application
         <p style="margin-top:12px">Precisa de ajuda? <a href="/contato/">Fale com a gente</a>.</p>`;
       return;
     }
-    const li = d.linkedin || {};
+    const li = d.linkedin || {}, cons = d.consultoria || {};
     const exp = new Date(d.expira).toLocaleDateString('pt-BR');
     app.innerHTML = `<div class="eyebrow">Currículo Sob Medida</div>
       <h1>${esc(d.nome)}, o seu currículo está pronto</h1>
@@ -74,6 +80,10 @@ fetch('/api/curriculo.php', {method:'POST', headers:{'Content-Type':'application
       <div class="rot">Sobre</div><div class="caixa" id="li-s">${esc(li.sobre)}</div><button class="copiar" data-c="li-s">Copiar</button>
       <div class="rot">Competências para adicionar</div><div class="caixa" id="li-c">${esc((li.competencias || []).join('\n'))}</div><button class="copiar" data-c="li-c">Copiar</button>
       ${(d.faltando || []).length ? `<h2>O que ainda falta para esta vaga</h2><p>Isso a gente não coloca no currículo, porque você ainda não tem. Mas é o caminho para ficar mais forte na próxima.</p><ul>${d.faltando.map(f => `<li>${esc(f)}</li>`).join('')}</ul>` : ''}
+      ${cons.funcao ? `<h2>O que essa função faz</h2><p>${esc(cons.funcao)}</p>` : ''}
+      ${(cons.antes_de_enviar || []).length ? `<h2>Antes de se candidatar</h2><ol class="passos">${cons.antes_de_enviar.map(x => `<li>${esc(x)}</li>`).join('')}</ol>` : ''}
+      ${(cons.entrevista || []).length ? `<h2>Para a entrevista</h2><ul>${cons.entrevista.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
+      ${(d.videos || []).length ? `<h2>Assista antes de mandar o currículo</h2><p>Escolhi estes vídeos do canal Carreira Offshore pensando nesta vaga.</p><div class="videos">${d.videos.map(v => `<a class="video" href="https://www.youtube.com/watch?v=${encodeURIComponent(v.id)}" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/${encodeURIComponent(v.id)}/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><span><b>${esc(v.titulo)}</b>${v.porque ? esc(v.porque) : ''}</span></a>`).join('')}</div>` : ''}
       <div class="dica"><p><strong style="color:var(--white)">Na hora de enviar:</strong> se for por e-mail, coloque o nome da vaga no assunto e a carta no corpo da mensagem. E-mail sem assunto e sem texto vai para o fim da fila.</p></div>
       <h2>Próximos passos</h2>
       <p>Veja as <a href="/vagas/">vagas abertas hoje</a> e leia <a href="/artigos/curriculo-alinhado-vaga-offshore/">como deixar o currículo alinhado à vaga</a>. Para outra vaga, faça um <a href="/curriculo/">novo Currículo Sob Medida</a>.</p>`;
