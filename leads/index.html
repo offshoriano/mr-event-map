@@ -556,6 +556,10 @@ function editorCurriculo(p){
     ${campo('linkedin.sobre', 'LinkedIn: sobre', esc(r.linkedin.sobre), 120)}
     ${campo('linkedin.competencias', 'LinkedIn: competências (uma por linha)', L(r.linkedin.competencias))}
     ${campo('faltando', 'O que ainda falta para a vaga (um por linha)', L(r.faltando))}
+    ${campo('consultoria.funcao', 'Consultoria: o que a função faz', esc((r.consultoria || {}).funcao), 100)}
+    ${campo('consultoria.antes', 'Consultoria: antes de enviar (um por linha)', L((r.consultoria || {}).antes_de_enviar), 100)}
+    ${campo('consultoria.entrevista', 'Consultoria: para a entrevista (um por linha)', L((r.consultoria || {}).entrevista), 100)}
+    ${(r.videos || []).length ? `<p class="note" style="margin:0 0 12px">Vídeos indicados ao cliente: ${r.videos.map(x => esc(x.titulo)).join(' · ')}</p>` : ''}
     <div class="vg-acts"><button class="btn ghost" data-salvar="${esc(id)}" type="button">Salvar revisão</button>
       <button class="btn ghost" data-refazer="${esc(id)}" type="button">Gerar outra versão</button>
       <button class="btn" data-aprovar="${esc(id)}" type="button">${p.situacao === 'entregue' ? 'Salvar e reenviar' : 'Aprovar e entregar'}</button></div></div>`;
@@ -571,7 +575,9 @@ function lerEditor(id){
     experiencias:[...Array(n).keys()].map(i => ({periodo:v(`exp.${i}.periodo`), empresa:v(`exp.${i}.empresa`), local:v(`exp.${i}.local`), posicao:v(`exp.${i}.posicao`), atividades:v(`exp.${i}.atividades`)})),
     qualificacoes:linhas('qualificacoes'), outras:linhas('outras'), carta:v('carta'),
     linkedin:{titulo:v('linkedin.titulo'), sobre:v('linkedin.sobre'), competencias:linhas('linkedin.competencias')},
-    nota_antes:antes.nota_antes ?? null, nota_depois:antes.nota_depois ?? null, faltando:linhas('faltando'), avisos_revisao:antes.avisos_revisao || []
+    nota_antes:antes.nota_antes ?? null, nota_depois:antes.nota_depois ?? null, faltando:linhas('faltando'),
+    consultoria:{funcao:v('consultoria.funcao'), antes_de_enviar:linhas('consultoria.antes'), entrevista:linhas('consultoria.entrevista')},
+    videos:antes.videos || [], avisos_revisao:antes.avisos_revisao || []
   };
 }
 

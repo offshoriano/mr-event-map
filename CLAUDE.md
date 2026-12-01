@@ -38,7 +38,7 @@ Matheus não programa. Explique em português simples, sem jargão, e diga o que
 - Todo e-mail do site sai de **administracao@mrgroup.com.br** (constante `EMAIL_SITE`). É a única caixa criada na Hostinger.
 - Os avisos internos vão para **matheus.rangel@mrgroup.com.br** (com "th"). É também o contato público.
 - Resend: domínio mrgroup.com.br verificado. Stripe: conta MR AGENCY LTDA em produção desde 28/10/2026, com o Currículo Sob Medida à venda. Produtos com `lookup_key` `curriculo` (R$ 97) e `diagnostico` (R$ 147); o painel cria os produtos sozinho quando recebe uma chave nova. Nada fica à venda até ser marcado na aba Pagamentos.
-- Gerador de currículo: modelo `claude-opus-5-5`, saída em JSON estruturado, chamada direta por curl (a hospedagem não instala bibliotecas). Todo currículo passa por revisão humana no painel antes da entrega.
+- Gerador de currículo: modelo `claude-opus-5-5`, saída em JSON estruturado, chamada direta por curl (a hospedagem não instala bibliotecas). Todo currículo passa por revisão humana no painel antes da entrega. Além do currículo, gera a consultoria da página do cliente (o que a função faz, antes de se candidatar, entrevista) e indica de 2 a 4 vídeos do canal escolhidos de `scripts/vagas/canal.json` (ids conferidos no servidor).
 
 ## Decisões já tomadas
 

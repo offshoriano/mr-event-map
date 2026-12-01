@@ -28,6 +28,8 @@ function esquemaCurriculo() {
         'nota_antes' => ['type' => 'integer'],
         'nota_depois' => ['type' => 'integer'],
         'faltando' => $lista,
+        'consultoria' => $obj(['funcao' => $txt, 'antes_de_enviar' => $lista, 'entrevista' => $lista]),
+        'videos' => ['type' => 'array', 'items' => $obj(['id' => $txt, 'porque' => $txt])],
         'avisos_revisao' => $lista,
     ]);
 }
@@ -46,7 +48,9 @@ function promptSistema() {
         . "- \"nota_antes\" e \"nota_depois\" vão de 0 a 100 e medem o quanto o currículo combina com a vaga, com honestidade: a nota depois só sobe pelo que foi reescrito, não pelo que a pessoa não tem.\n"
         . "- \"avisos_revisao\" é só para o revisor: dados inconsistentes, datas que se sobrepõem, curso sem validade, vaga que exige experiência que a pessoa não tem, texto da vaga incompleto. Lista vazia se não houver nada.\n"
         . "- \"carta\" é a carta de apresentação para o corpo do e-mail ou o campo de mensagem da candidatura: até 150 palavras, cita a vaga e a empresa, sem bajulação.\n"
-        . "- \"linkedin\": título de até 220 caracteres, \"sobre\" de até 1.500 caracteres e de 5 a 10 competências que recrutador do setor pesquisa.\n\n"
+        . "- \"linkedin\": título de até 220 caracteres, \"sobre\" de até 1.500 caracteres e de 5 a 10 competências que recrutador do setor pesquisa.\n"
+        . "- \"consultoria\" é a orientação que o Matheus daria pessoalmente a este candidato, falando com ele por \"você\", direto e sem enrolação. \"funcao\": de 3 a 5 frases explicando o que essa função faz no dia a dia, onde trabalha (base, embarcado, escala) e o que a empresa espera de quem entra, com base no anúncio. \"antes_de_enviar\": de 3 a 6 ações práticas e específicas para este candidato antes de se candidatar (ex.: conferir a validade do CFT, revisar o inglês porque será testado, ajustar o LinkedIn). \"entrevista\": de 3 a 5 pontos que provavelmente serão cobrados na seleção desta vaga e como se preparar para cada um. Nada de promessa de aprovação.\n"
+        . "- \"videos\": escolha de 2 a 4 vídeos do canal Carreira Offshore que mais ajudam este candidato a entender a função e se preparar para esta vaga. Use SOMENTE ids da lista de vídeos enviada na mensagem, copiados exatamente. \"porque\" é uma frase curta dizendo o que a pessoa ganha assistindo.\n\n"
         . "=== REGRAS DO CURRÍCULO (método do Matheus Rangel) ===\n\n" . $regras;
 }
 
@@ -63,9 +67,29 @@ function conteudoPedido($arquivos, $vaga, $extras) {
             $c[] = ['type' => 'text', 'text' => "=== $rotulo ===\n" . textoDocx($caminho)];
         }
     }
+    $cat = implode("\n", array_map(fn($v) => $v['id'] . ' | ' . $v['t'], catalogoVideos()));
+    if ($cat !== '') $c[] = ['type' => 'text', 'text' => "=== VÍDEOS DO CANAL CARREIRA OFFSHORE (id | título) ===\n" . $cat];
     $c[] = ['type' => 'text', 'text' => "=== ANÚNCIO DA VAGA ===\n" . $vaga . "\n\n=== INFORMAÇÕES DO PEDIDO ===\n" . $extras
         . "\n\nReescreva o currículo para esta vaga seguindo as regras, e preencha todos os campos do formato pedido."];
     return $c;
+}
+// Vídeos longos do canal (sem shorts e lives), para o gerador indicar os que ajudam na vaga
+function catalogoVideos() {
+    static $cat = null;
+    if ($cat === null) {
+        $todos = json_decode((string)@file_get_contents(__DIR__ . '/../scripts/vagas/canal.json'), true) ?: [];
+        $cat = array_values(array_filter($todos, fn($v) => ($v['tipo'] ?? '') === 'videos' && !empty($v['id'])));
+    }
+    return $cat;
+}
+// Mantém só vídeos que existem no canal, com o título oficial, no máximo 4
+function videosValidos($lista) {
+    $titulos = array_column(catalogoVideos(), 't', 'id'); $ok = [];
+    foreach ((array)$lista as $v) {
+        $id = (string)($v['id'] ?? '');
+        if (isset($titulos[$id]) && !isset($ok[$id])) $ok[$id] = ['id' => $id, 'titulo' => $titulos[$id], 'porque' => (string)($v['porque'] ?? '')];
+    }
+    return array_slice(array_values($ok), 0, 4);
 }
 function textoDocx($caminho) {
     $z = new ZipArchive();
@@ -81,7 +105,7 @@ function gerarCurriculo($arquivos, $vaga, $extras) {
     if ($chave === '') return ['ok' => false, 'erro' => 'Chave da Anthropic não configurada no painel'];
     $corpo = [
         'model' => CLAUDE_MODELO,
-        'max_tokens' => 16000,
+        'max_tokens' => 20000,
         'system' => promptSistema(),
         'output_config' => ['effort' => 'high', 'format' => ['type' => 'json_schema', 'schema' => esquemaCurriculo()]],
         // Se o filtro de segurança recusar por engano, a própria API refaz o pedido no modelo recomendado
@@ -102,5 +126,6 @@ function gerarCurriculo($arquivos, $vaga, $extras) {
     foreach ($d['content'] ?? [] as $b) if (($b['type'] ?? '') === 'text') $texto .= $b['text'];
     $res = json_decode($texto, true);
     if (!is_array($res) || empty($res['objetivo'])) return ['ok' => false, 'erro' => 'Resposta fora do formato esperado'];
+    $res['videos'] = videosValidos($res['videos'] ?? []);
     return ['ok' => true, 'resultado' => $res, 'uso' => ['modelo' => $d['model'] ?? CLAUDE_MODELO, 'entrada' => $d['usage']['input_tokens'] ?? 0, 'saida' => $d['usage']['output_tokens'] ?? 0]];
 }

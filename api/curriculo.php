@@ -106,7 +106,7 @@ if ($action === 'entrega') {
     $r = resultadoPedido($p['id']) ?: [];
     out(200, ['pronto' => true, 'nome' => explode(' ', trim($p['nome']))[0], 'objetivo' => $r['objetivo'] ?? '', 'carta' => $r['carta'] ?? '',
         'linkedin' => $r['linkedin'] ?? [], 'nota_antes' => $r['nota_antes'] ?? null, 'nota_depois' => $r['nota_depois'] ?? null,
-        'faltando' => $r['faltando'] ?? [], 'expira' => date('c', strtotime($p['entregue_em']) + 30 * 86400)]);
+        'faltando' => $r['faltando'] ?? [], 'consultoria' => $r['consultoria'] ?? null, 'videos' => $r['videos'] ?? [], 'expira' => date('c', strtotime($p['entregue_em']) + 30 * 86400)]);
 }
 
 auth($in);
