@@ -1,5 +1,58 @@
 [
   {
+    "id": "engeman-80-vagas-macae",
+    "titulo": "Mais de 80 vagas em Macaé, onshore e offshore",
+    "empresa": "Engeman",
+    "logo": "",
+    "local": "Macaé, RJ",
+    "regime": "Onshore e embarcado",
+    "contrato": "CLT",
+    "area": "Manutenção, operação, marítimo e SMS",
+    "nivel": "Do primeiro emprego ao supervisor",
+    "publicada": "2026-12-03",
+    "destaque": true,
+    "link": "https://talentosengeman.rhgestor.com.br/vagas/",
+    "resumo": "A Engeman abriu mais de 80 vagas em Macaé para os contratos de óleo e gás, em terra e embarcado. A lista vai de quem está começando (jovem aprendiz, estágio em engenharia, auxiliares) até supervisor N3 e gerente de plataforma. O grosso está em manutenção: mecânica, elétrica, instrumentação, refrigeração, caldeiraria, solda e pintura, muitas como escalador. Também tem marinharia, movimentação de cargas, operação, SMS e banco de talentos PcD. Veja abaixo a lista por área e se candidate no portal da Engeman, escolhendo a função que bate com o seu currículo e os seus cursos.",
+    "atividades": [
+      "Mecânica: Técnico Mecânico (N1, Sênior, Operador, Torneiro), Técnico Mecânico Escalador N1 e N3, Técnico Mecânico de Guindaste, Supervisor de Mecânica Escalador N3, Supervisor de Manutenção e Técnico Mecânico Sênior de Válvulas, Técnico e Auxiliar de Manutenção",
+      "Elétrica: Técnico de Elétrica e Eletricista Escalador N1 e Pleno, Supervisor de Elétrica Escalador N3",
+      "Instrumentação: Técnico de Instrumentação (N1, Escalador N1, Pleno Escalador, Sênior, Sênior Tubista), Supervisor de Instrumentação e Supervisor de Instrumentação Escalador N3",
+      "Refrigeração: Técnico de Refrigeração e Técnico de Refrigeração Sênior, Técnico Mecânico de Refrigeração, Mecânico de Refrigeração",
+      "Caldeiraria, solda e integridade: Soldador (Júnior, Industrial, Caldeireiro, Escalador N1, Escalador N1 Sênior), Caldeireiro (Onshore, N1 Sênior, Escalador N1), Supervisor de Integridade e de Integridade N3, Supervisor Escalador N3, Supervisor de Qualidade, Auxiliar de Inspeção",
+      "Pintura e andaime: Pintor (Industrial, Onshore, Hidrojatista, Escalador N1 e N2), Auxiliar de Pintura, Supervisor de Pintura N3, Operador de Lava Jato, Montador de Andaime (Júnior e experiente), Líder de Andaime",
+      "Marinharia e movimentação de cargas: Marinheiro de Convés, Operador de Convés, Mestre de Cabotagem, Ballast Control Operator (BCO e BCO Jr), Operador de Guindaste e Guindasteiro Offshore, Auxiliar de Movimentação de Cargas, Auxiliar de Plataforma, Supervisor de Movimentação de Cargas",
+      "Operação e planejamento: Gerente de Plataforma, Operador de Produção, Técnico de Planejamento (onshore e offshore), Delineador Sênior, Almoxarife (onshore e offshore), Auxiliar de Almoxarifado, Auxiliar Técnico",
+      "SMS e saúde: Técnico de Segurança do Trabalho, Técnico de QSMS, Técnico de Enfermagem Offshore",
+      "Administrativo e primeiro emprego: Coordenador de Contratos, Assistente Administrativo, Assistente de Conformidade, Zelador, Estagiário de Engenharia, Jovem Aprendiz, Aprendiz Auxiliar de Produção",
+      "Banco de talentos PcD"
+    ],
+    "requisitos": [
+      "Os requisitos mudam de função para função: confira cada vaga no portal antes de se candidatar",
+      "Para as vagas embarcadas, a empresa costuma pedir CBSP, T-HUET e os cursos da função em dia",
+      "Vagas de escalador pedem certificação de acesso por corda no nível indicado (N1, N2 ou N3)",
+      "Morar em Macaé ou região facilita, porque o local de todas as vagas é Macaé, RJ"
+    ],
+    "beneficios": [],
+    "pcd": true,
+    "videos": [
+      {
+        "id": "TSUnVzxiBjU",
+        "titulo": "3 empresas para trabalhar na área de elétrica e mecânica",
+        "porque": "A maior parte das vagas da Engeman está em manutenção elétrica e mecânica."
+      },
+      {
+        "id": "sMTU-gjxcLU",
+        "titulo": "Como alinhar meu currículo para uma vaga offshore",
+        "porque": "Com tantas funções abertas, o currículo precisa mirar uma só."
+      },
+      {
+        "id": "4s5EvDOWr9s",
+        "titulo": "Como aumentar sua chance de conquistar seu primeiro embarque",
+        "porque": "Para quem vai tentar as vagas de auxiliar, aprendiz e estágio."
+      }
+    ]
+  },
+  {
     "id": "oceanica-auxiliar-rov-trainee",
     "titulo": "Auxiliar de ROV (Trainee)",
     "empresa": "Oceânica",
