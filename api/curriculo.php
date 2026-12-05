@@ -71,27 +71,39 @@ if ($action === 'add') {
 }
 
 if ($action === 'aberto') {
-    out(200, ['aberto' => in_array('curriculo', stripeCfg()['abertos'] ?? [], true) && !empty(curriculoCfg()['chave'])]);
+    $ab = stripeCfg()['abertos'] ?? []; $ok = !empty(curriculoCfg()['chave']);
+    out(200, ['aberto' => $ok && in_array('curriculo', $ab, true),
+        'abertos' => ['curriculo' => $ok && in_array('curriculo', $ab, true), 'linkedin' => $ok && in_array('linkedin', $ab, true), 'combo' => $ok && in_array('combo', $ab, true)]]);
 }
 
 // Dados do pedido vindos do formulário (cliente ou painel)
 function dadosPedido($in, $origem) {
     $vaga = mb_substr(trim(strip_tags((string)($in['vaga'] ?? ''))), 0, 20000);
     return ['nome' => clean($in['nome'] ?? '', 120), 'email' => clean($in['email'] ?? '', 160), 'whats' => clean($in['whats'] ?? '', 40),
-        'experiencia' => ($in['experiencia'] ?? '') === 'sim' ? 'sim' : 'nao', 'vaga' => $vaga, 'obs' => clean($in['obs'] ?? '', 1000), 'origem' => $origem];
+        'experiencia' => ($in['experiencia'] ?? '') === 'sim' ? 'sim' : 'nao', 'vaga' => $vaga, 'obs' => clean($in['obs'] ?? '', 1000), 'origem' => $origem,
+        'produto' => in_array($in['produto'] ?? '', ['linkedin', 'combo'], true) ? $in['produto'] : 'curriculo', 'area' => clean($in['area'] ?? '', 160),
+        'checklist' => checklistLinkedin($in)];
+}
+// Respostas sobre o que não aparece no PDF do LinkedIn (foto, banner, aberto a trabalho, URL)
+function checklistLinkedin($in) {
+    $r = fn($k) => ['sim' => 'sim', 'nao' => 'não', 'naosei' => 'não sei'][$in[$k] ?? ''] ?? '';
+    $l = array_filter(['Tem foto de rosto' => $r('foto'), 'Tem banner ligado à área' => $r('banner'), 'Aberto a trabalho para recrutadores' => $r('aberto'), 'URL personalizada' => $r('url')]);
+    return $l ? 'Respostas sobre o perfil: ' . implode('; ', array_map(fn($k, $v) => "$k: $v", array_keys($l), $l)) : '';
 }
 
 if ($action === 'pedido') {
     if (!empty($in['site'])) out(200, ['ok' => true]);
     limitar('curriculo-pedido', 6);
-    $d = dadosPedido($in, 'site');
+    $d = dadosPedido($in, 'site'); $prod = $d['produto'];
     if ($d['nome'] === '' || !filter_var($d['email'], FILTER_VALIDATE_EMAIL)) out(422, ['error' => 'Preencha nome e e-mail válido']);
-    if (mb_strlen($d['vaga']) < 120) out(422, ['error' => 'Cole o texto completo da vaga (atividades e requisitos), não só o link']);
-    if (($in['aceite'] ?? '') !== 'sim') out(422, ['error' => 'Marque que você concorda com o uso dos seus dados para fazer o currículo']);
-    if (!in_array('curriculo', stripeCfg()['abertos'] ?? [], true)) out(404, ['error' => 'As vendas ainda não abriram']);
-    [$ok, $p] = criarPedido($d, 'aguardando_pagamento');
+    if ($prod !== 'linkedin' && mb_strlen($d['vaga']) < 120) out(422, ['error' => 'Cole o texto completo da vaga (atividades e requisitos), não só o link']);
+    if ($prod !== 'curriculo' && mb_strlen($d['area']) < 3) out(422, ['error' => 'Diga a área ou função que você quer no setor']);
+    if (($in['aceite'] ?? '') !== 'sim') out(422, ['error' => 'Marque que você concorda com o uso dos seus dados']);
+    if (!in_array($prod, stripeCfg()['abertos'] ?? [], true)) out(404, ['error' => 'As vendas ainda não abriram']);
+    $obrig = ['curriculo' => ['cv' => true, 'linkedin' => false], 'linkedin' => ['linkedin' => true, 'cv' => false], 'combo' => ['cv' => true, 'linkedin' => true]][$prod];
+    [$ok, $p] = criarPedido($d, 'aguardando_pagamento', $obrig);
     if (!$ok) out(422, ['error' => $p]);
-    $c = abrirCheckout('curriculo', $d['email'], $p['id']);
+    $c = abrirCheckout($prod, $d['email'], $p['id']);
     if (!$c[0]) { apagarPedido($p['id']); out(502, ['error' => 'Não foi possível abrir o pagamento agora. Tente de novo em instantes.']); }
     atualizarPedido($p['id'], ['sessao' => $c[2]]);
     out(200, ['url' => $c[1]]);
@@ -104,7 +116,8 @@ if ($action === 'entrega') {
     if ($p['situacao'] === 'arquivado') out(410, ['error' => 'Este link expirou e os arquivos foram apagados depois de 30 dias']);
     if ($p['situacao'] !== 'entregue') out(202, ['pronto' => false]);
     $r = resultadoPedido($p['id']) ?: [];
-    out(200, ['pronto' => true, 'nome' => explode(' ', trim($p['nome']))[0], 'objetivo' => $r['objetivo'] ?? '', 'carta' => $r['carta'] ?? '',
+    out(200, ['pronto' => true, 'produto' => produtoPedido($p), 'area' => $p['area'] ?? '', 'perfil' => linkedinPedido($p['id']),
+        'tem_curriculo' => (bool)resultadoPedido($p['id']), 'nome' => explode(' ', trim($p['nome']))[0], 'objetivo' => $r['objetivo'] ?? '', 'carta' => $r['carta'] ?? '',
         'linkedin' => $r['linkedin'] ?? [], 'nota_antes' => $r['nota_antes'] ?? null, 'nota_depois' => $r['nota_depois'] ?? null,
         'faltando' => $r['faltando'] ?? [], 'consultoria' => $r['consultoria'] ?? null, 'videos' => $r['videos'] ?? [], 'expira' => date('c', strtotime($p['entregue_em']) + 30 * 86400)]);
 }
@@ -163,6 +176,8 @@ if ($action === 'pedidos') {
     $cfg = curriculoCfg();
     $lista = array_map(function ($p) {
         $p['resultado'] = in_array($p['situacao'], ['revisar', 'entregue'], true) ? resultadoPedido($p['id']) : null;
+        $p['perfil'] = in_array($p['situacao'], ['revisar', 'entregue'], true) ? linkedinPedido($p['id']) : null;
+        $p['produto'] = produtoPedido($p);
         $p['link'] = 'https://mrgroup.com.br/curriculo/entrega/?t=' . $p['token'];
         unset($p['token']);
         return $p;
@@ -173,8 +188,10 @@ if ($action === 'pedidos') {
 if ($action === 'teste') {
     $d = dadosPedido($in, 'painel');
     if ($d['nome'] === '') $d['nome'] = 'Teste';
-    if (mb_strlen($d['vaga']) < 80) out(422, ['error' => 'Cole o texto da vaga']);
-    [$ok, $p] = criarPedido($d, 'na_fila');
+    if ($d['produto'] !== 'linkedin' && mb_strlen($d['vaga']) < 80) out(422, ['error' => 'Cole o texto da vaga']);
+    if ($d['produto'] !== 'curriculo' && mb_strlen($d['area']) < 3) out(422, ['error' => 'Diga a área de carreira']);
+    $obrig = ['curriculo' => ['cv' => true, 'linkedin' => false], 'linkedin' => ['linkedin' => true, 'cv' => false], 'combo' => ['cv' => true, 'linkedin' => true]][$d['produto']];
+    [$ok, $p] = criarPedido($d, 'na_fila', $obrig);
     if (!$ok) out(422, ['error' => $p]);
     responderEContinuar(['ok' => true, 'id' => $p['id']], fn() => processarPedido($p['id']));
 }
@@ -190,15 +207,22 @@ if ($action === 'gerar') {
 }
 
 if ($action === 'salvar') {
-    $r = $in['resultado'] ?? null;
-    if (!is_array($r) || empty($r['objetivo'])) out(422, ['error' => 'Revisão inválida']);
-    $ok = writeJson(pastaPedido($id) . '/resultado.json', $r);
-    if ($ok) { docxCurriculo($r, pastaPedido($id) . '/curriculo.docx'); pdfCurriculo($r, pastaPedido($id) . '/curriculo.pdf'); }
+    $r = $in['resultado'] ?? null; $li = $in['perfil'] ?? null; $ok = true;
+    if (!is_array($r) && !is_array($li)) out(422, ['error' => 'Revisão inválida']);
+    if (is_array($r)) {
+        if (empty($r['objetivo'])) out(422, ['error' => 'Revisão inválida']);
+        $ok = writeJson(pastaPedido($id) . '/resultado.json', $r);
+        if ($ok) { docxCurriculo($r, pastaPedido($id) . '/curriculo.docx'); pdfCurriculo($r, pastaPedido($id) . '/curriculo.pdf'); }
+    }
+    if (is_array($li)) {
+        if (empty($li['titulo'])) out(422, ['error' => 'O título do LinkedIn não pode ficar vazio']);
+        $ok = $ok && writeJson(pastaPedido($id) . '/linkedin.json', $li);
+    }
     out($ok ? 200 : 500, ['ok' => (bool)$ok]);
 }
 
 if ($action === 'aprovar') {
-    if (!in_array($p['situacao'], ['revisar', 'entregue'], true)) out(409, ['error' => 'Só dá para aprovar um currículo gerado']);
+    if (!in_array($p['situacao'], ['revisar', 'entregue'], true)) out(409, ['error' => 'Só dá para aprovar um pedido gerado']);
     [$ok, $res] = entregarPedido($id);
     out($ok ? 200 : 500, $ok ? ['ok' => true] + $res : ['error' => $res]);
 }

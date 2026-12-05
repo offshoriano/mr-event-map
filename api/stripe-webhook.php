@@ -32,9 +32,9 @@ if (strpos($tipo, 'checkout.session.') === 0) {
     }
 }
 
-// Currículo pago: o pedido entra na fila e é gerado logo depois de responder à Stripe
+// Currículo, LinkedIn ou combo pago: o pedido entra na fila e é gerado logo depois de responder à Stripe
 if (in_array($tipo, ['checkout.session.completed', 'checkout.session.async_payment_succeeded'], true)
-    && ($o['metadata']['produto'] ?? '') === 'curriculo' && ($o['payment_status'] ?? '') === 'paid') {
+    && in_array($o['metadata']['produto'] ?? '', ['curriculo', 'linkedin', 'combo'], true) && ($o['payment_status'] ?? '') === 'paid') {
     require_once __DIR__ . '/_pedidos.php';
     $ped = pedido((string)($o['metadata']['ref'] ?? ''));
     if ($ped && $ped['situacao'] === 'aguardando_pagamento') {

@@ -21,18 +21,22 @@ function atualizarPedido($id, $campos) {
     });
 }
 function resultadoPedido($id) { return readJson(pastaPedido($id) . '/resultado.json', null); }
+function linkedinPedido($id) { return readJson(pastaPedido($id) . '/linkedin.json', null); }
+// Produto do pedido: curriculo (por vaga), linkedin (por área de carreira) ou combo (os dois)
+function produtoPedido($p) { return in_array($p['produto'] ?? '', ['linkedin', 'combo'], true) ? $p['produto'] : 'curriculo'; }
+const NOMES_PRODUTO = ['curriculo' => 'Currículo Sob Medida', 'linkedin' => 'LinkedIn Sob Medida', 'combo' => 'Currículo + LinkedIn Sob Medida'];
 
 // Recebe os arquivos enviados (currículo obrigatório, LinkedIn opcional) e cria o pedido
-function criarPedido($dados, $situacao) {
+function criarPedido($dados, $situacao, $obrig = ['cv' => true, 'linkedin' => false]) {
     global $pedidosFile, $pedidosDir;
     $id = bin2hex(random_bytes(6));
     $dir = pastaPedido($id);
     if (!is_dir($pedidosDir)) @mkdir($pedidosDir, 0750, true);
     @mkdir($dir, 0750, true);
     $arquivos = [];
-    foreach (['cv' => true, 'linkedin' => false] as $campo => $obrigatorio) {
+    foreach ($obrig as $campo => $obrigatorio) {
         $f = $_FILES[$campo] ?? null;
-        if (!$f || ($f['error'] ?? UPLOAD_ERR_NO_FILE) === UPLOAD_ERR_NO_FILE) { if ($obrigatorio) return [false, 'Envie o seu currículo em PDF ou Word (.docx)']; continue; }
+        if (!$f || ($f['error'] ?? UPLOAD_ERR_NO_FILE) === UPLOAD_ERR_NO_FILE) { if ($obrigatorio) return [false, $campo === 'cv' ? 'Envie o seu currículo em PDF ou Word (.docx)' : 'Envie o PDF do seu perfil do LinkedIn']; continue; }
         if ($f['error'] !== UPLOAD_ERR_OK || $f['size'] > 8 * 1024 * 1024) return [false, 'Arquivo grande demais ou com erro (máximo 8 MB)'];
         $cab = (string)file_get_contents($f['tmp_name'], false, null, 0, 5);
         $ext = strpos($cab, '%PDF') === 0 ? 'pdf' : (strpos($cab, "PK\x03\x04") === 0 ? 'docx' : '');
@@ -58,34 +62,54 @@ function processarPedido($id) {
     $extras = 'Já trabalhou embarcado: ' . ($p['experiencia'] === 'sim' ? 'sim' : 'não')
         . ($p['obs'] ?? '' ? "\nObservações do cliente: {$p['obs']}" : '')
         . ($p['nota_revisor'] ?? '' ? "\nPedido do revisor para esta nova versão: {$p['nota_revisor']}" : '');
-    $r = gerarCurriculo($arqs, $p['vaga'], $extras);
-    if (!$r['ok']) { atualizarPedido($id, ['situacao' => 'erro', 'erro' => $r['erro']]); return; }
-    writeJson("$dir/resultado.json", $r['resultado']);
-    docxCurriculo($r['resultado'], "$dir/curriculo.docx");
-    pdfCurriculo($r['resultado'], "$dir/curriculo.pdf");
-    atualizarPedido($id, ['situacao' => 'revisar', 'uso' => $r['uso']]);
-    avisar(AVISO_CURRICULO_PEDIDO, "Currículo para revisar: {$p['nome']}", "O currículo de {$p['nome']} para a vaga abaixo está pronto para revisão.\n\n"
-        . mb_substr($p['vaga'], 0, 300) . "\n\nRevise e aprove no painel: https://mrgroup.com.br/leads/#curriculo\n");
+    $produto = produtoPedido($p); $uso = ['entrada' => 0, 'saida' => 0];
+    if ($produto !== 'linkedin') {
+        $r = gerarCurriculo($arqs, $p['vaga'], $extras);
+        if (!$r['ok']) { atualizarPedido($id, ['situacao' => 'erro', 'erro' => $r['erro']]); return; }
+        writeJson("$dir/resultado.json", $r['resultado']);
+        docxCurriculo($r['resultado'], "$dir/curriculo.docx");
+        pdfCurriculo($r['resultado'], "$dir/curriculo.pdf");
+        $uso['entrada'] += $r['uso']['entrada']; $uso['saida'] += $r['uso']['saida'];
+    }
+    if ($produto !== 'curriculo') {
+        $l = gerarLinkedin($arqs, $p['area'] ?? '', $extras . ($p['checklist'] ?? '' ? "\n" . $p['checklist'] : ''));
+        if (!$l['ok']) { atualizarPedido($id, ['situacao' => 'erro', 'erro' => 'LinkedIn: ' . $l['erro']]); return; }
+        writeJson("$dir/linkedin.json", $l['resultado']);
+        $uso['entrada'] += $l['uso']['entrada']; $uso['saida'] += $l['uso']['saida'];
+    }
+    atualizarPedido($id, ['situacao' => 'revisar', 'uso' => $uso]);
+    $nomeProd = NOMES_PRODUTO[$produto];
+    avisar(AVISO_CURRICULO_PEDIDO, "$nomeProd para revisar: {$p['nome']}", "O pedido de $nomeProd de {$p['nome']} está pronto para revisão.\n\n"
+        . ($produto !== 'curriculo' ? "Área: " . ($p['area'] ?? '') . "\n" : '') . ($produto !== 'linkedin' ? "Vaga: " . mb_substr($p['vaga'], 0, 300) . "\n" : '')
+        . "\nRevise e aprove no painel: https://mrgroup.com.br/leads/#curriculo\n");
 }
 
 // Depois de revisado: refaz os arquivos com o texto final e manda o link de entrega ao cliente
 function entregarPedido($id) {
-    $p = pedido($id); $r = resultadoPedido($id);
-    if (!$p || !$r) return [false, 'Pedido sem currículo gerado'];
+    $p = pedido($id); $r = resultadoPedido($id); $li = linkedinPedido($id);
+    $produto = $p ? produtoPedido($p) : 'curriculo';
+    if (!$p || ($produto !== 'linkedin' && !$r) || ($produto !== 'curriculo' && !$li)) return [false, 'Pedido sem resultado gerado'];
     $dir = pastaPedido($id);
-    docxCurriculo($r, "$dir/curriculo.docx"); pdfCurriculo($r, "$dir/curriculo.pdf");
+    if ($r) { docxCurriculo($r, "$dir/curriculo.docx"); pdfCurriculo($r, "$dir/curriculo.pdf"); }
     $link = 'https://mrgroup.com.br/curriculo/entrega/?t=' . $p['token'];
     $nome = explode(' ', trim($p['nome']))[0];
+    $o_que = ['curriculo' => 'O seu currículo para a vaga está pronto. No link abaixo você baixa o arquivo em Word e em PDF, copia a carta de apresentação e os ajustes do LinkedIn, e vê o que ainda falta para essa vaga.',
+        'linkedin' => 'O seu LinkedIn Sob Medida está pronto. No link abaixo você copia cada parte do perfil (título, sobre, experiências, competências, certificações), baixa o banner e segue o passo a passo de configuração.',
+        'combo' => 'O seu currículo e o seu LinkedIn estão prontos. No link abaixo você baixa o currículo em Word e PDF, copia a carta de apresentação, copia cada parte do novo perfil do LinkedIn e baixa o banner.'][$produto];
+    $assunto = ['curriculo' => "$nome, o seu currículo está pronto", 'linkedin' => "$nome, o seu LinkedIn Sob Medida está pronto", 'combo' => "$nome, o seu currículo e o seu LinkedIn estão prontos"][$produto];
+    $botao = ['curriculo' => 'Ver o meu currículo', 'linkedin' => 'Ver o meu LinkedIn', 'combo' => 'Ver o meu currículo e LinkedIn'][$produto];
+    $dica = $produto === 'linkedin' ? 'Uma dica: faça as mudanças no computador, uma parte de cada vez, começando pelo título. É o campo que mais pesa na busca dos recrutadores.'
+        : 'Uma dica antes de mandar: se for por e-mail, coloque o nome da vaga no assunto e a carta no corpo da mensagem. Em plataforma como a Gupy, suba o arquivo em Word.';
     $enviado = false;
     if (filter_var($p['email'], FILTER_VALIDATE_EMAIL)) {
         $html = '<div style="background:#0D1117;padding:24px 12px;font-family:Arial,sans-serif"><div style="max-width:600px;margin:0 auto;background:#111820;border:1px solid #1C2733;border-radius:6px;padding:28px;color:#C9D3DD;font-size:16px;line-height:1.65">'
-            . '<p>Oi, ' . htmlspecialchars($nome) . '.</p><p>O seu currículo para a vaga está pronto. No link abaixo você baixa o arquivo em Word e em PDF, copia a carta de apresentação e os ajustes do LinkedIn, e vê o que ainda falta para essa vaga.</p>'
-            . '<p style="margin:24px 0"><a href="' . $link . '" style="background:#C9933A;color:#090C10;text-decoration:none;font-weight:bold;padding:13px 22px;border-radius:3px;display:inline-block">Ver o meu currículo</a></p>'
-            . '<p>Uma dica antes de mandar: se for por e-mail, coloque o nome da vaga no assunto e a carta no corpo da mensagem. Em plataforma como a Gupy, suba o arquivo em Word.</p>'
+            . '<p>Oi, ' . htmlspecialchars($nome) . '.</p><p>' . $o_que . '</p>'
+            . '<p style="margin:24px 0"><a href="' . $link . '" style="background:#C9933A;color:#090C10;text-decoration:none;font-weight:bold;padding:13px 22px;border-radius:3px;display:inline-block">' . $botao . '</a></p>'
+            . '<p>' . $dica . '</p>'
             . '<p>Boa sorte. Se precisar de ajuste, é só responder este e-mail.</p><p>Matheus Rangel<br><span style="color:#7A8FA6">MR Group</span></p>'
             . '<p style="color:#7A8FA6;font-size:12px;border-top:1px solid #1C2733;padding-top:14px">O link fica no ar por 30 dias. Depois disso apagamos os seus arquivos, como prometido na nossa política de privacidade.</p></div></div>';
-        $enviado = resendEnviar($p['email'], "$nome, o seu currículo está pronto", $html)
-            || avisar($p['email'], "$nome, o seu currículo está pronto", "Oi, $nome.\n\nO seu currículo para a vaga está pronto. Baixe em Word e PDF, copie a carta de apresentação e os ajustes do LinkedIn neste link:\n\n$link\n\nO link fica no ar por 30 dias.\n\nMatheus Rangel\nMR Group\n");
+        $enviado = resendEnviar($p['email'], $assunto, $html)
+            || avisar($p['email'], $assunto, "Oi, $nome.\n\n$o_que\n\n$link\n\nO link fica no ar por 30 dias.\n\nMatheus Rangel\nMR Group\n");
     }
     atualizarPedido($id, ['situacao' => 'entregue', 'entregue_em' => date('c'), 'email_enviado' => $enviado]);
     return [true, ['link' => $link, 'enviado' => $enviado]];
