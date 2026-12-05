@@ -206,6 +206,10 @@ footer{border-top:1px solid var(--border);padding:36px 48px;max-width:1080px;mar
 .row-share{display:inline-flex;align-items:center;gap:6px;text-decoration:none;}
 .cv-chk{display:inline-flex;align-items:center;gap:6px;margin-top:8px;background:none;border:none;padding:0;font-family:inherit;font-size:12.5px;font-weight:600;color:var(--gold-l);cursor:pointer;text-align:left;}
 .cv-chk:hover{text-decoration:underline;}
+.row-cv{color:var(--gold-l);border-color:rgba(201,147,58,.5);}
+.row-cv:hover{background:var(--gold-d);}
+@media (min-width:901px){.row .cv-chk{display:none;}}
+@media (max-width:900px){.row-cv{display:none;}}
 .cv-chk svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;flex:none;}
 .an-nota{display:flex;align-items:center;gap:16px;margin:6px 0 14px;}
 .an-nota b{font-weight:800;font-size:54px;line-height:1;color:var(--gold-l);}
@@ -460,6 +464,7 @@ function rowHTML(v){
       </div>
       <div class="row-act">
         <a class="row-prep row-share" href="${esc(waShare(v))}" target="_blank" rel="noopener" data-share="${esc(v.id)}" aria-label="Compartilhar esta vaga com um amigo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>Compartilhar</a>
+        <button class="row-prep row-cv" data-analise="${esc(v.id)}">Meu currículo combina? <b style="font-weight:800">Grátis</b></button>
         <button class="row-prep" data-prep="${esc(v.id)}">${v.descricao ? 'Ver vaga' : 'Como se preparar'}</button>
         <a class="btn btn-gold" href="${esc(v.link)}" target="_blank" rel="noopener" data-apply="${esc(v.id)}">${/^mailto:/.test(v.link) ? 'Enviar currículo' : 'Candidatar-se'}</a>
       </div>
