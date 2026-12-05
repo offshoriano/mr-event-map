@@ -204,6 +204,25 @@ footer{border-top:1px solid var(--border);padding:36px 48px;max-width:1080px;mar
 .row-prep{background:none;border:1px solid var(--border2);color:var(--muted2);font-family:inherit;font-size:12px;padding:9px 12px;border-radius:2px;cursor:pointer;white-space:nowrap;}
 .row-prep:hover,.row-prep.on{color:var(--gold-l);border-color:rgba(201,147,58,.5);}
 .row-share{display:inline-flex;align-items:center;gap:6px;text-decoration:none;}
+.cv-chk{display:inline-flex;align-items:center;gap:6px;margin-top:8px;background:none;border:none;padding:0;font-family:inherit;font-size:12.5px;font-weight:600;color:var(--gold-l);cursor:pointer;text-align:left;}
+.cv-chk:hover{text-decoration:underline;}
+.cv-chk svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;flex:none;}
+.an-nota{display:flex;align-items:center;gap:16px;margin:6px 0 14px;}
+.an-nota b{font-weight:800;font-size:54px;line-height:1;color:var(--gold-l);}
+.an-nota span{font-size:14px;color:var(--muted2);line-height:1.5;}
+.an h3{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:16px 0 8px;}
+.an ul{margin:0 0 0 18px;font-size:14px;line-height:1.6;color:var(--muted2);}
+.an li{margin-bottom:6px;} .an li b{color:var(--white);}
+.an-cta{background:linear-gradient(135deg,rgba(201,147,58,.18),rgba(201,147,58,.05));border:1px solid rgba(201,147,58,.4);border-radius:3px;padding:16px;margin-top:18px;}
+.an-cta p{font-size:14px;color:var(--muted2);line-height:1.6;margin-bottom:10px;}
+.an-cta p b{color:var(--white);}
+.an-load{text-align:center;padding:26px 0;color:var(--muted2);font-size:14px;line-height:1.6;}
+.an-load i{display:block;width:34px;height:34px;margin:0 auto 14px;border:3px solid var(--border2);border-top-color:var(--gold);border-radius:50%;animation:gira 1s linear infinite;}
+@keyframes gira{to{transform:rotate(360deg);}}
+.fld textarea{width:100%;font-family:inherit;font-size:14px;background:var(--card2);color:var(--white);border:1px solid var(--border2);border-radius:3px;padding:10px 12px;min-height:90px;}
+.fld input[type=file]{padding:9px;font-size:13px;}
+.md-chk{display:flex;gap:8px;align-items:flex-start;font-size:12px;color:var(--muted2);line-height:1.5;margin:4px 0 8px;}
+.md-chk input{margin-top:3px;}
 .row-share svg{width:15px;height:15px;fill:#25D366;}
 .row .prep{margin:0 16px 16px;}
 .atalhos{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 4px;}
@@ -282,6 +301,9 @@ footer{border-top:1px solid var(--border);padding:36px 48px;max-width:1080px;mar
 <div class="ov" id="ov" role="dialog" aria-modal="true" aria-labelledby="md-t">
   <div class="md" id="md"></div>
 </div>
+<div class="ov" id="ov2" role="dialog" aria-modal="true" aria-labelledby="an-t">
+  <div class="md an" id="md2"></div>
+</div>
 
 <script>
 // Guia oferecido a quem ainda não tem experiência offshore
@@ -329,6 +351,7 @@ function jobHTML(v){
     <div class="job-foot">
       <a class="btn btn-gold" href="${esc(v.link)}" target="_blank" rel="noopener" data-apply="${esc(v.id)}">${/^mailto:/.test(v.link) ? 'Enviar currículo' : 'Candidatar-se'}</a>
       <a class="btn btn-ghost" href="${esc(waShare(v))}" target="_blank" rel="noopener" data-share="${esc(v.id)}">Compartilhar com um amigo</a>
+      <button class="btn btn-ghost" data-analise="${esc(v.id)}">Meu currículo combina? Veja grátis</button>
       <span class="job-note">${/^mailto:/.test(v.link) ? 'Candidatura por e-mail, direto com a ' + esc(v.empresa) : 'Candidatura no site da ' + esc(v.empresa)}</span>
     </div>
   </article>`;
@@ -433,6 +456,7 @@ function rowHTML(v){
         <div class="row-t">${esc(v.titulo)}</div>
         <div class="row-c">${esc(v.empresa)} · ${esc(v.local)}</div>
         <div class="chips"><span class="chip${tipoRegime(v) === 'Offshore' ? ' gold' : ''}">${tipoRegime(v) === 'Offshore' ? 'Offshore · embarcado' : tipoRegime(v) === 'Onshore' ? 'Onshore · em terra' : 'Remoto'}</span>${v.tema === 'geral' ? '' : `<span class="chip">${esc(v.area)}</span>`}${v.banco ? '<span class="chip">Banco de talentos</span>' : ''}${v.enviada ? '<span class="chip gold">Divulgada pela empresa</span>' : ''}${v.destaque ? '<span class="chip gold">Em destaque</span>' : ''}${ehNova(v) ? '<span class="chip nova">Nova</span>' : ''}</div>
+        <button class="cv-chk" data-analise="${esc(v.id)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg>Seu currículo combina com esta vaga? Veja grátis</button>
       </div>
       <div class="row-act">
         <a class="row-prep row-share" href="${esc(waShare(v))}" target="_blank" rel="noopener" data-share="${esc(v.id)}" aria-label="Compartilhar esta vaga com um amigo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>Compartilhar</a>
@@ -691,6 +715,75 @@ function abrirPopup(v){
 }
 document.addEventListener('keydown', e => { if (e.key === 'Escape') fecharPopup(); });
 $('#ov').addEventListener('click', e => { if (e.target.id === 'ov') fecharPopup(); });
+// Análise grátis: "seu currículo combina com esta vaga?" (api/analise.php). Mostra a nota e os erros; o currículo reescrito é o Currículo Sob Medida
+function fecharAnalise(){ $('#ov2').classList.remove('on'); document.body.style.overflow = ''; clearTimeout(window.anTimer); }
+function abrirAnalise(v){
+  if (!v) return;
+  let lead = {};
+  try { lead = JSON.parse(localStorage.getItem('mr-lead') || '{}'); } catch (err) {}
+  const md = $('#md2');
+  md.innerHTML = `<button class="md-x" aria-label="Fechar">×</button>
+    <h2 id="an-t">Seu currículo combina com esta vaga?</h2>
+    <p class="lead"><b style="color:var(--white)">${esc(v.titulo)}</b> · ${esc(v.empresa)}<br>Envie o seu currículo e veja em menos de um minuto a nota dele para esta vaga e os 3 erros que mais atrapalham. Grátis.</p>
+    <form id="an-f" novalidate>
+      <div class="fld"><label for="an-nome">Seu nome</label><input id="an-nome" name="nome" autocomplete="name" value="${esc(lead.nome || '')}"></div>
+      <div class="fld"><label for="an-email">Seu e-mail</label><input id="an-email" name="email" type="email" autocomplete="email" value="${esc(lead.email || '')}"></div>
+      <div class="fld"><label for="an-cv">Seu currículo (PDF ou Word)</label><input id="an-cv" name="cv" type="file" accept=".pdf,.docx,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document"></div>
+      <details class="fld"><summary style="font-size:12.5px;color:var(--muted2);cursor:pointer;text-transform:none;letter-spacing:0;font-weight:500">Tem o texto completo do anúncio? Cole aqui (opcional, deixa a análise mais precisa)</summary>
+        <textarea name="vaga_texto" placeholder="Atividades, requisitos, local..." style="margin-top:8px"></textarea></details>
+      <label class="md-chk"><input type="checkbox" id="an-ok"> Autorizo a MR Group a analisar o meu currículo para esta vaga. O arquivo é apagado assim que a análise termina.</label>
+      <input class="hp" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn btn-gold" type="submit">Ver a minha nota</button>
+      <div class="md-err" id="an-err" role="alert"></div>
+      <p class="md-legal">Até 3 análises por dia. Ao enviar, você concorda com a <a href="/privacidade/" style="color:inherit">política de privacidade</a>.</p>
+    </form>`;
+  $('#ov2').classList.add('on'); document.body.style.overflow = 'hidden';
+  md.querySelector('.md-x').onclick = fecharAnalise;
+  if (window.gtag) gtag('event', 'analise_abrir', {vaga:v.id});
+  $('#an-f').onsubmit = e => {
+    e.preventDefault();
+    const err = t => { $('#an-err').textContent = t; };
+    const nome = $('#an-nome').value.trim(), email = $('#an-email').value.trim();
+    if (!nome || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return err('Preencha nome e e-mail.');
+    if (!$('#an-cv').files.length) return err('Anexe o seu currículo em PDF ou Word.');
+    if (!$('#an-ok').checked) return err('Marque a autorização para analisarmos o seu currículo.');
+    const f = new FormData($('#an-f')); f.append('action', 'analisar'); f.append('vaga_id', v.id); f.append('aceite', 'sim');
+    try { localStorage.setItem('mr-lead', JSON.stringify({...lead, nome, email})); } catch (x) {}
+    md.querySelector('form').outerHTML = '<div class="an-load"><i></i>Lendo o seu currículo e comparando com a vaga...<br>Leva menos de um minuto.</div>';
+    fetch('/api/analise.php', {method:'POST', body:f}).then(async r => ({ok:r.ok, d:await r.json().catch(() => ({}))}))
+      .then(({ok, d}) => {
+        if (!ok || !d.id) throw new Error(d.error || 'Não deu certo agora. Tente de novo em instantes.');
+        if (window.gtag) gtag('event', 'analise_enviada', {vaga:v.id});
+        esperarAnalise(d.id, d.t, v, nome, email, 0);
+      }).catch(x => { md.querySelector('.an-load').outerHTML = `<p class="md-err">${esc(x.message)}</p>`; });
+  };
+}
+function esperarAnalise(id, t, v, nome, email, n){
+  const md = $('#md2');
+  fetch('/api/analise.php', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({action:'resultado', id, t})})
+    .then(r => r.json()).then(d => {
+      if (d.situacao === 'analisando' && n < 80){ window.anTimer = setTimeout(() => esperarAnalise(id, t, v, nome, email, n + 1), 3000); return; }
+      const load = md.querySelector('.an-load');
+      if (d.situacao !== 'pronta'){ if (load) load.outerHTML = '<p class="md-err">Não conseguimos analisar agora. Tente de novo em alguns minutos.</p>'; return; }
+      const r = d.resultado;
+      try { sessionStorage.setItem('mr-analise', JSON.stringify({nome, email, vaga: d.vaga.texto, vaga_id: v.id})); } catch (x) {}
+      if (window.gtag) gtag('event', 'analise_resultado', {vaga:v.id, nota:r.nota});
+      load.outerHTML = `<div class="an-nota"><b>${r.nota}</b><span>de 100 é o quanto o seu currículo, do jeito que está, combina com esta vaga.</span></div>
+        <p style="font-size:15px;line-height:1.6;color:var(--white)">${esc(r.veredito)}</p>
+        ${r.vaga_completa ? '' : '<p class="md-legal" style="margin-top:8px">Esta vaga não tinha o anúncio completo no site, então a análise foi feita pela função. Colando o texto do anúncio, ela fica mais precisa.</p>'}
+        <h3>Os 3 erros que mais atrapalham</h3><ul>${(r.erros || []).map(x => `<li><b>${esc(x.problema)}.</b> ${esc(x.porque)}</li>`).join('')}</ul>
+        ${(r.faltando || []).length ? `<h3>O que a vaga pede e o seu currículo não mostra</h3><ul>${r.faltando.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
+        ${(r.pontos_fortes || []).length ? `<h3>O que já está bom</h3><ul>${r.pontos_fortes.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
+        <div class="an-cta"><p><b>Quer o currículo reescrito para esta vaga?</b> No Currículo Sob Medida a gente corrige esses pontos, sem inventar nada, e entrega em Word e PDF com carta de apresentação e ajustes no LinkedIn. R$ 97, em até 24 horas úteis.</p>
+          <a class="btn btn-gold" href="/curriculo/?origem=analise#fp" id="an-cta">Quero o meu currículo sob medida</a></div>
+        <button class="md-skip" id="an-vaga">Seguir para a vaga mesmo assim</button>`;
+      $('#an-cta').onclick = () => { if (window.gtag) gtag('event', 'analise_cta', {vaga:v.id, nota:r.nota}); };
+      $('#an-vaga').onclick = () => { fecharAnalise(); window.open(v.link, '_blank', 'noopener'); contar(v.id, 'candidatar'); };
+    }).catch(() => { window.anTimer = setTimeout(() => esperarAnalise(id, t, v, nome, email, n + 1), 4000); });
+}
+document.addEventListener('click', e => { const b = e.target.closest('[data-analise]'); if (b) abrirAnalise(todas().find(v => v.id === b.dataset.analise)); });
+$('#ov2').addEventListener('click', e => { if (e.target.id === 'ov2') fecharAnalise(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') fecharAnalise(); });
 </script>
 </body>
 </html>

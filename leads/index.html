@@ -128,13 +128,14 @@ function painel(){
       <button class="tab ${aba === 'mensagens' ? 'on' : ''}" data-aba="mensagens">Mensagens</button>
       <button class="tab ${aba === 'alertas' ? 'on' : ''}" data-aba="alertas">Alertas de vagas</button>
       <button class="tab ${aba === 'curriculo' ? 'on' : ''}" data-aba="curriculo">Currículo</button>
+      <button class="tab ${aba === 'analises' ? 'on' : ''}" data-aba="analises">Análises grátis</button>
       <button class="tab ${aba === 'pagamentos' ? 'on' : ''}" data-aba="pagamentos">Pagamentos</button>
       <button class="tab ${aba === 'divulgar' ? 'on' : ''}" data-aba="divulgar">Telegram e WhatsApp</button>
       <button class="tab ${aba === 'comentarios' ? 'on' : ''}" data-aba="comentarios">Comentários</button>
     </div>
     <div id="conteudo"></div></div>`;
   document.querySelectorAll('.tab').forEach(t => t.onclick = () => { aba = t.dataset.aba; history.replaceState(null, '', aba === 'contatos' ? '#' : '#' + aba); painel(); });
-  aba === 'comentarios' ? painelComentarios() : aba === 'divulgar' ? painelDivulgar() : aba === 'pagamentos' ? painelPagamentos() : aba === 'curriculo' ? painelCurriculo() : aba === 'alertas' ? painelAlertas() : aba === 'mensagens' ? painelMensagens() : aba === 'diagnosticos' ? painelDiagnosticos() : aba === 'vagas' ? painelVagas() : aba === 'ranking' ? painelRanking() : aba === 'empresas' ? painelEmpresas() : painelContatos();
+  aba === 'analises' ? painelAnalises() : aba === 'comentarios' ? painelComentarios() : aba === 'divulgar' ? painelDivulgar() : aba === 'pagamentos' ? painelPagamentos() : aba === 'curriculo' ? painelCurriculo() : aba === 'alertas' ? painelAlertas() : aba === 'mensagens' ? painelMensagens() : aba === 'diagnosticos' ? painelDiagnosticos() : aba === 'vagas' ? painelVagas() : aba === 'ranking' ? painelRanking() : aba === 'empresas' ? painelEmpresas() : painelContatos();
 }
 
 function painelVagas(){
@@ -349,6 +350,26 @@ function painelComentarios(){
     $('#conteudo').querySelectorAll('[data-ap]').forEach(b => b.onclick = () => apost({action:'aprovar', senha, id:b.dataset.ap}).then(() => painelComentarios()));
     $('#conteudo').querySelectorAll('[data-del]').forEach(b => b.onclick = () => { if (confirm('Apagar este comentário de vez?')) apost({action:'apagar', senha, id:b.dataset.del}).then(() => painelComentarios()); });
   }).catch(() => { $('#conteudo').innerHTML = '<p class="note">Não foi possível carregar os comentários.</p>'; });
+}
+
+// Análises grátis feitas na página de vagas ("seu currículo combina com esta vaga?")
+function painelAnalises(){
+  $('#conteudo').innerHTML = '<p class="note">Carregando...</p>';
+  const apost = body => fetch('../api/analise.php', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(body)}).then(r => r.json());
+  apost({action:'painel', senha}).then(d => {
+    const A = d.analises || [], prontas = A.filter(a => a.nota != null);
+    const media = prontas.length ? Math.round(prontas.reduce((s, a) => s + a.nota, 0) / prontas.length) : 0;
+    $('#conteudo').innerHTML = `<p class="sub" style="margin-top:16px">Quem testou o currículo numa vaga do site. Cada pessoa aqui viu os erros do próprio currículo e recebeu a oferta do Currículo Sob Medida: é o melhor público para você chamar.</p>
+      <div class="kpis"><div class="kpi"><b>${A.length}</b><span>Análises no total</span></div><div class="kpi"><b>${d.hoje} de ${d.teto}</b><span>Hoje, do limite diário</span></div>
+      <div class="kpi"><b>${media}</b><span>Nota média</span></div><div class="kpi"><b>${A.filter(a => Date.now() - new Date(a.data) < 7 * 864e5).length}</b><span>Últimos 7 dias</span></div></div>
+      <div class="bar"><label class="note" style="margin:0">Limite de análises por dia (cada uma custa uns R$ 0,30)</label><input id="an-teto" type="number" min="0" max="1000" value="${d.teto}" style="width:90px"><button class="btn" id="an-salvar" type="button">Salvar</button><span class="note" id="an-msg" style="margin:0"></span></div>
+      <div class="tbl">${A.length ? `<table><thead><tr><th>Data</th><th>Pessoa</th><th>Vaga</th><th>Nota</th></tr></thead><tbody>${A.map(a => `<tr>
+        <td class="m">${new Date(a.data).toLocaleString('pt-BR', {dateStyle:'short', timeStyle:'short'})}</td>
+        <td><b>${esc(a.nome)}</b><br><a href="mailto:${esc(a.email)}" style="color:var(--gold-l)">${esc(a.email)}</a></td>
+        <td>${esc(a.vaga)}<br><span class="m">${esc(a.empresa)}${a.vaga_completa ? '' : ' · sem anúncio completo'}</span></td>
+        <td class="m">${a.nota != null ? '<b style="font-size:18px;color:var(--white)">' + a.nota + '</b>' : a.situacao === 'erro' ? '<span style="color:#ef7a7a" title="' + esc(a.erro || '') + '">erro</span>' : 'analisando'}</td></tr>`).join('')}</tbody></table>` : '<p style="padding:24px;color:var(--muted)">Nenhuma análise ainda.</p>'}</div>`;
+    $('#an-salvar').onclick = () => apost({action:'config', senha, teto:+$('#an-teto').value}).then(r => { $('#an-msg').textContent = r.ok ? 'Salvo' : 'Erro ao salvar'; });
+  }).catch(() => { $('#conteudo').innerHTML = '<p class="note">Não foi possível carregar as análises.</p>'; });
 }
 
 // Mensagens do formulário "Fale com a gente" (/contato/)

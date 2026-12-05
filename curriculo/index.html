@@ -348,6 +348,14 @@ fetch('/api/curriculo.php', {method:'POST', headers:{'Content-Type':'application
     $('#f').hidden = true; $('#fp').hidden = false;
     document.querySelectorAll('a[href="#lista"]').forEach(a => a.textContent = 'Fazer o meu currículo');
     const n = document.querySelector('.hero .nota'); if (n) n.textContent = 'R$ 97 por vaga, entregue em até 24 horas úteis. Revisado por uma pessoa do nosso time antes de chegar a você.';
+    // Veio da análise grátis da página de vagas: já preenche nome, e-mail e o texto da vaga
+    let an = null;
+    try { an = JSON.parse(sessionStorage.getItem('mr-analise') || 'null'); } catch (e) {}
+    if (an && an.vaga) {
+      $('#p-nome').value = an.nome || ''; $('#p-email').value = an.email || ''; $('#p-vaga').value = an.vaga;
+      const m = $('#p-msg'); if (m) m.textContent = 'Já preenchemos a vaga que você analisou. Falta só anexar o seu currículo de novo e responder se já embarcou.';
+      $('#fp').scrollIntoView({behavior:'smooth', block:'start'});
+    }
   }).catch(() => {});
 document.querySelectorAll('[data-pexp]').forEach(b => b.onclick = () => {
   pexp = b.dataset.pexp; document.querySelectorAll('[data-pexp]').forEach(x => x.classList.toggle('on', x === b));
