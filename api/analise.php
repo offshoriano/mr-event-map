@@ -15,9 +15,36 @@ require_once __DIR__ . '/_pedidos.php';
 $analisesFile = $dataDir . '/analises.json';
 $analiseCfgFile = $dataDir . '/analise-config.json';
 $analiseDir = $dataDir . '/analises';
-const TETO_PADRAO = 60;
+const TETO_PADRAO = 100;
 
-function analiseCfg() { global $analiseCfgFile; return readJson($analiseCfgFile) + ['teto' => TETO_PADRAO]; }
+// Limite do site por dia. Pedido do Matheus em 12/2026: 100 por dia (o valor salvo antes, 60, deixa de valer até ele mudar no painel)
+function analiseCfg() {
+    global $analiseCfgFile; $c = readJson($analiseCfgFile);
+    if (empty($c['ajustado_100'])) $c['teto'] = TETO_PADRAO;
+    return $c + ['teto' => TETO_PADRAO];
+}
+// Até 3 análises por e-mail e 10 por internet (IP) por dia: a família inteira na mesma rede consegue testar.
+// Avisa o Matheus quando o dia chega a 80% e a 100% do limite.
+function checarLimites($email) {
+    global $analisesFile, $analiseCfgFile;
+    $hoje = date('Y-m-d'); $teto = (int)analiseCfg()['teto'];
+    $doDia = array_filter(readJson($analisesFile), fn($a) => str_starts_with($a['data'] ?? '', $hoje));
+    if (count(array_filter($doDia, fn($a) => strcasecmp($a['email'] ?? '', $email) === 0)) >= 3)
+        out(429, ['error' => 'Você já fez 3 análises hoje com este e-mail. Volte amanhã para fazer mais.']);
+    if (count($doDia) >= $teto) out(429, ['error' => 'As análises grátis de hoje acabaram. Volte amanhã.']);
+    limitar('analise-ip', 10, 86400);
+    $depois = count($doDia) + 1;
+    foreach ([['cheio', $teto], ['80', (int)ceil($teto * 0.8)]] as [$nivel, $marca]) {
+        if ($depois !== $marca) continue;
+        $c = readJson($analiseCfgFile);
+        if (($c['avisado'][$nivel] ?? '') === $hoje) break;
+        mexer($analiseCfgFile, function (&$x) use ($nivel, $hoje) { $x['avisado'][$nivel] = $hoje; });
+        avisar('matheus.rangel@mrgroup.com.br', $nivel === 'cheio' ? "Análises grátis: o limite de hoje ($teto) acabou" : "Análises grátis: 80% do limite de hoje",
+            ($nivel === 'cheio' ? "As $teto análises grátis de hoje foram usadas. Quem tentar agora vê \"volte amanhã\"." : "Hoje já foram $depois das $teto análises grátis do dia.")
+            . "\n\nSe quiser liberar mais, aumente o limite no painel, aba Análises grátis (cada análise custa uns R$ 0,30).\nhttps://mrgroup.com.br/leads/#analises\n");
+        break;
+    }
+}
 function pastaAnalise($id) { global $analiseDir; return $analiseDir . '/' . preg_replace('/[^a-f0-9]/', '', $id); }
 
 // Procura a vaga nas três listas do site
@@ -156,10 +183,7 @@ if ($action === 'analisar') {
     $ext = strpos($cab, '%PDF') === 0 ? 'pdf' : (strpos($cab, "PK\x03\x04") === 0 ? 'docx' : '');
     if ($ext === '') out(422, ['error' => 'O currículo precisa ser PDF ou Word (.docx)']);
 
-    limitar('analise', 3, 86400);
-    $hoje = date('Y-m-d'); $teto = (int)analiseCfg()['teto'];
-    $feitas = count(array_filter(readJson($analisesFile), fn($a) => str_starts_with($a['data'] ?? '', $hoje)));
-    if ($feitas >= $teto) out(429, ['error' => 'As análises grátis de hoje acabaram. Volte amanhã, ou faça direto o seu Currículo Sob Medida.']);
+    checarLimites($email);
 
     limparAnalises();
     $id = bin2hex(random_bytes(6)); $t = bin2hex(random_bytes(12)); $dir = pastaAnalise($id);
@@ -197,10 +221,7 @@ if ($action === 'analisar_linkedin') {
     if ($f['size'] > 8 * 1024 * 1024) out(422, ['error' => 'Arquivo grande demais (máximo 8 MB)']);
     if (strpos((string)file_get_contents($f['tmp_name'], false, null, 0, 5), '%PDF') !== 0) out(422, ['error' => 'Envie o PDF que o LinkedIn gera em "Salvar como PDF"']);
 
-    limitar('analise', 3, 86400);
-    $hoje = date('Y-m-d'); $teto = (int)analiseCfg()['teto'];
-    $feitas = count(array_filter(readJson($analisesFile), fn($a) => str_starts_with($a['data'] ?? '', $hoje)));
-    if ($feitas >= $teto) out(429, ['error' => 'As análises grátis de hoje acabaram. Volte amanhã.']);
+    checarLimites($email);
 
     limparAnalises();
     $id = bin2hex(random_bytes(6)); $t = bin2hex(random_bytes(12)); $dir = pastaAnalise($id);
@@ -260,7 +281,7 @@ if ($action === 'painel') {
 
 if ($action === 'config') {
     $teto = max(0, min(1000, (int)($in['teto'] ?? TETO_PADRAO)));
-    $ok = mexer($analiseCfgFile, function (&$c) use ($teto) { $c['teto'] = $teto; });
+    $ok = mexer($analiseCfgFile, function (&$c) use ($teto) { $c['teto'] = $teto; $c['ajustado_100'] = true; });
     out($ok ? 200 : 500, ['ok' => (bool)$ok, 'teto' => $teto]);
 }
 
