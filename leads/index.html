@@ -416,6 +416,7 @@ function painelPagamentos(){
       <h2 class="sec">À venda no site</h2>
       <p class="note" style="margin:0 0 10px">Só os produtos marcados abrem o pagamento. Os outros mostram "ainda não está à venda".</p>
       <div class="bar">${Object.entries(d.produtos).map(([k, n]) => `<label style="display:flex;gap:8px;align-items:center;font-size:14px"><input type="checkbox" class="pg-ab" value="${esc(k)}" style="width:auto" ${(d.abertos || []).includes(k) ? 'checked' : ''}> ${esc(n)}</label>`).join('')}</div>
+      <div class="bar"><button class="btn" id="pg-abrir" type="button">Salvar o que está à venda</button><span class="note" id="pg-ab-msg" style="margin:0"></span></div>
       <h2 class="sec">Nova fatura para empresa</h2>
       <div class="vg"><div class="g">
         <div><label>Cliente (empresa ou pessoa)</label><input id="ft-nome"></div>
@@ -449,8 +450,18 @@ function painelPagamentos(){
         painelPagamentos();
       });
     };
-    document.querySelectorAll('.pg-ab').forEach(c => c.onchange = () =>
-      ppost({action:'config', abertos:[...document.querySelectorAll('.pg-ab:checked')].map(x => x.value)}));
+    $('#pg-abrir').onclick = () => {
+      const abertos = [...document.querySelectorAll('.pg-ab:checked')].map(x => x.value);
+      $('#pg-abrir').disabled = true; $('#pg-ab-msg').textContent = 'Salvando e conferindo os produtos na Stripe...';
+      ppost({action:'config', abertos}).then(r => {
+        $('#pg-abrir').disabled = false;
+        if (!r.ok) { $('#pg-ab-msg').textContent = r.data.error || 'Não foi possível salvar'; return; }
+        const nomes = abertos.map(k => d.produtos[k]).join(', ') || 'nenhum produto';
+        $('#pg-ab-msg').innerHTML = (r.data.sem_preco || []).length
+          ? `<span style="color:#ef7a7a">Salvo, mas sem preço na Stripe: ${esc(r.data.sem_preco.join(', '))}. Esses ainda não conseguem abrir o pagamento.</span>`
+          : `<span style="color:#7fdc7f">Salvo. À venda agora: ${esc(nomes)}.</span>${(r.data.produtos_criados || []).length ? ' Criados na Stripe: ' + esc(r.data.produtos_criados.join(', ')) + '.' : ''}`;
+      });
+    };
     if ($('#ft-criar')) $('#ft-criar').onclick = () => {
       const b = {action:'fatura', nome:$('#ft-nome').value, email:$('#ft-email').value, documento:$('#ft-doc').value, valor:$('#ft-valor').value, descricao:$('#ft-desc').value, dias:$('#ft-dias').value};
       $('#ft-msg').textContent = 'Criando...'; $('#ft-criar').disabled = true;

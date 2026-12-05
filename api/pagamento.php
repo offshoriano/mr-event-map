@@ -60,10 +60,22 @@ if ($action === 'config') {
             'webhook' => $w[1]['secret'] ?? '', 'webhook_erro' => empty($w[1]['secret']) ? stripeErro($w) : '']);
     }
     if (isset($in['abertos']) && is_array($in['abertos'])) $cfg['abertos'] = array_values(array_intersect(array_keys(PRODUTOS), $in['abertos']));
-    // Produto novo no site: cria na Stripe com a chave que já está salva
-    if (isset($in['abertos']) && !empty($cfg['chave'])) $produtosCriados = array_merge($produtosCriados ?? [], garantirProdutos($cfg['chave']));
-    $ok = mexer($stripeCfgFile, function (&$c) use ($cfg) { $c = $cfg; });
-    out($ok ? 200 : 500, ['ok' => (bool)$ok, 'webhook' => !empty($cfg['webhook']), 'aviso' => $cfg['webhook_erro'] ?? '', 'produtos_criados' => $produtosCriados ?? []]);
+    // Produto novo no site: cria na Stripe com a chave que já está salva e confere se cada produto marcado tem preço
+    $semPreco = [];
+    if (isset($in['abertos']) && !empty($cfg['chave'])) {
+        $produtosCriados = array_merge($produtosCriados ?? [], garantirProdutos($cfg['chave']));
+        foreach ($cfg['abertos'] as $k) {
+            $r = stripe('GET', 'prices', ['lookup_keys' => [$k], 'active' => 'true', 'limit' => 1], $cfg['chave']);
+            if (empty($r[1]['data'])) $semPreco[] = PRODUTOS[$k]['nome'] . ($r[0] !== 200 ? ' (' . stripeErro($r) . ')' : '');
+        }
+    }
+    // Grava só o que esta chamada mudou, sem apagar o que outra mudou no meio do caminho
+    $ok = mexer($stripeCfgFile, function (&$c) use ($cfg, $in) {
+        if (isset($in['abertos'])) $c['abertos'] = $cfg['abertos'];
+        foreach (['chave', 'conta', 'webhook', 'webhook_erro'] as $k) if (array_key_exists($k, $cfg)) $c[$k] = $cfg[$k];
+    });
+    out($ok ? 200 : 500, ['ok' => (bool)$ok, 'abertos' => $cfg['abertos'] ?? [], 'webhook' => !empty($cfg['webhook']), 'aviso' => $cfg['webhook_erro'] ?? '',
+        'produtos_criados' => $produtosCriados ?? [], 'sem_preco' => $semPreco]);
 }
 
 if ($action === 'fatura') {
