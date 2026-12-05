@@ -202,6 +202,45 @@ form select,form textarea{width:100%;font-family:inherit;font-size:16px;backgrou
   </div>
 </div></section>
 
+<section id="comprar"><div class="wrap">
+  <h2>LinkedIn Sob Medida</h2>
+  <p>A análise mostra o problema. No LinkedIn Sob Medida a gente reescreve o seu perfil inteiro para a área de carreira que você quer, com o método de quem já reformulou mais de 300 currículos do setor. Você recebe tudo pronto para copiar e colar, na ordem certa, com o passo a passo de onde clicar.</p>
+  <div class="recebe">
+    <div class="item"><b>Título e Sobre</b><span>Com as palavras que o recrutador da sua área digita na busca.</span></div>
+    <div class="item"><b>Experiências reescritas</b><span>Cada uma contada com as palavras da área. Sem inventar nada.</span></div>
+    <div class="item"><b>Competências e certificações</b><span>A lista na ordem certa e os cursos cadastrados com validade.</span></div>
+    <div class="item"><b>Banner pronto</b><span>A imagem de capa com a sua área, no tamanho do LinkedIn, para baixar.</span></div>
+    <div class="item"><b>Configurações</b><span>Aberto a trabalho só para recrutadores, localização, endereço do perfil e mais.</span></div>
+    <div class="item"><b>Plano de 30 dias</b><span>Quem seguir, o que publicar e a rotina da semana.</span></div>
+  </div>
+  <div class="preco" style="margin-top:30px">
+    <div>
+      <div class="opts" id="prod"><button type="button" class="opt on" data-p="linkedin">Só o LinkedIn · R$ 97</button><button type="button" class="opt" data-p="combo">LinkedIn + Currículo · R$ 147</button></div>
+      <p class="nota" id="prod-nota">Feito para a sua área de carreira. Vale para todas as vagas da área. Entrega em até 24 horas úteis, revisado por uma pessoa do nosso time.</p>
+      <div id="fechado" class="dica" hidden>As vendas do LinkedIn Sob Medida abrem em breve. Faça a análise grátis acima e clique em "Quero o meu LinkedIn Sob Medida" para ser avisado primeiro.</div>
+      <form id="fp" novalidate enctype="multipart/form-data" hidden>
+        <label for="p-nome">Nome</label><input id="p-nome" name="nome" autocomplete="name">
+        <label for="p-email">E-mail</label><input id="p-email" name="email" type="email" autocomplete="email" inputmode="email">
+        <label for="p-whats">WhatsApp <span class="opc">(opcional)</span></label><input id="p-whats" name="whats" autocomplete="tel" inputmode="tel">
+        <label for="p-area">Área ou função que você quer no setor</label><input id="p-area" name="area" placeholder="Ex.: eletricista offshore">
+        <label>Já trabalhou embarcado?</label><div class="opts"><button type="button" class="opt" data-exp="sim">Sim</button><button type="button" class="opt" data-exp="nao">Ainda não</button></div>
+        <label for="p-li">PDF do seu perfil do LinkedIn</label><input id="p-li" name="linkedin" type="file" accept="application/pdf,.pdf">
+        <label for="p-cv">Seu currículo atual <span class="opc" id="cv-opc">(opcional, ajuda a completar o perfil)</span></label><input id="p-cv" name="cv" type="file" accept=".pdf,.docx">
+        <div id="so-combo" hidden><label for="p-vaga">Texto completo da vaga para o currículo</label><textarea id="p-vaga" name="vaga" placeholder="Abra o anúncio, copie tudo (atividades, requisitos, local) e cole aqui." style="min-height:140px"></textarea></div>
+        <label for="p-obs">Algo que a gente precisa saber? <span class="opc">(opcional)</span></label><input id="p-obs" name="obs" placeholder="Ex.: estou fazendo NR-10, quero trabalhar em Macaé">
+        <label class="chk"><input type="checkbox" id="p-ok"> Autorizo a MR Group a usar os meus arquivos para fazer o pedido. Eles são apagados 30 dias depois da entrega.</label>
+        <input class="hp" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="cta"><button class="btn gold" type="submit" id="p-enviar">Ir para o pagamento</button></div>
+        <p class="msg" id="p-msg" role="status"></p>
+        <p class="legal">Pagamento seguro pela Stripe. Reembolso integral se você desistir antes da entrega. A gente nunca acessa o seu LinkedIn: você cola as partes no seu perfil.</p>
+      </form>
+    </div>
+    <div class="caixa"><div class="v" id="preco-v">R$ 97 <small>por perfil</small></div>
+      <ul><li>Perfil reescrito para uma área de carreira</li><li>Tudo pronto para copiar e colar</li><li>Banner para baixar</li><li>Passo a passo de configuração</li><li>Revisado por uma pessoa antes de chegar a você</li></ul>
+      <p class="nota" id="combo-txt" hidden>No combo, você também recebe o Currículo Sob Medida para a vaga que escolher, com carta de apresentação.</p></div>
+  </div>
+</div></section>
+
 <section><div class="wrap">
   <h2>Por que o LinkedIn pesa tanto no setor</h2>
   <p>Boa parte das vagas de óleo e gás nem chega a ser anunciada. O recrutador abre o LinkedIn, digita a função, o curso e a cidade, e chama quem aparece. O título, a linha logo abaixo do seu nome, é o campo que mais pesa nessa busca.</p>
@@ -256,10 +295,55 @@ function esperar(id, t, n){
         <div class="dica" style="margin-top:24px"><b>Quer o perfil inteiro reescrito para a sua área?</b> No LinkedIn Sob Medida a gente entrega título, sobre, experiências, competências, certificações, banner e o passo a passo de configuração, tudo pronto para você copiar e colar. R$ 97, ou R$ 147 junto com o Currículo Sob Medida.
           <div class="cta" style="margin-top:14px"><button class="btn gold" id="quero" type="button">Quero o meu LinkedIn Sob Medida</button></div></div>
       </div>`;
-      $('#quero').onclick = () => fetch('/api/analise.php', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({action:'interesse', id, t})})
+      const prefill = () => { $('#p-area').value = d.area || ''; $('#p-nome').value = $('#p-nome').value || nome0(); $('#p-email').value = $('#p-email').value || email0(); };
+      $('#quero').onclick = () => ABERTO.linkedin ? (prefill(), $('#comprar').scrollIntoView({behavior:'smooth'})) : fetch('/api/analise.php', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({action:'interesse', id, t})})
         .then(() => { if (window.gtag) gtag('event', 'linkedin_sob_medida_interesse'); $('#quero').outerHTML = '<p class="msg ok">Recebemos o seu pedido. A gente chama você no e-mail que você informou para combinar o LinkedIn Sob Medida.</p>'; });
     }).catch(() => setTimeout(() => esperar(id, t, n + 1), 4000));
 }
+
+// Venda do LinkedIn Sob Medida e do combo (api/curriculo.php, ação pedido)
+let ABERTO = {}, PROD = 'linkedin', EXP = '';
+const nome0 = () => { try { return JSON.parse(localStorage.getItem('mr-lead') || '{}').nome || ''; } catch (e) { return ''; } };
+const email0 = () => { try { return JSON.parse(localStorage.getItem('mr-lead') || '{}').email || ''; } catch (e) { return ''; } };
+fetch('/api/curriculo.php', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({action:'aberto'})})
+  .then(r => r.json()).then(d => {
+    ABERTO = d.abertos || {};
+    const algum = ABERTO.linkedin || ABERTO.combo;
+    $('#fp').hidden = !algum; $('#fechado').hidden = !!algum;
+    if (algum) { $('#p-nome').value = nome0(); $('#p-email').value = email0(); if (!ABERTO.linkedin && ABERTO.combo) escolher('combo'); }
+  }).catch(() => { $('#fechado').hidden = false; });
+function escolher(p){
+  PROD = p;
+  document.querySelectorAll('#prod .opt').forEach(b => b.classList.toggle('on', b.dataset.p === p));
+  $('#so-combo').hidden = p !== 'combo'; $('#combo-txt').hidden = p !== 'combo';
+  $('#cv-opc').textContent = p === 'combo' ? '(obrigatório no combo)' : '(opcional, ajuda a completar o perfil)';
+  $('#preco-v').innerHTML = p === 'combo' ? 'R$ 147 <small>LinkedIn + Currículo</small>' : 'R$ 97 <small>por perfil</small>';
+  $('#prod-nota').textContent = p === 'combo' ? 'O LinkedIn para a sua área de carreira e o currículo para a vaga que você escolher. Entrega em até 24 horas úteis.' : 'Feito para a sua área de carreira. Vale para todas as vagas da área. Entrega em até 24 horas úteis, revisado por uma pessoa do nosso time.';
+}
+document.querySelectorAll('#prod .opt').forEach(b => b.onclick = () => escolher(b.dataset.p));
+document.querySelectorAll('[data-exp]').forEach(b => b.onclick = () => { EXP = b.dataset.exp; document.querySelectorAll('[data-exp]').forEach(x => x.classList.toggle('on', x === b)); });
+$('#fp').onsubmit = e => {
+  e.preventDefault();
+  const msg = $('#p-msg'); msg.className = 'msg';
+  const erro = t => { msg.classList.add('erro'); msg.textContent = t; };
+  if (!ABERTO[PROD]) return erro('Esta opção ainda não está à venda.');
+  if (!$('#p-nome').value.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test($('#p-email').value.trim())) return erro('Preencha nome e e-mail.');
+  if ($('#p-area').value.trim().length < 3) return erro('Diga a área ou função que você quer.');
+  if (!EXP) return erro('Diga se você já trabalhou embarcado.');
+  if (!$('#p-li').files.length) return erro('Anexe o PDF do seu perfil do LinkedIn. O passo a passo está no topo da página.');
+  if (PROD === 'combo' && !$('#p-cv').files.length) return erro('No combo, anexe também o seu currículo atual.');
+  if (PROD === 'combo' && $('#p-vaga').value.trim().length < 120) return erro('Cole o texto completo da vaga para o currículo.');
+  if (!$('#p-ok').checked) return erro('Marque a autorização para usarmos os seus arquivos.');
+  const f = new FormData($('#fp')); f.append('action', 'pedido'); f.append('produto', PROD); f.append('experiencia', EXP); f.append('aceite', 'sim');
+  Object.entries(resp).forEach(([k, v]) => f.append(k, v));
+  $('#p-enviar').disabled = true; msg.textContent = 'Enviando os arquivos...';
+  fetch('/api/curriculo.php', {method:'POST', body:f}).then(async r => ({ok:r.ok, d:await r.json().catch(() => ({}))}))
+    .then(({ok, d}) => {
+      if (!ok || !d.url) throw new Error(d.error || 'Não deu certo agora. Tente de novo em instantes.');
+      if (window.gtag) gtag('event', 'begin_checkout', {currency:'BRL', value: PROD === 'combo' ? 147 : 97, items:[{item_name: PROD === 'combo' ? 'Currículo + LinkedIn Sob Medida' : 'LinkedIn Sob Medida'}]});
+      location.href = d.url;
+    }).catch(x => { erro(x.message); $('#p-enviar').disabled = false; });
+};
 </script>
 </body>
 </html>

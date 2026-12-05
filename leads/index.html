@@ -482,35 +482,40 @@ function painelCurriculo(){
     if (!ok) { $('#conteudo').innerHTML = `<p class="note">${esc(d.error || 'Não foi possível carregar.')}</p>`; return; }
     const P = d.pedidos || [];
     window.cvCache = Object.fromEntries(P.filter(p => p.resultado).map(p => [p.id, p.resultado]));
+    window.liCache = Object.fromEntries(P.filter(p => p.perfil).map(p => [p.id, p.perfil]));
+    const PROD = {curriculo:'Currículo', linkedin:'LinkedIn', combo:'Currículo + LinkedIn'};
     const ocupado = P.some(p => p.situacao === 'na_fila' || p.situacao === 'gerando');
-    $('#conteudo').innerHTML = `<p class="sub" style="margin-top:16px">Gerador do Currículo Sob Medida. Todo currículo passa pela sua revisão antes de chegar ao cliente.</p>
+    $('#conteudo').innerHTML = `<p class="sub" style="margin-top:16px">Gerador do Currículo Sob Medida e do LinkedIn Sob Medida. Todo pedido passa pela sua revisão antes de chegar ao cliente.</p>
       <div class="aviso">${d.configurada ? `<p><b style="color:var(--white)">Gerador ligado</b> · chave da Anthropic final ${esc(d.final)} · vendas ${d.aberto ? '<b style="color:#7fdc7f">abertas</b>' : 'fechadas (abra na aba Pagamentos)'}</p>`
         : '<p>Cole a chave da Anthropic (começa com sk-ant-). Ela fica guardada no servidor, fora do site.</p>'}
         <input type="password" id="cv-chave" placeholder="${d.configurada ? 'Trocar a chave (opcional)' : 'sk-ant-...'}" autocomplete="off">
         <button class="btn" id="cv-salvar" type="button">Salvar chave</button><span class="note" id="cv-msg" style="margin:0"></span></div>
       ${d.configurada ? `<h2 class="sec">Testar o gerador</h2>
       <form class="vg" id="cv-teste"><div class="g">
+        <div><label>Produto</label><select name="produto"><option value="curriculo">Currículo (por vaga)</option><option value="linkedin">LinkedIn (por área)</option><option value="combo">Currículo + LinkedIn</option></select></div>
+        <div><label>Área de carreira (LinkedIn)</label><input name="area" placeholder="Ex.: eletricista offshore"></div>
         <div><label>Nome da pessoa</label><input name="nome"></div>
         <div><label>Já embarcou?</label><select name="experiencia"><option value="nao">Ainda não</option><option value="sim">Sim</option></select></div>
-        <div><label>Currículo atual (PDF ou Word .docx)</label><input type="file" name="cv" accept=".pdf,.docx" required></div>
-        <div><label>PDF do LinkedIn (opcional)</label><input type="file" name="linkedin" accept=".pdf"></div></div>
-        <label>Texto da vaga</label><textarea name="vaga" required placeholder="Cole o anúncio completo: atividades, requisitos, local..."></textarea>
-        <div class="vg-acts"><button class="btn" type="submit">Gerar currículo</button><span class="note" id="cv-tmsg" style="margin:0">Leva de 1 a 3 minutos. Custa centavos de dólar.</span></div></form>` : ''}
+        <div><label>Currículo atual (PDF ou Word .docx)</label><input type="file" name="cv" accept=".pdf,.docx"></div>
+        <div><label>PDF do LinkedIn (obrigatório no LinkedIn)</label><input type="file" name="linkedin" accept=".pdf"></div></div>
+        <label>Texto da vaga (currículo e combo)</label><textarea name="vaga" placeholder="Cole o anúncio completo: atividades, requisitos, local..."></textarea>
+        <div class="vg-acts"><button class="btn" type="submit">Gerar</button><span class="note" id="cv-tmsg" style="margin:0">Leva de 1 a 3 minutos. Custa centavos de dólar.</span></div></form>` : ''}
       <h2 class="sec">Pedidos${ocupado ? ' <span class="note" style="font-weight:400">atualizando sozinho enquanto gera...</span>' : ''}</h2>
       ${P.length ? P.map(p => `<div class="vg ${p.situacao === 'revisar' ? 'pend' : ''}">
         <div class="vg-line"><div><b>${esc(p.nome)}</b> <span class="tag ${p.situacao === 'entregue' ? 'sim' : 'nao'}">${esc(SIT[p.situacao] || p.situacao)}</span>
-          ${p.origem === 'painel' ? '<span class="tag nao">teste</span>' : ''}</div><span class="note" style="margin:0">${dt(p.data)}</span></div>
+          <span class="tag nao">${esc(PROD[p.produto] || 'Currículo')}</span>${p.origem === 'painel' ? '<span class="tag nao">teste</span>' : ''}</div><span class="note" style="margin:0">${dt(p.data)}</span></div>
         <div class="vg-meta">${esc(p.email || '')}${p.whats ? ' · ' + esc(p.whats) : ''} · já embarcou: ${p.experiencia === 'sim' ? 'sim' : 'não'}${p.uso ? ` · ${p.uso.entrada + p.uso.saida} tokens` : ''}<br>
-          <b>Vaga:</b> ${esc(String(p.vaga || '').slice(0, 220))}${String(p.vaga || '').length > 220 ? '...' : ''}
+          ${p.produto !== 'curriculo' ? `<b>Área:</b> ${esc(p.area || '')}<br>` : ''}${p.produto !== 'linkedin' ? `<b>Vaga:</b> ${esc(String(p.vaga || '').slice(0, 220))}${String(p.vaga || '').length > 220 ? '...' : ''}` : ''}
           ${p.erro ? `<br><span style="color:#ef7a7a">${esc(p.erro)}</span>` : ''}</div>
         <div class="vg-acts">
-          ${p.resultado ? `<button class="btn" data-abrir="${esc(p.id)}" type="button">${cvAberto === p.id ? 'Fechar' : p.situacao === 'entregue' ? 'Ver' : 'Revisar'}</button>` : ''}
+          ${p.resultado || p.perfil ? `<button class="btn" data-abrir="${esc(p.id)}" type="button">${cvAberto === p.id ? 'Fechar' : p.situacao === 'entregue' ? 'Ver' : 'Revisar'}</button>` : ''}
           ${(p.arquivos || {}).cv ? `<button class="btn ghost" data-arq="${esc(p.id)}" data-qual="cv" type="button">Currículo original</button>` : ''}
+          ${(p.arquivos || {}).linkedin ? `<button class="btn ghost" data-arq="${esc(p.id)}" data-qual="linkedin" type="button">LinkedIn original</button>` : ''}
           ${p.resultado ? `<button class="btn ghost" data-arq="${esc(p.id)}" data-qual="docx" type="button">Word</button><button class="btn ghost" data-arq="${esc(p.id)}" data-qual="pdf" type="button">PDF</button>` : ''}
           ${p.situacao === 'erro' ? `<button class="btn" data-gerar="${esc(p.id)}" type="button">Tentar de novo</button>` : ''}
           ${p.situacao === 'entregue' ? `<a class="btn ghost" href="${esc(p.link)}" target="_blank">Página do cliente</a>` : ''}
           <button class="del" data-apagar="${esc(p.id)}" type="button">apagar</button></div>
-        ${cvAberto === p.id && p.resultado ? editorCurriculo(p) : ''}</div>`).join('') : '<p class="note">Nenhum pedido ainda.</p>'}
+        ${cvAberto === p.id && (p.resultado || p.perfil) ? editorPedido(p) : ''}</div>`).join('') : '<p class="note">Nenhum pedido ainda.</p>'}
       <div id="cv-lista"></div>`;
     painelListaEspera($('#cv-lista'));
     if (ocupado) setTimeout(() => { if (aba === 'curriculo') painelCurriculo(); }, 15000);
@@ -543,10 +548,12 @@ function painelCurriculo(){
           if (nota === null) return;
           cj({action:'gerar', id, nota}).then(() => { cvAberto = ''; setTimeout(painelCurriculo, 800); }); return;
         }
-        const r = lerEditor(id);
-        cj({action:'salvar', id, resultado:r}).then(s => {
+        const corpo = {action:'salvar', id};
+        if (document.getElementById('ed-' + id)) corpo.resultado = lerEditor(id);
+        if (document.getElementById('edl-' + id)) corpo.perfil = lerEditorLinkedin(id);
+        cj(corpo).then(s => {
           if (!s.ok) { alert(s.data.error || 'Erro ao salvar'); return; }
-          if (!b.dataset.aprovar) { alert('Revisão salva. Word e PDF atualizados.'); return; }
+          if (!b.dataset.aprovar) { alert('Revisão salva.'); return; }
           if (!confirm('Aprovar e mandar o link de entrega para o cliente?')) return;
           cj({action:'aprovar', id}).then(a => { alert(a.ok ? (a.data.enviado ? 'Entregue. O cliente recebeu o e-mail.' : 'Entregue, mas o e-mail não saiu. Mande este link: ' + a.data.link) : (a.data.error || 'Erro')); cvAberto = ''; painelCurriculo(); });
         });
@@ -581,9 +588,56 @@ function editorCurriculo(p){
     ${campo('consultoria.antes', 'Consultoria: antes de enviar (um por linha)', L((r.consultoria || {}).antes_de_enviar), 100)}
     ${campo('consultoria.entrevista', 'Consultoria: para a entrevista (um por linha)', L((r.consultoria || {}).entrevista), 100)}
     ${(r.videos || []).length ? `<p class="note" style="margin:0 0 12px">Vídeos indicados ao cliente: ${r.videos.map(x => esc(x.titulo)).join(' · ')}</p>` : ''}
+    </div>`;
+}
+// Pedido aberto no painel: currículo, LinkedIn ou os dois, com os botões de salvar e aprovar
+function editorPedido(p){
+  const id = p.id;
+  return (p.resultado ? editorCurriculo(p) : '') + (p.perfil ? editorLinkedin(p) : '') + `<div style="margin-top:14px">
     <div class="vg-acts"><button class="btn ghost" data-salvar="${esc(id)}" type="button">Salvar revisão</button>
       <button class="btn ghost" data-refazer="${esc(id)}" type="button">Gerar outra versão</button>
       <button class="btn" data-aprovar="${esc(id)}" type="button">${p.situacao === 'entregue' ? 'Salvar e reenviar' : 'Aprovar e entregar'}</button></div></div>`;
+}
+// Editor do LinkedIn Sob Medida. Listas de objetos ficam uma por linha, com os campos separados por " | "
+function editorLinkedin(p){
+  const r = p.perfil, id = p.id, L = a => esc((a || []).join('\n'));
+  const campo = (k, rot, v, alto) => `<div style="margin-bottom:10px"><label>${rot}</label><textarea data-k="${k}" style="min-height:${alto || 70}px">${v}</textarea></div>`;
+  const ent = (k, rot, v) => `<div><label>${rot}</label><input data-k="${k}" value="${esc(v)}"></div>`;
+  const linhas = (a, ks) => esc((a || []).map(o => ks.map(k => o[k] || '').join(' | ')).join('\n'));
+  return `<div id="edl-${esc(id)}" style="margin-top:16px;border-top:1px solid var(--border);padding-top:16px">
+    <h3 style="color:var(--gold-l);margin-bottom:10px">LinkedIn Sob Medida${p.area ? ' · ' + esc(p.area) : ''}</h3>
+    ${(r.avisos_revisao || []).length ? `<div class="aviso" style="border-color:rgba(201,147,58,.45)"><p><b style="color:var(--gold-l)">Para conferir antes de aprovar:</b><br>${r.avisos_revisao.map(esc).join('<br>')}</p></div>` : ''}
+    <p class="note" style="margin:0 0 12px">Nota do perfil antes ${esc(r.nota_antes)} → depois ${esc(r.nota_depois)}</p>
+    ${ent('titulo', 'Título (até 220 caracteres)', r.titulo)}
+    ${campo('sobre', 'Sobre', esc(r.sobre), 180)}
+    <label>Experiências</label>${(r.experiencias || []).map((e, i) => `<div class="vg" style="padding:12px;margin:6px 0"><div class="g">
+      ${ent(`exp.${i}.cargo`, 'Cargo', e.cargo)}${ent(`exp.${i}.empresa`, 'Empresa', e.empresa)}${ent(`exp.${i}.periodo`, 'Período', e.periodo)}${ent(`exp.${i}.local`, 'Local', e.local)}</div>
+      ${campo(`exp.${i}.descricao`, 'Descrição', esc(e.descricao), 120)}</div>`).join('')}
+    ${campo('formacao', 'Formação (curso | instituição | período, uma por linha)', linhas(r.formacao, ['curso', 'instituicao', 'periodo']))}
+    ${campo('certificacoes', 'Certificações (nome | emissor | emissão | validade, uma por linha)', linhas(r.certificacoes, ['nome', 'emissor', 'emissao', 'validade']), 100)}
+    ${campo('competencias', 'Competências (uma por linha, as 3 primeiras viram principais)', L(r.competencias), 140)}
+    ${campo('idiomas', 'Idiomas (idioma | nível, um por linha)', linhas(r.idiomas, ['idioma', 'nivel']))}
+    <div class="g">${ent('banner.frase', 'Banner: frase', (r.banner || {}).frase)}${ent('banner.apoio', 'Banner: linha de apoio', (r.banner || {}).apoio)}</div>
+    ${campo('configuracoes', 'Passo a passo de configuração (um por linha)', L(r.configuracoes), 120)}
+    ${campo('plano.seguir', 'Quem seguir (um por linha)', L((r.plano || {}).seguir))}
+    ${campo('plano.postar', 'Ideias de publicação (uma por linha)', L((r.plano || {}).postar))}
+    ${campo('plano.rotina', 'Rotina semanal (uma por linha)', L((r.plano || {}).rotina))}
+    ${campo('faltando', 'O que ainda falta para a área (um por linha)', L(r.faltando))}
+  </div>`;
+}
+function lerEditorLinkedin(id){
+  const ed = document.getElementById('edl-' + id), v = k => (ed.querySelector(`[data-k="${k}"]`) || {}).value || '';
+  const linhas = k => v(k).split('\n').map(x => x.trim()).filter(Boolean);
+  const objs = (k, ks) => linhas(k).map(l => { const p = l.split('|').map(x => x.trim()); return Object.fromEntries(ks.map((c, i) => [c, p[i] || ''])); });
+  const n = ed.querySelectorAll('[data-k$=".descricao"]').length;
+  const antes = (window.liCache || {})[id] || {};
+  return {titulo:v('titulo'), sobre:v('sobre'),
+    experiencias:[...Array(n).keys()].map(i => ({cargo:v(`exp.${i}.cargo`), empresa:v(`exp.${i}.empresa`), periodo:v(`exp.${i}.periodo`), local:v(`exp.${i}.local`), descricao:v(`exp.${i}.descricao`)})),
+    formacao:objs('formacao', ['curso', 'instituicao', 'periodo']), certificacoes:objs('certificacoes', ['nome', 'emissor', 'emissao', 'validade']),
+    competencias:linhas('competencias'), idiomas:objs('idiomas', ['idioma', 'nivel']),
+    banner:{frase:v('banner.frase'), apoio:v('banner.apoio')}, configuracoes:linhas('configuracoes'),
+    plano:{seguir:linhas('plano.seguir'), postar:linhas('plano.postar'), rotina:linhas('plano.rotina')},
+    nota_antes:antes.nota_antes ?? null, nota_depois:antes.nota_depois ?? null, faltando:linhas('faltando'), avisos_revisao:antes.avisos_revisao || []};
 }
 function lerEditor(id){
   const ed = document.getElementById('ed-' + id), v = k => (ed.querySelector(`[data-k="${k}"]`) || {}).value || '';

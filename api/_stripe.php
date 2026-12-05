@@ -13,6 +13,10 @@ const STRIPE_EVENTOS = ['checkout.session.completed', 'checkout.session.async_pa
 const PRODUTOS = [
     'curriculo'   => ['nome' => 'Currículo Sob Medida', 'voltar' => '/curriculo/', 'centavos' => 9700,
                       'descricao' => 'Currículo adaptado à vaga escolhida, carta de apresentação, ajustes no LinkedIn e nota antes e depois.'],
+    'linkedin'    => ['nome' => 'LinkedIn Sob Medida', 'voltar' => '/linkedin/', 'centavos' => 9700,
+                      'descricao' => 'Perfil do LinkedIn reescrito para uma área de carreira: título, sobre, experiências, competências, certificações, banner e passo a passo.'],
+    'combo'       => ['nome' => 'Currículo + LinkedIn Sob Medida', 'voltar' => '/linkedin/', 'centavos' => 14700,
+                      'descricao' => 'Currículo Sob Medida para uma vaga e LinkedIn Sob Medida para a área de carreira.'],
     'diagnostico' => ['nome' => 'Diagnóstico de eventos', 'voltar' => '/diagnostico/', 'centavos' => 14700,
                       'descricao' => 'Diagnóstico de eventos do setor de óleo, gás e energia para a sua empresa.'],
 ];

@@ -37,6 +37,8 @@ ul{margin:8px 0 0 20px}
 footer{text-align:center;font-size:12px;color:var(--muted);padding:24px;border-top:1px solid var(--border)}
 footer a{color:inherit}
 a{color:var(--gold-l)}
+.onde{font-size:14px;color:var(--muted);margin:2px 0 8px}
+.certs{list-style:none;margin:8px 0 0}.certs li{background:var(--card);border:1px solid var(--border);border-radius:3px;padding:10px 14px;margin-bottom:6px;font-size:15px}.certs b{color:var(--white)}
 .passos{margin:8px 0 0 20px}.passos li{margin-bottom:6px}
 .videos{display:grid;gap:12px;margin-top:12px}
 .video{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--border);border-radius:3px;padding:10px;text-decoration:none}
@@ -55,6 +57,50 @@ const t = new URLSearchParams(location.search).get('t') || '';
 const esc = v => String(v ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const app = document.getElementById('app');
 const copiar = (b, texto) => { navigator.clipboard.writeText(texto).then(() => { b.textContent = 'Copiado'; setTimeout(() => b.textContent = 'Copiar', 1800); }); };
+// LinkedIn Sob Medida: cada parte do perfil com botão de copiar, na ordem em que a pessoa preenche no LinkedIn
+function perfilHTML(pf, temCv){
+  let n = 0;
+  const cx = (rot, txt, onde) => { const id = 'pf' + (n++); return `<div class="rot">${rot}</div>${onde ? `<p class="onde">${onde}</p>` : ''}<div class="caixa" id="${id}">${esc(txt)}</div><button class="copiar" data-c="${id}">Copiar</button>`; };
+  const lista = a => (a || []).join('\n');
+  return `<h2 id="linkedin">${temCv ? 'O seu novo LinkedIn' : 'Antes e depois'}</h2>
+    ${pf.nota_antes != null ? `<div class="notas"><div class="nota"><b>${esc(pf.nota_antes)}</b><span>Perfil antes</span></div><div class="nota depois"><b>${esc(pf.nota_depois)}</b><span>Perfil depois</span></div></div>` : ''}
+    <div class="dica" style="margin-top:0"><p><strong style="color:var(--white)">Como fazer:</strong> abra o seu perfil no computador e vá trocando parte por parte, de cima para baixo. Para editar, clique no lápis ao lado de cada seção. Comece pelo título: é o campo que mais pesa na busca dos recrutadores.</p></div>
+    <h2>1. Título</h2>${cx('Título', pf.titulo, 'No perfil, clique no lápis ao lado do seu nome e cole no campo "Título".')}
+    <h2>2. Sobre</h2>${cx('Sobre', pf.sobre, 'Na seção "Sobre", clique no lápis e cole o texto inteiro. Se a seção não existir, use "Adicionar seção" e depois "Sobre".')}
+    <h2>3. Experiências</h2><p class="onde">Em cada experiência, clique no lápis e troque o cargo e a descrição pelos textos abaixo. Não mude datas nem empresa se já estiverem certas.</p>
+    ${(pf.experiencias || []).map(e => cx(`${esc(e.cargo)} · ${esc(e.empresa)}${e.periodo ? ' · ' + esc(e.periodo) : ''}`, e.descricao)).join('')}
+    ${(pf.certificacoes || []).length ? `<h2>4. Licenças e certificados</h2><p class="onde">Em "Adicionar seção", escolha "Licenças e certificados" e cadastre um por um, com a data de emissão e a validade.</p>
+      <ul class="certs">${pf.certificacoes.map(c => `<li><b>${esc(c.nome)}</b>${c.emissor ? ' · ' + esc(c.emissor) : ''}${c.emissao ? ' · emissão ' + esc(c.emissao) : ''}${c.validade ? ' · validade ' + esc(c.validade) : ' · <span style="color:var(--gold-l)">coloque a validade</span>'}</li>`).join('')}</ul>` : ''}
+    <h2>5. Competências</h2>${cx('Competências, em ordem de importância', lista(pf.competencias), 'Em "Adicionar seção", escolha "Competências" e cadastre na ordem abaixo. Depois fixe as 3 primeiras como principais.')}
+    ${(pf.formacao || []).length ? `<h2>6. Formação</h2><ul class="certs">${pf.formacao.map(f => `<li><b>${esc(f.curso)}</b>${f.instituicao ? ' · ' + esc(f.instituicao) : ''}${f.periodo ? ' · ' + esc(f.periodo) : ''}</li>`).join('')}</ul>` : ''}
+    ${(pf.idiomas || []).length ? `<h2>7. Idiomas</h2><ul class="certs">${pf.idiomas.map(i => `<li><b>${esc(i.idioma)}</b> · ${esc(i.nivel)}</li>`).join('')}</ul>` : ''}
+    <h2>8. Banner</h2><p class="onde">Baixe a imagem e, no perfil, clique no lápis da imagem de capa (em cima, atrás da sua foto) para trocar.</p>
+    <canvas id="banner" width="1584" height="396" style="width:100%;height:auto;border:1px solid var(--border);border-radius:3px"></canvas>
+    <div class="baixar" style="margin-top:10px"><button class="btn" id="baixar-banner" type="button">Baixar o banner</button></div>
+    <h2>9. Configurações</h2><ol class="passos">${(pf.configuracoes || []).map(x => `<li>${esc(x)}</li>`).join('')}</ol>
+    ${pf.plano ? `<h2>10. Os próximos 30 dias</h2>
+      ${(pf.plano.seguir || []).length ? `<div class="rot">Quem seguir</div><ul>${pf.plano.seguir.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
+      ${(pf.plano.postar || []).length ? `<div class="rot">Ideias para publicar</div><ul>${pf.plano.postar.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
+      ${(pf.plano.rotina || []).length ? `<div class="rot">Rotina da semana</div><ul>${pf.plano.rotina.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}` : ''}
+    ${(pf.faltando || []).length ? `<h2>O que ainda falta para a sua área</h2><p>Isso a gente não coloca no perfil, porque você ainda não tem. É o caminho para o perfil ficar mais forte.</p><ul>${pf.faltando.map(f => `<li>${esc(f)}</li>`).join('')}</ul>` : ''}`;
+}
+// Banner do LinkedIn (1584x396): texto à direita, porque a foto do perfil cobre o canto esquerdo
+async function desenharBanner(b){
+  const c = document.getElementById('banner'); if (!c) return;
+  try { await document.fonts.load('700 64px "DM Sans"'); } catch (e) {}
+  const x = c.getContext('2d'), W = c.width, H = c.height;
+  const g = x.createLinearGradient(0, 0, W, H); g.addColorStop(0, '#0B1A2B'); g.addColorStop(1, '#14324F');
+  x.fillStyle = g; x.fillRect(0, 0, W, H);
+  x.strokeStyle = 'rgba(232,184,109,.10)'; x.lineWidth = 2;
+  for (let i = -H; i < W; i += 46) { x.beginPath(); x.moveTo(i, H); x.lineTo(i + H, 0); x.stroke(); }
+  x.fillStyle = '#C9933A'; x.fillRect(W - 150, 140, 80, 6);
+  x.textAlign = 'right'; x.fillStyle = '#F3EEE6';
+  let t = 72; x.font = `700 ${t}px "DM Sans", Arial, sans-serif`;
+  while (x.measureText(b.frase || '').width > 900 && t > 36) { t -= 2; x.font = `700 ${t}px "DM Sans", Arial, sans-serif`; }
+  x.fillText(b.frase || '', W - 70, 235);
+  x.fillStyle = '#E8B86D'; x.font = '600 30px "DM Sans", Arial, sans-serif'; x.fillText(b.apoio || '', W - 70, 290);
+  document.getElementById('baixar-banner').onclick = () => { const a = document.createElement('a'); a.download = 'banner-linkedin.png'; a.href = c.toDataURL('image/png'); a.click(); };
+}
 fetch('/api/curriculo.php', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({action:'entrega', t})})
   .then(async r => ({status:r.status, d:await r.json().catch(() => ({}))}))
   .then(({status, d}) => {
@@ -66,9 +112,14 @@ fetch('/api/curriculo.php', {method:'POST', headers:{'Content-Type':'application
     }
     const li = d.linkedin || {}, cons = d.consultoria || {};
     const exp = new Date(d.expira).toLocaleDateString('pt-BR');
-    app.innerHTML = `<div class="eyebrow">Currículo Sob Medida</div>
-      <h1>${esc(d.nome)}, o seu currículo está pronto</h1>
-      <p>Feito para a vaga de <strong style="color:var(--white)">${esc(d.objetivo)}</strong>. Os arquivos ficam disponíveis até ${exp}.</p>
+    const temCv = d.tem_curriculo !== false, pf = d.perfil;
+    const titulo = !temCv ? 'o seu LinkedIn está pronto' : pf ? 'o seu currículo e o seu LinkedIn estão prontos' : 'o seu currículo está pronto';
+    const eyebrow = !temCv ? 'LinkedIn Sob Medida' : pf ? 'Currículo + LinkedIn Sob Medida' : 'Currículo Sob Medida';
+    app.innerHTML = `<div class="eyebrow">${eyebrow}</div>
+      <h1>${esc(d.nome)}, ${titulo}</h1>
+      ${temCv ? `<p>Currículo feito para a vaga de <strong style="color:var(--white)">${esc(d.objetivo)}</strong>.${pf ? ` LinkedIn feito para a área de <strong style="color:var(--white)">${esc(d.area)}</strong>.` : ''} Tudo fica disponível até ${exp}.</p>`
+        : `<p>Perfil feito para a área de <strong style="color:var(--white)">${esc(d.area)}</strong>. Tudo fica disponível até ${exp}. A gente não tem acesso ao seu LinkedIn: você copia cada parte daqui e cola no seu perfil, na ordem abaixo.</p>`}
+      ${temCv ? `
       ${d.nota_antes != null ? `<div class="notas"><div class="nota"><b>${esc(d.nota_antes)}</b><span>Combinava com a vaga</span></div><div class="nota depois"><b>${esc(d.nota_depois)}</b><span>Combina agora</span></div></div>` : ''}
       <div class="baixar"><a class="btn" href="/api/curriculo.php?baixar=docx&t=${encodeURIComponent(t)}">Baixar em Word</a>
         <a class="btn ghost" href="/api/curriculo.php?baixar=pdf&t=${encodeURIComponent(t)}">Baixar em PDF</a></div>
@@ -85,9 +136,12 @@ fetch('/api/curriculo.php', {method:'POST', headers:{'Content-Type':'application
       ${(cons.entrevista || []).length ? `<h2>Para a entrevista</h2><ul>${cons.entrevista.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
       ${(d.videos || []).length ? `<h2>Assista antes de mandar o currículo</h2><p>Escolhi estes vídeos do canal Carreira Offshore pensando nesta vaga.</p><div class="videos">${d.videos.map(v => `<a class="video" href="https://www.youtube.com/watch?v=${encodeURIComponent(v.id)}" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/${encodeURIComponent(v.id)}/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><span><b>${esc(v.titulo)}</b>${v.porque ? esc(v.porque) : ''}</span></a>`).join('')}</div>` : ''}
       <div class="dica"><p><strong style="color:var(--white)">Na hora de enviar:</strong> se for por e-mail, coloque o nome da vaga no assunto e a carta no corpo da mensagem. E-mail sem assunto e sem texto vai para o fim da fila.</p></div>
+      ` : ''}
+      ${pf ? perfilHTML(pf, temCv) : ''}
       <h2>Próximos passos</h2>
       <p>Veja as <a href="/vagas/">vagas abertas hoje</a> e leia <a href="/artigos/curriculo-alinhado-vaga-offshore/">como deixar o currículo alinhado à vaga</a>. Para outra vaga, faça um <a href="/curriculo/">novo Currículo Sob Medida</a>.</p>`;
     app.querySelectorAll('.copiar').forEach(b => b.onclick = () => copiar(b, document.getElementById(b.dataset.c).textContent));
+    if (pf) desenharBanner(pf.banner || {});
   }).catch(() => { app.innerHTML = '<p>Não foi possível carregar agora. Tente de novo em instantes.</p>'; });
 </script>
 </body>
