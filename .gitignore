@@ -3,3 +3,8 @@ data/vagas-enviadas.json*
 data/config.json*
 __pycache__/
 data/cliques*.json*
+
+# entregas de video (grandes demais para o git)
+entrega/*.mp4
+entrega/*.mov
+entrega/*.zip
