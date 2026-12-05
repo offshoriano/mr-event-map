@@ -5,7 +5,8 @@ slug: cadeia-de-valor-oleo-e-gas
 data: 2026-12-07
 rascunho: não
 tema: Mercado
-foto: /assets/artigos/novembro-2026/china-cimc.jpg
+foto: /assets/artigos/cadeia-de-valor/infografico-cadeia.jpg
+capa_pronta: /assets/artigos/cadeia-de-valor/capa-compartilhamento.jpg
 palavras: cadeia de valor óleo e gás, upstream midstream downstream, o que é upstream, o que é downstream, mercado de petróleo explicado, capex opex, fid petróleo, quem compra no óleo e gás, fornecedores offshore, epc offshore, pré-sal produção, como vender para petrobras
 ---
 Durante 14 anos eu vi o óleo e gás de dentro da operação. Embarcado, vendo equipamento, projeto, instalação e lançamento de linha acontecendo na minha frente.
@@ -25,6 +26,8 @@ O jeito mais básico de dividir o óleo e gás é em três partes:
 **upstream → midstream → downstream**
 
 Muita gente decora isso e para por aí. O que interessa de verdade é entender onde o dinheiro é investido, onde o valor é criado e quem compra de quem em cada parte.
+
+{{imagem:/assets/artigos/cadeia-de-valor/infografico-cadeia.jpg|As três partes da cadeia do óleo e gás, o que acontece em cada uma, quem investe e onde estão os mercados para fornecedores.|Arte: MR Group}}
 
 ## Upstream: encontrar e produzir
 
@@ -46,8 +49,6 @@ Quando a resposta é sim, a empresa toma a **FID**, a decisão final de investim
 - logística, inspeção, manutenção e serviços.
 
 É aqui que aparece a maior parte das empresas que você encontra nas feiras do setor.
-
-{{imagem:/assets/artigos/novembro-2026/china-cimc.jpg|Comitiva brasileira na CIMC SOE, em Nantong, na China. Estaleiros entram na cadeia depois da decisão de investimento, quando o projeto vira contrato.|Foto: Matheus Rangel / MR Group}}
 
 ## Midstream: transportar e armazenar
 
@@ -112,6 +113,8 @@ Com essas respostas, você entende o negócio da empresa e sabe como conversar c
 ## Quem usa nem sempre é quem compra
 
 Um mapa simples ajuda a enxergar a cadeia de compras:
+
+{{imagem:/assets/artigos/cadeia-de-valor/infografico-quem-compra.jpg|O caminho de uma compra num projeto offshore e o exemplo de uma válvula num FPSO novo.|Arte: MR Group}}
 
 - **Operadora:** tem o capital e a licença, explora, desenvolve e produz.
 - **EPCs, integradores e grandes contratadas:** transformam partes do projeto em engenharia, fabricação, construção e instalação.
