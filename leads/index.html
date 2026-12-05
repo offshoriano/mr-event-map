@@ -359,14 +359,14 @@ function painelAnalises(){
   apost({action:'painel', senha}).then(d => {
     const A = d.analises || [], prontas = A.filter(a => a.nota != null);
     const media = prontas.length ? Math.round(prontas.reduce((s, a) => s + a.nota, 0) / prontas.length) : 0;
-    $('#conteudo').innerHTML = `<p class="sub" style="margin-top:16px">Quem testou o currículo numa vaga do site. Cada pessoa aqui viu os erros do próprio currículo e recebeu a oferta do Currículo Sob Medida: é o melhor público para você chamar.</p>
+    $('#conteudo').innerHTML = `<p class="sub" style="margin-top:16px">Quem testou o currículo numa vaga do site ou o perfil do LinkedIn em /linkedin/. Cada pessoa aqui viu os erros do próprio currículo e recebeu a oferta do Currículo Sob Medida: é o melhor público para você chamar.</p>
       <div class="kpis"><div class="kpi"><b>${A.length}</b><span>Análises no total</span></div><div class="kpi"><b>${d.hoje} de ${d.teto}</b><span>Hoje, do limite diário</span></div>
       <div class="kpi"><b>${media}</b><span>Nota média</span></div><div class="kpi"><b>${A.filter(a => Date.now() - new Date(a.data) < 7 * 864e5).length}</b><span>Últimos 7 dias</span></div></div>
       <div class="bar"><label class="note" style="margin:0">Limite de análises por dia (cada uma custa uns R$ 0,30)</label><input id="an-teto" type="number" min="0" max="1000" value="${d.teto}" style="width:90px"><button class="btn" id="an-salvar" type="button">Salvar</button><span class="note" id="an-msg" style="margin:0"></span></div>
       <div class="tbl">${A.length ? `<table><thead><tr><th>Data</th><th>Pessoa</th><th>Vaga</th><th>Nota</th></tr></thead><tbody>${A.map(a => `<tr>
         <td class="m">${new Date(a.data).toLocaleString('pt-BR', {dateStyle:'short', timeStyle:'short'})}</td>
         <td><b>${esc(a.nome)}</b><br><a href="mailto:${esc(a.email)}" style="color:var(--gold-l)">${esc(a.email)}</a></td>
-        <td>${esc(a.vaga)}<br><span class="m">${esc(a.empresa)}${a.vaga_completa ? '' : ' · sem anúncio completo'}</span></td>
+        <td>${a.tipo === 'linkedin' ? '<span class="m" style="color:var(--gold-l)">LinkedIn</span> · ' : ''}${esc(a.vaga)}<br><span class="m">${esc(a.empresa)}${a.vaga_completa ? '' : ' · sem anúncio completo'}</span>${a.interesse ? '<br><b style="color:#7fdc7f">Pediu o LinkedIn Sob Medida</b>' : ''}</td>
         <td class="m">${a.nota != null ? '<b style="font-size:18px;color:var(--white)">' + a.nota + '</b>' : a.situacao === 'erro' ? '<span style="color:#ef7a7a" title="' + esc(a.erro || '') + '">erro</span>' : 'analisando'}</td></tr>`).join('')}</tbody></table>` : '<p style="padding:24px;color:var(--muted)">Nenhuma análise ainda.</p>'}</div>`;
     $('#an-salvar').onclick = () => apost({action:'config', senha, teto:+$('#an-teto').value}).then(r => { $('#an-msg').textContent = r.ok ? 'Salvo' : 'Erro ao salvar'; });
   }).catch(() => { $('#conteudo').innerHTML = '<p class="note">Não foi possível carregar as análises.</p>'; });
