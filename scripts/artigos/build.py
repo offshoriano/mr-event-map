@@ -165,7 +165,7 @@ def cabeca(titulo, desc, url, imagem, extra='', noindex=False):
 </head>
 <body>
 <nav><a class="logo" href="/"><img src="/assets/mr-solutions-branco.png" alt="MR Group" width="34" height="28"><span>Artigos</span></a>
-<div class="links"><a href="/artigos/">Artigos</a><a href="/vagas/">Vagas</a><a href="/curriculo/">Currículo</a><a href="/#calendar-main">Agenda</a><a href="/guia/">Guia</a></div></nav>
+<div class="links"><a href="/artigos/">Artigos</a><a href="/vagas/">Vagas</a><a href="/curriculo/">Currículo</a><a href="/linkedin/">LinkedIn</a><a href="/#calendar-main">Agenda</a><a href="/guia/">Guia</a></div></nav>
 """
 
 RODAPE = """<footer>MR Group · Conhecimento que conecta. <a href="/sobre/">Sobre</a> · <a href="/vagas/">Vagas</a> · <a href="/artigos/">Artigos</a><p style="margin-top:10px;font-size:12px;line-height:2"><a href="https://www.instagram.com/matheus_rangel/" target="_blank" rel="noopener" style="color:inherit">Instagram</a> · <a href="https://www.linkedin.com/in/omatheusrangel/" target="_blank" rel="noopener" style="color:inherit">LinkedIn</a> · <a href="https://www.youtube.com/@carreiraoffshore" target="_blank" rel="noopener" style="color:inherit">YouTube</a> · <a href="/contato/" style="color:inherit">Fale com a gente</a> · <a href="/privacidade/" style="color:inherit">Privacidade</a> · <a href="/termos/" style="color:inherit">Termos de uso</a></p></footer>
