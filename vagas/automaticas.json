@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T18:51:52+00:00",
+ "atualizado": "2026-12-06T18:48:25+00:00",
  "fontes": [
   {
    "empresa": "PRIO",
@@ -18,7 +18,7 @@
   },
   {
    "empresa": "Foresea",
-   "vagas": 13,
+   "vagas": 12,
    "ok": true
   },
   {
@@ -38,7 +38,7 @@
   },
   {
    "empresa": "Constellation",
-   "vagas": 9,
+   "vagas": 8,
    "ok": true
   },
   {
@@ -118,7 +118,7 @@
   },
   {
    "empresa": "Baker Hughes",
-   "vagas": 10,
+   "vagas": 9,
    "ok": true
   },
   {
@@ -1228,32 +1228,6 @@
     [
      "NVZzQiqt8_w",
      "Fala de sondador e equipe de perfuração, a função desta vaga."
-    ],
-    [
-     "wNai9-JZxOI",
-     "Vídeo do canal sobre a Foresea. Ajuda a chegar preparado na entrevista."
-    ]
-   ]
-  },
-  {
-   "id": "foresea-marinheiro-de-m-quinas-oiler-82346",
-   "titulo": "Marinheiro de máquinas | Oiler",
-   "empresa": "Foresea",
-   "local": "Macaé, RJ",
-   "link": "https://foresea.gupy.io/jobs/12682432",
-   "regime": "Offshore",
-   "area": "Marítimo",
-   "tema": "maritimo",
-   "banco": false,
-   "vistaEm": "2026-10-15",
-   "videos": [
-    [
-     "WP-YqW9rW3E",
-     "Fala de oficial e marinheiro de máquinas, a função desta vaga."
-    ],
-    [
-     "mXqvw28koz4",
-     "Fala de oficial e marinheiro de máquinas, a função desta vaga."
     ],
     [
      "wNai9-JZxOI",
@@ -5474,32 +5448,6 @@
    ]
   },
   {
-   "id": "baker-hughes-test-engineer-qualification-lpb-54237",
-   "titulo": "Test Engineer -  Qualification (LPB)",
-   "empresa": "Baker Hughes",
-   "local": "Rio de Janeiro, RJ",
-   "link": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-RJ-RIO-DE-JANEIRO-RETIC-ILHA-DO-FUNDAO-R36-2757/Test-Engineer----Qualification--LPB-_R162797",
-   "regime": "Onshore",
-   "area": "Engenharia",
-   "tema": "engenharia",
-   "banco": false,
-   "vistaEm": "2026-12-05",
-   "videos": [
-    [
-     "9ZlICqIBUMg",
-     "Fala de engenharia, a função desta vaga."
-    ],
-    [
-     "0uMWC3VBm8A",
-     "Fala de engenharia, a função desta vaga."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
    "id": "brava-energia-analista-ambiental-pleno-25509",
    "titulo": "Analista Ambiental Pleno",
    "empresa": "Brava Energia",
@@ -7052,32 +7000,6 @@
     [
      "0uMWC3VBm8A",
      "Fala de técnico de segurança, a função desta vaga."
-    ],
-    [
-     "jurHKwqu7lg",
-     "Vídeo do canal sobre a Constellation. Ajuda a chegar preparado na entrevista."
-    ]
-   ]
-  },
-  {
-   "id": "constellation-estagi-rio-de-ti-infra-13135",
-   "titulo": "Estagiário de TI Infra",
-   "empresa": "Constellation",
-   "local": "Rio de Janeiro, RJ",
-   "link": "https://theconstellation.gupy.io/jobs/12651869",
-   "regime": "Onshore",
-   "area": "Trainee e estágio",
-   "tema": "trainee",
-   "banco": false,
-   "vistaEm": "2026-11-16",
-   "videos": [
-    [
-     "iKkxsnu9rZ8",
-     "Fala de estágio, trainee e primeiro emprego, a função desta vaga."
-    ],
-    [
-     "4eWz_1hX3OI",
-     "Fala de estágio, trainee e primeiro emprego, a função desta vaga."
     ],
     [
      "jurHKwqu7lg",
@@ -9036,6 +8958,32 @@
    ]
   },
   {
+   "id": "halliburton-landmark-34577",
+   "titulo": "Landmark",
+   "empresa": "Halliburton",
+   "local": "Rio de Janeiro, RJ",
+   "link": "https://jobs.halliburton.com/job/Rio-de-Janeiro-Brazil-RJ-Geomechanics-Consultant-Landmark-RJ-20011-000/1449788600/",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-11-11",
+   "videos": [
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ],
+    [
+     "eHqY18dRP8Q",
+     "As perguntas que mais aparecem na entrevista e como responder."
+    ]
+   ]
+  },
+  {
    "id": "halliburton-landmark-22899",
    "titulo": "Landmark",
    "empresa": "Halliburton",
@@ -9067,32 +9015,6 @@
    "empresa": "Halliburton",
    "local": "Rio de Janeiro, RJ",
    "link": "https://jobs.halliburton.com/job/Rio-de-Janeiro-Brazil-RJ-Geology-Consultant-Landmark-RJ-20011-000/1449783200/",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-11-11",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
-   "id": "halliburton-landmark-34577",
-   "titulo": "Landmark",
-   "empresa": "Halliburton",
-   "local": "Rio de Janeiro, RJ",
-   "link": "https://jobs.halliburton.com/job/Rio-de-Janeiro-Brazil-RJ-Geomechanics-Consultant-Landmark-RJ-20011-000/1449788600/",
    "regime": "Onshore",
    "area": "Outras",
    "tema": "geral",
