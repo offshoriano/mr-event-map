@@ -53,60 +53,6 @@
     ]
   },
   {
-    "id": "oceanica-auxiliar-rov-trainee",
-    "titulo": "Auxiliar de ROV (Trainee)",
-    "empresa": "Oceânica",
-    "logo": "",
-    "local": "Rio das Ostras, RJ (base) e embarque",
-    "regime": "Base e embarcado",
-    "contrato": "Efetivo (CLT)",
-    "area": "Subsea / ROV",
-    "nivel": "Técnico, porta de entrada",
-    "publicada": "2026-11-30",
-    "destaque": true,
-    "link": "https://sejaoceanica.gupy.io/jobs/12683454",
-    "resumo": "A Oceânica abriu o programa de trainee de ROV, a porta de entrada para quem quer trabalhar com os robôs submarinos que operam no fundo do mar. Você começa ajudando os operadores na manutenção e na operação do ROV e das ferramentas, aprende sob supervisão e vai ganhando base para crescer na função. Não pede experiência offshore. O filtro está no curso técnico industrial completo com CFT válido e no inglês intermediário, que vai ser testado. CBSP, T-HUET e conhecimento de elétrica e eletrônica contam a favor. Precisa morar em Macaé, Rio das Ostras ou perto.",
-    "atividades": [
-      "Auxiliar os operadores na manutenção, operação e conservação do ROV, das ferramentas e dos sistemas ligados a ele",
-      "Fazer, sob supervisão, manutenção de compressores, motores, guinchos hidráulicos e pneumáticos, blocos de manifold e unidades hidráulicas",
-      "Executar pintura e conservação dos sistemas e ferramentas do ROV",
-      "Acompanhar testes e verificar o funcionamento das máquinas",
-      "Seguir o checklist do plano de manutenção e manter o local de trabalho organizado"
-    ],
-    "requisitos": [
-      "Curso técnico industrial completo, com registro no CFT válido",
-      "Inglês intermediário (vai ser testado)",
-      "Morar em Macaé, Rio das Ostras ou proximidades",
-      "Desejável: CBSP e T-HUET",
-      "Desejável: conhecimento em eletrônica e elétrica"
-    ],
-    "beneficios": [
-      "Vale alimentação ou refeição",
-      "Plano de saúde e odontológico",
-      "Seguro de vida",
-      "Gympass",
-      "Curso de inglês"
-    ],
-    "pcd": false,
-    "videos": [
-      {
-        "id": "XlYqMgV9xZ4",
-        "titulo": "Como a Petrobras começou a mapear o fundo do oceano",
-        "porque": "Mostra na prática o que é um ROV e como ele trabalha no fundo do mar."
-      },
-      {
-        "id": "Zi2bo-dNjRY",
-        "titulo": "As portas que o inglês abre no mercado offshore",
-        "porque": "A vaga testa o seu inglês. Vale chegar preparado."
-      },
-      {
-        "id": "L4tLtbXr37A",
-        "titulo": "A prova prática do CBSP e T-HUET",
-        "porque": "São os cursos que a vaga coloca como diferencial."
-      }
-    ]
-  },
-  {
     "id": "halliburton-deep-program-2027",
     "titulo": "DEEP Program Brazil 2027 (programa para recém-formados)",
     "empresa": "Halliburton",
@@ -151,6 +97,50 @@
         "id": "_JguAbT9zDs",
         "titulo": "Como se dar bem em uma entrevista para vaga offshore",
         "porque": "Postura e respostas que fazem diferença na reta final do processo."
+      }
+    ]
+  },
+  {
+    "id": "nsg-epc-16-vagas-rio-macae",
+    "titulo": "16 vagas para projetos EPC offshore (gestão, planejamento, qualidade e fabricação)",
+    "empresa": "NSG Engenharia",
+    "logo": "",
+    "local": "Rio de Janeiro e Macaé, RJ",
+    "regime": "Escritório de projeto e fabricação",
+    "contrato": "A confirmar com a empresa",
+    "area": "Engenharia e projetos",
+    "nivel": "Pleno e sênior",
+    "publicada": "2026-12-07",
+    "inscricoesAte": "2027-01-06",
+    "link": "mailto:cv@nsgeng.com?subject=(coloque%20aqui%20o%20nome%20da%20vaga)",
+    "resumo": "A NSG ganhou, junto com empresas parceiras, vários projetos EPC de operadoras no Brasil para revitalizar o topside de plataformas que já estão produzindo: equipamentos e módulos novos, tubulação, elétrica, instrumentação, automação, sistemas de segurança e estrutura. Para tocar esses projetos, está montando o time no Rio de Janeiro e em Macaé, com 16 vagas. São funções de gestão de projeto, planejamento, custos, documentação, comissionamento, qualidade e fabricação. Quem já trabalhou em projeto offshore multidisciplinar de plataforma em operação (brownfield) sai na frente. O anúncio foi publicado em inglês, então mande o currículo pronto para ser lido em inglês, com o nome da vaga no assunto do e-mail.",
+    "atividades": [
+      "Gestão de projeto, Rio de Janeiro: EPC Project Manager (2), EPC Deputy Project Manager (1), Project Planner (2), Cost Controller (2), Document Controller (2) e Commissioning Coordinator (1)",
+      "Qualidade e fabricação: QA/QC Manager de projetos EPC (1), no Rio de Janeiro; Fabrication Coordinator (2) e QA/QC Inspector de estruturas metálicas e tubulação (3), em Macaé"
+    ],
+    "requisitos": [
+      "Experiência em projetos offshore multidisciplinares de revitalização de plataformas em operação (brownfield) é um grande diferencial",
+      "Para QA/QC Inspector: certificação FBTS ou SNQC obrigatória",
+      "Inglês para trabalhar com o anúncio e o time do projeto",
+      "Mandar o currículo para cv@nsgeng.com com o nome da vaga no assunto"
+    ],
+    "beneficios": [],
+    "pcd": false,
+    "videos": [
+      {
+        "id": "sMTU-gjxcLU",
+        "titulo": "Como alinhar meu currículo para uma vaga offshore",
+        "porque": "Com 16 funções diferentes, o currículo precisa mirar uma só."
+      },
+      {
+        "id": "ugale_zUK8M",
+        "titulo": "Aplicar currículo em inglês ou português?",
+        "porque": "O anúncio é em inglês. Vale decidir antes de mandar."
+      },
+      {
+        "id": "Zi2bo-dNjRY",
+        "titulo": "As portas que o inglês abre no mercado offshore",
+        "porque": "Projeto EPC com operadora costuma ter o inglês no dia a dia."
       }
     ]
   },
@@ -301,101 +291,6 @@
     ]
   },
   {
-    "id": "weatherford-tecnico-operacoes-subsea-macae",
-    "titulo": "Técnico de Operações e Manutenção 2 (Subsea)",
-    "empresa": "Weatherford",
-    "logo": "",
-    "local": "Macaé, RJ",
-    "regime": "Offshore, turnos de 12 horas",
-    "contrato": "A confirmar com a empresa",
-    "area": "Mecânica e manutenção",
-    "nivel": "Técnico com CFT ativo",
-    "publicada": "2026-11-23",
-    "inscricoesAte": "2026-12-09",
-    "link": "https://www.linkedin.com/jobs/view/4487572520/",
-    "resumo": "A Weatherford procura técnico de operações e manutenção para a linha subsea, em Macaé, com escala offshore. O trabalho é preparar, montar, operar, testar e desmontar os equipamentos usados nas operações, com inspeção e manutenção básica em campo. Pede técnico com CFT ativo e leitura de desenhos elétricos, pneumáticos e hidráulicos. Experiência em óleo e gás conta ponto, mas não é obrigatória, e morar em Macaé ou Rio das Ostras é diferencial. A candidatura é pelo LinkedIn.",
-    "atividades": [
-      "Preparar, montar, operar, testar e desmontar equipamentos das operações offshore",
-      "Inspeções visuais e funcionais em equipamentos",
-      "Apoiar mobilização e manutenção básica em campo",
-      "Cumprir procedimentos operacionais e de QHSE",
-      "Trabalhar em escala offshore de 12 horas, junto com engenheiros e supervisores"
-    ],
-    "requisitos": [
-      "Curso técnico completo com CFT ativo",
-      "Leitura de desenhos técnicos elétricos, pneumáticos e hidráulicos",
-      "Pacote Office intermediário",
-      "Disponibilidade para trabalhar embarcado",
-      "Diferencial: experiência em óleo e gás ou industrial e morar em Macaé, Rio das Ostras ou região"
-    ],
-    "beneficios": [],
-    "pcd": false,
-    "videos": [
-      {
-        "id": "vN0tv-N_fSo",
-        "titulo": "Manutenção offshore, cursos que fazem diferença",
-        "porque": "Os cursos que separam quem embarca de quem fica na fila."
-      },
-      {
-        "id": "iKkxsnu9rZ8",
-        "titulo": "Como trabalhar embarcado mesmo sem experiência",
-        "porque": "A vaga não exige experiência em óleo e gás. Veja como se posicionar."
-      },
-      {
-        "id": "Vn2yBVRC-t0",
-        "titulo": "CBSP, o curso básico para trabalhar embarcado",
-        "porque": "Para embarcar você vai precisar do CBSP e do T-HUET."
-      }
-    ]
-  },
-  {
-    "id": "ventura-ndt-tecnico-mecanica-cabo-frio",
-    "titulo": "Técnico em Mecânica (offshore)",
-    "empresa": "Ventura NDT",
-    "logo": "",
-    "local": "Cabo Frio, RJ (offshore)",
-    "regime": "Embarcado",
-    "contrato": "A confirmar com a empresa",
-    "area": "Mecânica e manutenção",
-    "nivel": "Técnico com CFT ativo e experiência em carteira",
-    "publicada": "2026-11-18",
-    "inscricoesAte": "2026-12-04",
-    "link": "mailto:recrutamento@venturandt.com.br?subject=T%C3%A9cnico%20em%20Mec%C3%A2nica",
-    "resumo": "A Ventura NDT, empresa de ultrassom industrial e inspeção, procura técnico em mecânica para trabalho offshore com base em Cabo Frio. É vaga para quem já tem estrada: pede CFT ativo, experiência comprovada em carteira com equipamentos rotativos, selos mecânicos, rolamentos e sistemas pneumáticos e hidráulicos, além de CBSP e T-HUET em dia. A candidatura é por e-mail, com o título da vaga no assunto, e a empresa pede que só mande quem está dentro dos requisitos.",
-    "atividades": [
-      "Manutenção de equipamentos rotativos",
-      "Selos mecânicos e rolamentos",
-      "Sistemas pneumáticos e eletropneumáticos",
-      "Sistemas hidráulicos e eletro-hidráulicos"
-    ],
-    "requisitos": [
-      "Técnico em mecânica com CFT ativo",
-      "Experiência comprovada em carteira de trabalho (CTPS)",
-      "Experiência em equipamentos rotativos, selos mecânicos, rolamentos e sistemas pneumáticos, eletropneumáticos, eletro-hidráulicos e hidráulicos",
-      "CBSP e T-HUET válidos",
-      "Currículo para recrutamento@venturandt.com.br com o título da vaga no assunto"
-    ],
-    "beneficios": [],
-    "pcd": false,
-    "videos": [
-      {
-        "id": "3yOdA-HnSeg",
-        "titulo": "Se você é mecânico, precisa ver esse vídeo",
-        "porque": "O que não pode faltar no currículo de um mecânico para passar na triagem."
-      },
-      {
-        "id": "vN0tv-N_fSo",
-        "titulo": "Manutenção offshore, cursos que fazem diferença",
-        "porque": "Os cursos que separam quem embarca de quem fica na fila."
-      },
-      {
-        "id": "Vn2yBVRC-t0",
-        "titulo": "CBSP, o curso básico para trabalhar embarcado",
-        "porque": "A vaga exige CBSP e T-HUET em dia. Veja como tirar ou renovar."
-      }
-    ]
-  },
-  {
     "id": "estaleiro-maua-eletricista-eto-niteroi",
     "titulo": "Eletricista / ETO (Electro-Technical Officer)",
     "empresa": "Estaleiro Mauá",
@@ -450,327 +345,6 @@
         "id": "sMTU-gjxcLU",
         "titulo": "Como alinhar meu currículo para uma vaga offshore",
         "porque": "Ajuste o currículo para a vaga antes de se candidatar."
-      }
-    ]
-  },
-  {
-    "id": "nsg-engenharia-18-vagas-subsea-offshore",
-    "titulo": "18 vagas de engenharia subsea e offshore (júnior, pleno e sênior)",
-    "empresa": "NSG Engenharia",
-    "logo": "",
-    "local": "Rio de Janeiro, RJ",
-    "regime": "Escritório de engenharia",
-    "contrato": "A confirmar com a empresa",
-    "area": "Engenharia",
-    "nivel": "Júnior, pleno e sênior",
-    "publicada": "2026-11-06",
-    "inscricoesAte": "2026-12-06",
-    "link": "mailto:cv@nsgeng.com?subject=Candidatura%20-%20(coloque%20aqui%20o%20nome%20da%20vaga)",
-    "resumo": "A NSG Engenharia abriu 18 vagas nas equipes de engenharia subsea e offshore, no Rio de Janeiro. Tem vaga de júnior a sênior, então serve tanto para quem se formou há pouco quanto para quem já tem estrada em análise de instalação, operações submarinas e estrutura offshore. A candidatura é por e-mail: mande o currículo para cv@nsgeng.com com o nome exato da vaga no assunto. Um currículo para cada vaga, ajustado para ela, faz diferença aqui.",
-    "atividades": [
-      "Subsea Installation Analysis Engineer: júnior (1), pleno (1) e sênior (1)",
-      "Subsea Operations Engineer: júnior (1), pleno (1) e sênior (1)",
-      "Subsea Project Engineer (2)",
-      "Offshore Structural Engineer, análise e projeto: júnior (1), pleno (2) e sênior (1)",
-      "Offshore Project Engineer (2)",
-      "Projetista sênior 2D e 3D: 2 no subsea e 2 no offshore"
-    ],
-    "requisitos": [
-      "Formação em engenharia para as vagas de engenheiro; projetista com experiência em 2D e 3D para as de desenho",
-      "Nível de experiência de acordo com a vaga: júnior, pleno ou sênior",
-      "Inglês: o anúncio é todo em inglês, então espere que seja cobrado",
-      "Enviar o currículo para cv@nsgeng.com com o nome da vaga no assunto do e-mail"
-    ],
-    "beneficios": [],
-    "pcd": false,
-    "videos": [
-      {
-        "id": "9ZlICqIBUMg",
-        "titulo": "Como conquistar uma vaga de engenheiro trainee offshore",
-        "porque": "O que as empresas olham no currículo de engenharia, principalmente no nível júnior."
-      },
-      {
-        "id": "sMTU-gjxcLU",
-        "titulo": "Como alinhar meu currículo para uma vaga offshore",
-        "porque": "São vagas diferentes na mesma empresa. Ajuste o currículo para a que você escolher."
-      },
-      {
-        "id": "ZEIQ2xRUfqQ",
-        "titulo": "O inglês que todo trabalhador offshore fala",
-        "porque": "O anúncio é em inglês. Chegue preparado para a entrevista."
-      }
-    ]
-  },
-  {
-    "id": "macnor-auxiliar-de-mecanico-niteroi",
-    "titulo": "Auxiliar de Mecânico",
-    "empresa": "Macnor Marine",
-    "logo": "",
-    "local": "Niterói, RJ",
-    "regime": "Oficina e a bordo, com embarques eventuais",
-    "contrato": "A confirmar com a empresa",
-    "area": "Mecânica e manutenção",
-    "nivel": "Ensino médio e técnico em andamento",
-    "publicada": "2026-10-28",
-    "inscricoesAte": "2026-11-27",
-    "link": "https://macnor.gupy.io/jobs/12797886",
-    "resumo": "A Macnor Marine faz manutenção e assistência técnica em embarcações e unidades offshore, e abriu vaga de auxiliar de mecânico na equipe de propulsão, em Niterói. Não pede experiência. Pede ensino médio e técnico em mecânica, eletromecânica ou manutenção, que pode estar em andamento. O trabalho é em oficina e a bordo, com embarques eventuais, e quem já tem CBSP, T-HUET e CNH sai na frente. É uma porta de entrada real para quem quer chegar na praça de máquinas.",
-    "atividades": [
-      "Auxiliar na desmontagem, inspeção, limpeza, medição de folgas e montagem de equipamentos",
-      "Ajudar nas manutenções preventivas e corretivas, a bordo ou na oficina",
-      "Organizar e preparar ferramentas manuais, pneumáticas, elétricas e instrumentos de medição (paquímetro, micrômetro, relógio comparador)",
-      "Manter a oficina e a praça de máquinas limpas e organizadas",
-      "Cumprir as normas de segurança do setor naval, como a NR-34 e o uso de EPI"
-    ],
-    "requisitos": [
-      "Ensino médio completo",
-      "Técnico em mecânica, eletromecânica, manutenção ou área parecida, em andamento ou concluído (SENAI é bem-vindo)",
-      "Não exige experiência; manutenção industrial, automotiva pesada ou naval conta ponto",
-      "Noção de desenho técnico mecânico, instrumentos de medição e motor a combustão",
-      "Disponibilidade para embarques eventuais, emergências e serviço em estaleiros e portos",
-      "Diferencial: CBSP e T-HUET válidos e CNH"
-    ],
-    "beneficios": [],
-    "pcd": false,
-    "videos": [
-      {
-        "id": "AFQCQwo_5Kc",
-        "titulo": "Mecânico offshore, como embarcar do absoluto zero",
-        "porque": "O caminho de quem começa como auxiliar e quer chegar no embarque."
-      },
-      {
-        "id": "3yOdA-HnSeg",
-        "titulo": "Se você é mecânico, precisa ver esse vídeo",
-        "porque": "O que não pode faltar no currículo de mecânico para passar na triagem."
-      },
-      {
-        "id": "Vn2yBVRC-t0",
-        "titulo": "CBSP, o curso básico para trabalhar embarcado",
-        "porque": "A vaga cita CBSP e T-HUET como diferencial. Veja como tirar."
-      }
-    ]
-  },
-  {
-    "id": "newinter-homem-de-area-movimentacao-carga",
-    "titulo": "Homem de Área - Movimentação de Carga (Rigger)",
-    "empresa": "Newinter",
-    "logo": "",
-    "local": "Macaé, RJ",
-    "regime": "A confirmar com a empresa",
-    "contrato": "Efetivo",
-    "area": "Movimentação de carga",
-    "nivel": "Ensino médio e curso de homem de área",
-    "publicada": "2026-10-21",
-    "inscricoesAte": "2026-11-20",
-    "link": "mailto:cadastro@newinter.com.br?subject=Homem%20de%20%C3%81rea%20-%20Movimenta%C3%A7%C3%A3o%20de%20Carga",
-    "resumo": "A Newinter está contratando homem de área para o setor de movimentação de carga. É porta de entrada: pede ensino médio e o curso de homem de área, e quem já tem o curso de sinaleiro amarrador (rigger) sai na frente. Só para quem mora em Macaé, Rio das Ostras ou Carapebus.",
-    "atividades": [
-      "Auxiliar na movimentação, transporte, carga e descarga de materiais e equipamentos",
-      "Amarrar, fixar e desamarrar cargas seguindo os procedimentos",
-      "Auxiliar no posicionamento e na organização das cargas para içamento",
-      "Inspecionar visualmente os acessórios de movimentação",
-      "Sinalizar e se comunicar com a operação durante o içamento",
-      "Identificar riscos e condições inseguras e usar os EPIs"
-    ],
-    "requisitos": [
-      "Ensino médio completo, com comprovação",
-      "Curso de homem de área",
-      "Desejável: curso de sinaleiro amarrador de cargas (rigger)",
-      "Morar em Macaé, Rio das Ostras ou Carapebus",
-      "Trabalho em equipe, comunicação e organização"
-    ],
-    "beneficios": [
-      "Plano de saúde e odontológico",
-      "Refeitório na empresa",
-      "Transporte da empresa",
-      "Seguro de vida",
-      "Gympass",
-      "Convênio educacional"
-    ],
-    "pcd": false,
-    "videos": [
-      {
-        "id": "S3f4xuHKtQM",
-        "titulo": "Cursos na área de movimentação de carga",
-        "porque": "Quais cursos pesam para homem de área e rigger, o diferencial que a vaga pede."
-      },
-      {
-        "id": "-Fg2KN6627E",
-        "titulo": "Salários offshore: quanto ganha um homem de área?",
-        "porque": "Quanto paga a função e para onde ela leva na carreira."
-      },
-      {
-        "id": "nfoK6jz77RQ",
-        "titulo": "Investimento para se qualificar como homem de área",
-        "porque": "Quanto custa tirar os cursos da vaga e por onde começar."
-      }
-    ]
-  },
-  {
-    "id": "halliburton-sondador-sph-mossoro",
-    "titulo": "Operador de Serviços HWO (Sondador de SPH)",
-    "empresa": "Halliburton",
-    "logo": "",
-    "local": "Mossoró, RN",
-    "regime": "Em terra (sonda de produção terrestre)",
-    "contrato": "Efetivo, tempo integral",
-    "area": "Perfuração e poços",
-    "nivel": "Com experiência em sonda",
-    "publicada": "2026-10-21",
-    "inscricoesAte": "2026-11-20",
-    "link": "https://careers.halliburton.com/job/mossoro/brazil-mossoro-operador-de-servicos-hwo-sondador-de-sph/543/102225216896",
-    "resumo": "A Halliburton está contratando sondador para a linha de serviços HWO (Hydraulic Workover), em sonda de produção terrestre (SPH) que atende a Petrobras em Mossoró. É vaga para quem já tem rodagem em sonda: você lidera a equipe no poço, opera a sonda e o console do BOP e cuida da desmontagem, mobilização e montagem do equipamento.",
-    "atividades": [
-      "Liderar a equipe da sonda nas operações no poço, seguindo as normas de SMS da Petrobras",
-      "Operar a sonda, o guincho de contrapeso, o console do BOP e o macaco hidráulico HWO",
-      "Fazer testes hidrostáticos no BOP antes e depois do serviço, incluindo manutenção preventiva",
-      "Monitorar parâmetros e cálculos de controle de poço durante as operações",
-      "Coordenar desmontagem, mobilização e montagem (DMM) da sonda",
-      "Operar guindaste e içamento com segurança",
-      "Fazer JSA, reuniões de segurança e treinar os assistentes de operador"
-    ],
-    "requisitos": [
-      "Curso técnico completo em mecânica, eletrônica ou área afim",
-      "CFT ativo",
-      "Pelo menos 1 ano de experiência em sondagem",
-      "Diferencial: experiência em sonda SPH e conhecimento dos procedimentos da Petrobras"
-    ],
-    "beneficios": [],
-    "pcd": false,
-    "videos": [
-      {
-        "id": "Ahai0Knbmtk",
-        "titulo": "Curso de well control",
-        "porque": "A vaga cobra controle de poço e operação do BOP. Esse é o curso que sustenta isso no currículo."
-      },
-      {
-        "id": "s0IT2LuUGvo",
-        "titulo": "10 equipamentos de perfuração que você precisa conhecer",
-        "porque": "BOP, guincho, bombas. O vocabulário que vai aparecer na entrevista técnica."
-      },
-      {
-        "id": "if-3ux6qhi8",
-        "titulo": "Os desafios da mudança: offshore para onshore",
-        "porque": "A vaga é em sonda terrestre. Aqui está o que muda na rotina de quem vem do mar ou vai para a terra."
-      }
-    ]
-  },
-  {
-    "id": "macnor-tecnico-overhaul-compressores",
-    "titulo": "Técnico de Serviços - Overhaul de Compressores HVAC-R",
-    "empresa": "Macnor Marine",
-    "logo": "",
-    "local": "Niterói, RJ",
-    "regime": "Oficina com embarques eventuais",
-    "contrato": "Efetivo (CLT)",
-    "area": "Mecânica e manutenção",
-    "nivel": "Com experiência em compressores",
-    "publicada": "2026-10-21",
-    "inscricoesAte": "2026-11-20",
-    "link": "https://macnor.gupy.io/jobs/12730804",
-    "resumo": "A Macnor Marine, que atende o mercado naval e offshore desde 2003, procura técnico para manutenção, revisão e overhaul de compressores de refrigeração e ar-condicionado. O trabalho é na oficina em Niterói, com atendimentos de campo e embarques eventuais em navios e plataformas.",
-    "atividades": [
-      "Avaliar os compressores recebidos e diagnosticar as condições mecânicas e elétricas",
-      "Definir se o reparo é viável, especificar peças e executar o overhaul completo",
-      "Instalar, manter, testar e comissionar sistemas de refrigeração e climatização (HVAC) em ambiente naval e offshore",
-      "Atuar em equipes de campo, em terra e a bordo",
-      "Elaborar relatórios técnicos dos serviços",
-      "Fazer a interface com a tripulação, clientes e equipe Macnor"
-    ],
-    "requisitos": [
-      "Técnico em Refrigeração e Climatização, Mecânica, Eletromecânica ou área correlata",
-      "CFT ou CREA ativo",
-      "Experiência comprovada em manutenção, reparo ou overhaul de compressores de refrigeração",
-      "Conhecimento de compressores alternativos semi-herméticos ou abertos, lubrificação, válvulas e motores elétricos",
-      "Metrologia e instrumentos de medição",
-      "Disponibilidade para viagens e embarques eventuais",
-      "Morar em Niterói ou perto",
-      "Diferencial: treinamento em compressores BITZER e experiência naval ou offshore"
-    ],
-    "beneficios": [
-      "Plano de saúde extensivo a cônjuge e filhos",
-      "Plano odontológico sem custo",
-      "Seguro de vida",
-      "Alimentação no local",
-      "Benefício mobilidade",
-      "Wellhub"
-    ],
-    "pcd": false,
-    "videos": [
-      {
-        "id": "3yOdA-HnSeg",
-        "titulo": "Se você é mecânico, precisa ver esse vídeo!",
-        "porque": "O que não pode faltar no currículo de um mecânico para passar na triagem."
-      },
-      {
-        "id": "vN0tv-N_fSo",
-        "titulo": "Manutenção offshore: cursos que podem ser um diferencial",
-        "porque": "A vaga valoriza certificação de fabricante. Veja quais cursos pesam na manutenção offshore."
-      },
-      {
-        "id": "AvGsd8A08UA",
-        "titulo": "Ilha Cast 03: mecânico em um PLSV",
-        "porque": "Como é a rotina de mecânico a bordo de navio, para quem vai encarar os embarques da vaga."
-      }
-    ]
-  },
-  {
-    "id": "brava-tecnico-mecanica-offshore",
-    "titulo": "Técnico de Mecânica Offshore",
-    "empresa": "Brava Energia",
-    "logo": "../assets/empresas/brava-energia.jpg",
-    "local": "Rio de Janeiro, RJ",
-    "regime": "Embarcado",
-    "contrato": "Efetivo (CLT)",
-    "area": "Manutenção",
-    "nivel": "Com experiência offshore",
-    "publicada": "2026-10-20",
-    "inscricoesAte": "2026-11-01",
-    "link": "https://bravaenergia.gupy.io/job/eyJqb2JJZCI6MTI0MDk0OTMsInNvdXJjZSI6ImxpbmtlZGluIn0=?jobBoardSource=linkedin",
-    "resumo": "A Brava Energia está contratando técnico de mecânica para manutenção a bordo de unidade marítima. É vaga para quem já tem rodagem offshore: você vai cuidar de bombas, válvulas, compressores, geradores, HPUs e sistemas hidráulicos, do topside à praça de máquinas, com autonomia para diagnosticar falha e resolver.",
-    "atividades": [
-      "Manutenção preventiva, preditiva e corretiva em bombas, válvulas, tubulações e sistemas hidráulicos, pneumáticos e rotativos",
-      "Apoio em inspeção e manutenção de geradores, compressores, vasos de pressão, bombas de injeção de água, HPUs e motores",
-      "Diagnóstico de falhas e execução dos reparos",
-      "Troca de rolamentos, buchas, rotores e guarnições, lubrificação e alinhamento de acionadores",
-      "Usinagem em torno, fresadora e furadeira, e pequenos reparos com solda elétrica e oxiacetilênica",
-      "Montagem e desmontagem de equipamentos, tubulações, flanges e conexões de processo",
-      "Registro das intervenções e relatórios técnicos",
-      "Brigada de emergência da unidade"
-    ],
-    "requisitos": [
-      "Técnico em Mecânica com registro ativo no CREA",
-      "Experiência com sistemas hidráulicos e mecânicos onshore ou offshore",
-      "Experiência como mecânico em instalação offshore",
-      "Inglês intermediário"
-    ],
-    "beneficios": [
-      "Vale refeição e alimentação de R$ 2.500",
-      "Cartão flexível de R$ 600",
-      "PLR",
-      "Previdência privada",
-      "Plano de saúde e odontológico",
-      "Wellhub ou TotalPass",
-      "Seguro de vida",
-      "Auxílio creche, escola ou babá",
-      "Licença maternidade e paternidade estendidas"
-    ],
-    "pcd": true,
-    "videos": [
-      {
-        "id": "3yOdA-HnSeg",
-        "titulo": "Se você é mecânico, precisa ver esse vídeo!",
-        "porque": "O que não pode faltar no currículo de um mecânico para passar na triagem."
-      },
-      {
-        "id": "eHqY18dRP8Q",
-        "titulo": "Perguntas feitas em uma entrevista para vaga offshore",
-        "porque": "As perguntas que mais aparecem na entrevista e como responder."
-      },
-      {
-        "id": "ZEIQ2xRUfqQ",
-        "titulo": "O inglês que todo trabalhador offshore fala",
-        "porque": "A vaga pede inglês intermediário. Aqui está o vocabulário que você usa a bordo."
       }
     ]
   }
