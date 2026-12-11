@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T01:00:55+00:00",
+ "atualizado": "2026-12-11T03:40:58+00:00",
  "fontes": [
   {
    "empresa": "PRIO",
@@ -8,7 +8,7 @@
   },
   {
    "empresa": "Brava Energia",
-   "vagas": 14,
+   "vagas": 17,
    "ok": true
   },
   {
@@ -23,7 +23,7 @@
   },
   {
    "empresa": "MODEC",
-   "vagas": 8,
+   "vagas": 7,
    "ok": true
   },
   {
@@ -33,7 +33,7 @@
   },
   {
    "empresa": "Wilson Sons",
-   "vagas": 11,
+   "vagas": 13,
    "ok": true
   },
   {
@@ -73,12 +73,12 @@
   },
   {
    "empresa": "OceanPact",
-   "vagas": 75,
+   "vagas": 76,
    "ok": true
   },
   {
    "empresa": "Camorim",
-   "vagas": 14,
+   "vagas": 15,
    "ok": true
   },
   {
@@ -103,12 +103,12 @@
   },
   {
    "empresa": "TechnipFMC",
-   "vagas": 18,
+   "vagas": 16,
    "ok": true
   },
   {
    "empresa": "Subsea7",
-   "vagas": 23,
+   "vagas": 24,
    "ok": true
   },
   {
@@ -118,7 +118,7 @@
   },
   {
    "empresa": "Baker Hughes",
-   "vagas": 11,
+   "vagas": 10,
    "ok": true
   },
   {
@@ -138,7 +138,7 @@
   },
   {
    "empresa": "Fugro",
-   "vagas": 3,
+   "vagas": 4,
    "ok": true
   },
   {
@@ -163,7 +163,7 @@
   },
   {
    "empresa": "Seadrill",
-   "vagas": 2,
+   "vagas": 1,
    "ok": true
   },
   {
@@ -173,12 +173,12 @@
   },
   {
    "empresa": "Oceaneering",
-   "vagas": 10,
+   "vagas": 12,
    "ok": true
   },
   {
    "empresa": "Halliburton",
-   "vagas": 42,
+   "vagas": 41,
    "ok": true
   },
   {
@@ -198,7 +198,7 @@
   },
   {
    "empresa": "BW Energy",
-   "vagas": 25,
+   "vagas": 28,
    "ok": true
   },
   {
@@ -223,12 +223,12 @@
   },
   {
    "empresa": "Atlas NextWave",
-   "vagas": 26,
+   "vagas": 32,
    "ok": true
   },
   {
    "empresa": "MDE Group",
-   "vagas": 0,
+   "vagas": 1,
    "ok": true
   },
   {
@@ -253,7 +253,7 @@
   },
   {
    "empresa": "CLAM ENGENHARIA",
-   "vagas": 20,
+   "vagas": 21,
    "ok": true
   },
   {
@@ -303,7 +303,7 @@
   },
   {
    "empresa": "Radix Engenharia E Desenvolvimento De Software",
-   "vagas": 4,
+   "vagas": 3,
    "ok": true
   },
   {
@@ -333,12 +333,12 @@
   },
   {
    "empresa": "Trackfy",
-   "vagas": 6,
+   "vagas": 4,
    "ok": true
   },
   {
    "empresa": "American Bureau of Shipping",
-   "vagas": 10,
+   "vagas": 9,
    "ok": true
   },
   {
@@ -408,12 +408,12 @@
   },
   {
    "empresa": "MI Electric Brasil",
-   "vagas": 14,
+   "vagas": 15,
    "ok": true
   },
   {
    "empresa": "ABS (American Bureau of Shipping)",
-   "vagas": 10,
+   "vagas": 9,
    "ok": true
   },
   {
@@ -428,7 +428,7 @@
   },
   {
    "empresa": "MFX",
-   "vagas": 9,
+   "vagas": 8,
    "ok": true
   },
   {
@@ -458,7 +458,7 @@
   },
   {
    "empresa": "Vinci Energies",
-   "vagas": 29,
+   "vagas": 28,
    "ok": true
   },
   {
@@ -820,6 +820,58 @@
    ]
   },
   {
+   "id": "atlas-nextwave-condutor-de-m-quinas-17767",
+   "titulo": "Condutor de Máquinas",
+   "empresa": "Atlas NextWave",
+   "local": "Brasil",
+   "link": "https://atlasnextwave.com/job/condutor-de-maquinas/",
+   "regime": "Offshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-12-11",
+   "videos": [
+    [
+     "WP-YqW9rW3E",
+     "Fala de oficial e marinheiro de máquinas, a função desta vaga."
+    ],
+    [
+     "mXqvw28koz4",
+     "Fala de oficial e marinheiro de máquinas, a função desta vaga."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ]
+   ]
+  },
+  {
+   "id": "atlas-nextwave-laboratory-technician-fpso-2422",
+   "titulo": "Laboratory Technician- FPSO",
+   "empresa": "Atlas NextWave",
+   "local": "Brasil",
+   "link": "https://atlasnextwave.com/job/laboratory-technician-fpso/",
+   "regime": "Offshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-12-11",
+   "videos": [
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ],
+    [
+     "eHqY18dRP8Q",
+     "As perguntas que mais aparecem na entrevista e como responder."
+    ],
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ]
+   ]
+  },
+  {
    "id": "atlas-nextwave-main-driller-19227",
    "titulo": "Main Driller",
    "empresa": "Atlas NextWave",
@@ -846,6 +898,32 @@
    ]
   },
   {
+   "id": "atlas-nextwave-marinheiro-de-conv-s-56870",
+   "titulo": "Marinheiro de Convés",
+   "empresa": "Atlas NextWave",
+   "local": "Brasil",
+   "link": "https://atlasnextwave.com/job/marinheiro-de-conves/",
+   "regime": "Offshore",
+   "area": "Marítimo",
+   "tema": "maritimo",
+   "banco": false,
+   "vistaEm": "2026-12-11",
+   "videos": [
+    [
+     "-Fg2KN6627E",
+     "Fala de operador de convés e marinheiro, a função desta vaga."
+    ],
+    [
+     "QBVn43MYbVw",
+     "Fala de operador de convés e marinheiro, a função desta vaga."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ]
+   ]
+  },
+  {
    "id": "atlas-nextwave-marinheiro-de-conv-s-fpso-11948",
    "titulo": "Marinheiro de Convés- FPSO",
    "empresa": "Atlas NextWave",
@@ -864,6 +942,32 @@
     [
      "QBVn43MYbVw",
      "Fala de operador de convés e marinheiro, a função desta vaga."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ]
+   ]
+  },
+  {
+   "id": "atlas-nextwave-marinheiro-de-m-quinas-35414",
+   "titulo": "Marinheiro de Máquinas",
+   "empresa": "Atlas NextWave",
+   "local": "Brasil",
+   "link": "https://atlasnextwave.com/job/marinheiro-de-maquinas/",
+   "regime": "Offshore",
+   "area": "Marítimo",
+   "tema": "maritimo",
+   "banco": false,
+   "vistaEm": "2026-12-11",
+   "videos": [
+    [
+     "WP-YqW9rW3E",
+     "Fala de oficial e marinheiro de máquinas, a função desta vaga."
+    ],
+    [
+     "mXqvw28koz4",
+     "Fala de oficial e marinheiro de máquinas, a função desta vaga."
     ],
     [
      "sMTU-gjxcLU",
@@ -920,6 +1024,58 @@
     [
      "eHqY18dRP8Q",
      "As perguntas que mais aparecem na entrevista e como responder."
+    ]
+   ]
+  },
+  {
+   "id": "atlas-nextwave-segundo-oficial-de-m-quinas-2om-82873",
+   "titulo": "Segundo Oficial de Máquinas – 2OM",
+   "empresa": "Atlas NextWave",
+   "local": "Brasil",
+   "link": "https://atlasnextwave.com/job/segundo-oficial-de-maquinas-2om/",
+   "regime": "Offshore",
+   "area": "Marítimo",
+   "tema": "maritimo",
+   "banco": false,
+   "vistaEm": "2026-12-11",
+   "videos": [
+    [
+     "WP-YqW9rW3E",
+     "Fala de oficial e marinheiro de máquinas, a função desta vaga."
+    ],
+    [
+     "mXqvw28koz4",
+     "Fala de oficial e marinheiro de máquinas, a função desta vaga."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ]
+   ]
+  },
+  {
+   "id": "atlas-nextwave-segundo-oficial-de-n-utica-2on-47353",
+   "titulo": "Segundo Oficial de Náutica – 2ON",
+   "empresa": "Atlas NextWave",
+   "local": "Brasil",
+   "link": "https://atlasnextwave.com/job/segundo-oficial-de-nautica-2on/",
+   "regime": "Offshore",
+   "area": "Marítimo",
+   "tema": "maritimo",
+   "banco": false,
+   "vistaEm": "2026-12-11",
+   "videos": [
+    [
+     "IVGvdu3BEwI",
+     "Fala de oficial de náutica e DP, a função desta vaga."
+    ],
+    [
+     "WP-YqW9rW3E",
+     "Fala de oficial de náutica e DP, a função desta vaga."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
     ]
    ]
   },
@@ -1600,6 +1756,32 @@
    ]
   },
   {
+   "id": "mde-group-marinheiro-de-conv-s-ii-4-53291",
+   "titulo": "Marinheiro de Convés II/4",
+   "empresa": "MDE Group",
+   "local": "Rio de Janeiro, RJ",
+   "link": "https://www.mde-group.com/pt-br/procurando-emprego/495653",
+   "regime": "Offshore",
+   "area": "Marítimo",
+   "tema": "maritimo",
+   "banco": false,
+   "vistaEm": "2026-12-11",
+   "videos": [
+    [
+     "-Fg2KN6627E",
+     "Fala de operador de convés e marinheiro, a função desta vaga."
+    ],
+    [
+     "QBVn43MYbVw",
+     "Fala de operador de convés e marinheiro, a função desta vaga."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ]
+   ]
+  },
+  {
    "id": "oceanpact-coordenador-de-opera-es-offshore-subsea-embarcado-58254",
    "titulo": "Coordenador de Operações Offshore - Subsea (Embarcado)",
    "empresa": "OceanPact",
@@ -2250,32 +2432,6 @@
    ]
   },
   {
-   "id": "seadrill-driller-main-rj-98478",
-   "titulo": "Driller (Main) || RJ",
-   "empresa": "Seadrill",
-   "local": "Rio de Janeiro, RJ",
-   "link": "https://fa-eykz-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1640",
-   "regime": "Offshore",
-   "area": "Perfuração e poços",
-   "tema": "pocos",
-   "banco": false,
-   "vistaEm": "2026-12-02",
-   "videos": [
-    [
-     "bFgYyXPn2Bc",
-     "Fala de sondador e equipe de perfuração, a função desta vaga."
-    ],
-    [
-     "NVZzQiqt8_w",
-     "Fala de sondador e equipe de perfuração, a função desta vaga."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
    "id": "seadrill-mpd-supervisor-resource-pool-2142",
    "titulo": "MPD Supervisor (Resource Pool)",
    "empresa": "Seadrill",
@@ -2298,58 +2454,6 @@
     [
      "eHqY18dRP8Q",
      "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
-   "id": "subsea7-enfermeira-o-offshore-34438",
-   "titulo": "Enfermeira(o) Offshore",
-   "empresa": "Subsea7",
-   "local": "Brasil",
-   "link": "https://careers.subsea7.com/job/Offshore-Enfermeira%28o%29-Offshore/1376356455/",
-   "regime": "Offshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-12-08",
-   "videos": [
-    [
-     "LeI6KBdvdQc",
-     "Fala de enfermagem offshore, a função desta vaga."
-    ],
-    [
-     "sUpavBK4AFM",
-     "Fala de enfermagem offshore, a função desta vaga."
-    ],
-    [
-     "kxMbpcGcYks",
-     "Vídeo do canal sobre a Subsea7. Ajuda a chegar preparado na entrevista."
-    ]
-   ]
-  },
-  {
-   "id": "subsea7-pilota-o-de-rov-especialista-87368",
-   "titulo": "Pilota(o) de ROV Especialista",
-   "empresa": "Subsea7",
-   "local": "Brasil",
-   "link": "https://careers.subsea7.com/job/Offshore-Pilota%28o%29-de-ROV-Especialista/1376513855/",
-   "regime": "Offshore",
-   "area": "Marítimo",
-   "tema": "maritimo",
-   "banco": false,
-   "vistaEm": "2026-12-10",
-   "videos": [
-    [
-     "f3XoJANQNPk",
-     "Fala de piloto e técnico de ROV, a função desta vaga."
-    ],
-    [
-     "iNN7An0Uq_U",
-     "Fala de piloto e técnico de ROV, a função desta vaga."
-    ],
-    [
-     "kxMbpcGcYks",
-     "Vídeo do canal sobre a Subsea7. Ajuda a chegar preparado na entrevista."
     ]
    ]
   },
@@ -2380,24 +2484,24 @@
    ]
   },
   {
-   "id": "subsea7-t-cnica-o-de-seguran-a-do-trabalho-offshore-77436",
-   "titulo": "Técnica(o) de Segurança do Trabalho Offshore",
+   "id": "subsea7-t-cnica-o-de-mec-nica-offshore-86927",
+   "titulo": "Técnica(o) de Mecânica Offshore",
    "empresa": "Subsea7",
    "local": "Brasil",
-   "link": "https://careers.subsea7.com/job/Offshore-T%C3%A9cnica%28o%29-de-Seguran%C3%A7a-do-Trabalho-Offshore/1376446555/",
+   "link": "https://careers.subsea7.com/job/Offshore-T%C3%A9cnica%28o%29-de-Mec%C3%A2nica-Offshore/1361968355/",
    "regime": "Offshore",
-   "area": "Segurança",
-   "tema": "seguranca",
+   "area": "Mecânica e manutenção",
+   "tema": "mecanica",
    "banco": false,
-   "vistaEm": "2026-12-10",
+   "vistaEm": "2026-12-11",
    "videos": [
     [
-     "VzHXNdUlHVA",
-     "Fala de técnico de segurança, a função desta vaga."
+     "3yOdA-HnSeg",
+     "Fala de mecânico e manutenção, a função desta vaga."
     ],
     [
-     "0uMWC3VBm8A",
-     "Fala de técnico de segurança, a função desta vaga."
+     "AFQCQwo_5Kc",
+     "Fala de mecânico e manutenção, a função desta vaga."
     ],
     [
      "kxMbpcGcYks",
@@ -4096,32 +4200,6 @@
    ]
   },
   {
-   "id": "american-bureau-of-shipping-senior-director-technical-decommissioning-10976",
-   "titulo": "Senior Director, Technical Decommissioning",
-   "empresa": "American Bureau of Shipping",
-   "local": "Rio de Janeiro, RJ",
-   "link": "https://hbbq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4916",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-10-15",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
    "id": "atlas-nextwave-bosun-6565",
    "titulo": "Bosun",
    "empresa": "Atlas NextWave",
@@ -4746,6 +4824,32 @@
    ]
   },
   {
+   "id": "bw-energy-human-resources-analyst-operations-regulatory-training-temporary-86612",
+   "titulo": "Human Resources Analyst - Operations & Regulatory Training (Temporary)",
+   "empresa": "BW Energy",
+   "local": "Rio de Janeiro, RJ",
+   "link": "https://apply.workable.com/bw-energy/j/0482975749/",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-12-11",
+   "videos": [
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ],
+    [
+     "eHqY18dRP8Q",
+     "As perguntas que mais aparecem na entrevista e como responder."
+    ]
+   ]
+  },
+  {
    "id": "bw-energy-instrument-technician-41808",
    "titulo": "Instrument Technician",
    "empresa": "BW Energy",
@@ -4798,6 +4902,32 @@
    ]
   },
   {
+   "id": "bw-energy-junior-personnel-logistics-analyst-17428",
+   "titulo": "Junior Personnel Logistics Analyst",
+   "empresa": "BW Energy",
+   "local": "Rio de Janeiro, RJ",
+   "link": "https://apply.workable.com/bw-energy/j/C630751E5F/",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-12-11",
+   "videos": [
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ],
+    [
+     "eHqY18dRP8Q",
+     "As perguntas que mais aparecem na entrevista e como responder."
+    ],
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ]
+   ]
+  },
+  {
    "id": "bw-energy-logistics-supervisor-36860",
    "titulo": "Logistics Supervisor",
    "empresa": "BW Energy",
@@ -4846,6 +4976,32 @@
     [
      "sMTU-gjxcLU",
      "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ]
+   ]
+  },
+  {
+   "id": "bw-energy-payroll-benefits-analys-temporary-71067",
+   "titulo": "Payroll & Benefits Analys (Temporary)",
+   "empresa": "BW Energy",
+   "local": "Rio de Janeiro, RJ",
+   "link": "https://apply.workable.com/bw-energy/j/935AFB6BBD/",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-12-11",
+   "videos": [
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ],
+    [
+     "eHqY18dRP8Q",
+     "As perguntas que mais aparecem na entrevista e como responder."
     ]
    ]
   },
@@ -5162,6 +5318,32 @@
    ]
   },
   {
+   "id": "baker-hughes-digital-technology-senior-specialist-software-engineering-35882",
+   "titulo": "Digital Technology Senior Specialist - Software Engineering",
+   "empresa": "Baker Hughes",
+   "local": "Rio de Janeiro, RJ",
+   "link": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-RJ-RIO-DE-JANEIRO-VENTURA-AV-REPUBLICA-DO-CHILE-330/Digital-Technology-Senior-Specialist---Software-Engineering_R173682-1",
+   "regime": "Onshore",
+   "area": "Engenharia",
+   "tema": "engenharia",
+   "banco": false,
+   "vistaEm": "2026-12-11",
+   "videos": [
+    [
+     "9ZlICqIBUMg",
+     "Fala de engenharia, a função desta vaga."
+    ],
+    [
+     "0uMWC3VBm8A",
+     "Fala de engenharia, a função desta vaga."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ]
+   ]
+  },
+  {
    "id": "baker-hughes-engenheiro-de-confiabilidade-38628",
    "titulo": "Engenheiro de Confiabilidade",
    "empresa": "Baker Hughes",
@@ -5292,28 +5474,28 @@
    ]
   },
   {
-   "id": "baker-hughes-latam-tax-classification-analyst-rio-de-janeiro-12642",
-   "titulo": "LATAM Tax Classification Analyst, Rio de Janeiro",
+   "id": "baker-hughes-jovem-aprendiz-niteroi-60480",
+   "titulo": "Jovem Aprendiz - Niteroi",
    "empresa": "Baker Hughes",
-   "local": "Rio de Janeiro, RJ",
-   "link": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-RJ-RIO-DE-JANEIRO-VENTURA-AV-REPUBLICA-DO-CHILE-330/LATAM-Tax-Classification-Analyst--Rio-de-Janeiro_R172712",
+   "local": "Niterói, RJ",
+   "link": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-RJ-NITEROI-PRACA-ALCIDES-PEREIRA/Jovem-Aprendiz---Niteroi_R172970-1",
    "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
+   "area": "Trainee e estágio",
+   "tema": "trainee",
    "banco": false,
-   "vistaEm": "2026-12-03",
+   "vistaEm": "2026-12-11",
    "videos": [
     [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+     "iKkxsnu9rZ8",
+     "Fala de estágio, trainee e primeiro emprego, a função desta vaga."
+    ],
+    [
+     "4eWz_1hX3OI",
+     "Fala de estágio, trainee e primeiro emprego, a função desta vaga."
     ],
     [
      "sMTU-gjxcLU",
      "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
     ]
    ]
   },
@@ -5344,58 +5526,6 @@
    ]
   },
   {
-   "id": "baker-hughes-proposals-specialist-73340",
-   "titulo": "Proposals Specialist",
-   "empresa": "Baker Hughes",
-   "local": "Rio de Janeiro, RJ",
-   "link": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-RJ-RIO-DE-JANEIRO-RETIC-ILHA-DO-FUNDAO-R36-2757/Proposals-Specialist_R172061",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-12-07",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
-   "id": "baker-hughes-service-delivery-coordinator-wireline-59550",
-   "titulo": "Service Delivery Coordinator - Wireline",
-   "empresa": "Baker Hughes",
-   "local": "Macaé, RJ",
-   "link": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-RJ-MACAE-LAGOMAR-AV-ARAXA-240/Service-Delivery-Coordinator_R169805-1",
-   "regime": "Onshore",
-   "area": "Perfuração e poços",
-   "tema": "pocos",
-   "banco": false,
-   "vistaEm": "2026-12-04",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
    "id": "baker-hughes-services-professional-commissioning-62784",
    "titulo": "Services Professional - Commissioning",
    "empresa": "Baker Hughes",
@@ -5406,6 +5536,32 @@
    "tema": "geral",
    "banco": false,
    "vistaEm": "2026-12-07",
+   "videos": [
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ],
+    [
+     "eHqY18dRP8Q",
+     "As perguntas que mais aparecem na entrevista e como responder."
+    ]
+   ]
+  },
+  {
+   "id": "brava-energia-analista-administrativo-jr-42942",
+   "titulo": "Analista Administrativo Jr",
+   "empresa": "Brava Energia",
+   "local": "Rio de Janeiro, RJ",
+   "link": "https://bravaenergia.gupy.io/jobs/13010039",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-12-11",
    "videos": [
     [
      "lttRYy_P8T8",
@@ -5614,6 +5770,58 @@
    "tema": "pocos",
    "banco": false,
    "vistaEm": "2026-11-18",
+   "videos": [
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ],
+    [
+     "eHqY18dRP8Q",
+     "As perguntas que mais aparecem na entrevista e como responder."
+    ]
+   ]
+  },
+  {
+   "id": "brava-energia-supervisor-a-de-po-os-junior-52755",
+   "titulo": "Supervisor (a) de Poços Junior.",
+   "empresa": "Brava Energia",
+   "local": "Mossoró, RN",
+   "link": "https://bravaenergia.gupy.io/jobs/13016573",
+   "regime": "Onshore",
+   "area": "Perfuração e poços",
+   "tema": "pocos",
+   "banco": false,
+   "vistaEm": "2026-12-11",
+   "videos": [
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ],
+    [
+     "eHqY18dRP8Q",
+     "As perguntas que mais aparecem na entrevista e como responder."
+    ]
+   ]
+  },
+  {
+   "id": "brava-energia-supervisor-a-de-po-os-s-nior-44323",
+   "titulo": "Supervisor (a) de Poços Sênior.",
+   "empresa": "Brava Energia",
+   "local": "Mossoró, RN",
+   "link": "https://bravaenergia.gupy.io/jobs/13016668",
+   "regime": "Onshore",
+   "area": "Perfuração e poços",
+   "tema": "pocos",
+   "banco": false,
+   "vistaEm": "2026-12-11",
    "videos": [
     [
      "lttRYy_P8T8",
@@ -5942,6 +6150,32 @@
    ]
   },
   {
+   "id": "clam-engenharia-analista-ambiental-j-nior-limnologia-belo-horizonte-mg-9827",
+   "titulo": "Analista Ambiental Júnior (Limnologia) — Belo Horizonte/MG",
+   "empresa": "CLAM ENGENHARIA",
+   "local": "Brasil",
+   "link": "https://clam.inhire.com.br/vagas/1e2edbcb-2a2b-411c-8d4b-d66dc24feb33",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-12-11",
+   "videos": [
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ],
+    [
+     "eHqY18dRP8Q",
+     "As perguntas que mais aparecem na entrevista e como responder."
+    ]
+   ]
+  },
+  {
    "id": "clam-engenharia-analista-ambiental-j-nior-socioeconomia-belo-horizonte-mg-60814",
    "titulo": "Analista Ambiental Júnior (Socioeconomia) - Belo Horizonte MG",
    "empresa": "CLAM ENGENHARIA",
@@ -6004,32 +6238,6 @@
    "tema": "geral",
    "banco": false,
    "vistaEm": "2026-11-27",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
-   "id": "clam-engenharia-analista-ambiental-pleno-espeleologia-campo-belo-horizonte-74237",
-   "titulo": "Analista Ambiental Pleno (Espeleologia - Campo) - Belo Horizonte",
-   "empresa": "CLAM ENGENHARIA",
-   "local": "Brasil",
-   "link": "https://clam.inhire.com.br/vagas/4ee0b1f1-de3e-452c-98be-c155ab9238e6",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-11-26",
    "videos": [
     [
      "lttRYy_P8T8",
@@ -6198,6 +6406,32 @@
     [
      "eHqY18dRP8Q",
      "As perguntas que mais aparecem na entrevista e como responder."
+    ]
+   ]
+  },
+  {
+   "id": "clam-engenharia-estagi-rio-em-geoespeleologia-belo-horizonte-mg-10454",
+   "titulo": "Estagiário em Geoespeleologia — Belo Horizonte/MG",
+   "empresa": "CLAM ENGENHARIA",
+   "local": "Brasil",
+   "link": "https://clam.inhire.com.br/vagas/74a81cd7-7066-4f47-87a3-0cf80dc9584c",
+   "regime": "Onshore",
+   "area": "Trainee e estágio",
+   "tema": "trainee",
+   "banco": false,
+   "vistaEm": "2026-12-11",
+   "videos": [
+    [
+     "iKkxsnu9rZ8",
+     "Fala de estágio, trainee e primeiro emprego, a função desta vaga."
+    ],
+    [
+     "4eWz_1hX3OI",
+     "Fala de estágio, trainee e primeiro emprego, a função desta vaga."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
     ]
    ]
   },
@@ -6532,6 +6766,32 @@
     [
      "4eWz_1hX3OI",
      "Fala de estágio, trainee e primeiro emprego, a função desta vaga."
+    ],
+    [
+     "jHvoPOebDx8",
+     "Vídeo do canal sobre a Camorim. Ajuda a chegar preparado na entrevista."
+    ]
+   ]
+  },
+  {
+   "id": "camorim-est-gio-em-enfermagem-86246",
+   "titulo": "Estágio em Enfermagem",
+   "empresa": "Camorim",
+   "local": "Niterói, RJ",
+   "link": "https://camorim.inhire.com.br/vagas/508962a2-a483-43ba-9a6f-7d76c7d379a9",
+   "regime": "Onshore",
+   "area": "Trainee e estágio",
+   "tema": "trainee",
+   "banco": false,
+   "vistaEm": "2026-12-11",
+   "videos": [
+    [
+     "LeI6KBdvdQc",
+     "Fala de enfermagem offshore, a função desta vaga."
+    ],
+    [
+     "sUpavBK4AFM",
+     "Fala de enfermagem offshore, a função desta vaga."
     ],
     [
      "jHvoPOebDx8",
@@ -8464,6 +8724,32 @@
    ]
   },
   {
+   "id": "fugro-estagi-rio-intern-74970",
+   "titulo": "Estagiário \\ Intern",
+   "empresa": "Fugro",
+   "local": "Belo Horizonte, MG",
+   "link": "https://fugro.wd3.myworkdayjobs.com/Careers/job/Belo-Horizonte-Brazil/Estagirio---Intern_R0032719",
+   "regime": "Onshore",
+   "area": "Trainee e estágio",
+   "tema": "trainee",
+   "banco": false,
+   "vistaEm": "2026-12-11",
+   "videos": [
+    [
+     "iKkxsnu9rZ8",
+     "Fala de estágio, trainee e primeiro emprego, a função desta vaga."
+    ],
+    [
+     "4eWz_1hX3OI",
+     "Fala de estágio, trainee e primeiro emprego, a função desta vaga."
+    ],
+    [
+     "soNSsLJtOdo",
+     "Vídeo do canal sobre a Fugro. Ajuda a chegar preparado na entrevista."
+    ]
+   ]
+  },
+  {
    "id": "fugro-laboratorista-i-lab-technician-53258",
    "titulo": "Laboratorista I/Lab Technician",
    "empresa": "Fugro",
@@ -8932,6 +9218,58 @@
    ]
   },
   {
+   "id": "halliburton-landmark-57194",
+   "titulo": "Landmark",
+   "empresa": "Halliburton",
+   "local": "Rio de Janeiro, RJ",
+   "link": "https://jobs.halliburton.com/job/Rio-de-Janeiro-Brazil-RJ-Geology-Consultant-Landmark-RJ-20011-000/1449783200/",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-11-11",
+   "videos": [
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ],
+    [
+     "eHqY18dRP8Q",
+     "As perguntas que mais aparecem na entrevista e como responder."
+    ]
+   ]
+  },
+  {
+   "id": "halliburton-landmark-22899",
+   "titulo": "Landmark",
+   "empresa": "Halliburton",
+   "local": "Rio de Janeiro, RJ",
+   "link": "https://jobs.halliburton.com/job/Rio-de-Janeiro-Brazil-RJ-Geology-Consultant-Landmark-RJ-20011-000/1449783500/",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-11-11",
+   "videos": [
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ],
+    [
+     "eHqY18dRP8Q",
+     "As perguntas que mais aparecem na entrevista e como responder."
+    ]
+   ]
+  },
+  {
    "id": "halliburton-landmark-59080",
    "titulo": "Landmark",
    "empresa": "Halliburton",
@@ -8984,58 +9322,6 @@
    ]
   },
   {
-   "id": "halliburton-landmark-22899",
-   "titulo": "Landmark",
-   "empresa": "Halliburton",
-   "local": "Rio de Janeiro, RJ",
-   "link": "https://jobs.halliburton.com/job/Rio-de-Janeiro-Brazil-RJ-Geology-Consultant-Landmark-RJ-20011-000/1449783500/",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-11-11",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
-   "id": "halliburton-landmark-57194",
-   "titulo": "Landmark",
-   "empresa": "Halliburton",
-   "local": "Rio de Janeiro, RJ",
-   "link": "https://jobs.halliburton.com/job/Rio-de-Janeiro-Brazil-RJ-Geology-Consultant-Landmark-RJ-20011-000/1449783200/",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-11-11",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
    "id": "halliburton-logistics-specialist-64851",
    "titulo": "Logistics Specialist",
    "empresa": "Halliburton",
@@ -9058,32 +9344,6 @@
     [
      "lttRYy_P8T8",
      "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ]
-   ]
-  },
-  {
-   "id": "halliburton-material-coordinator-iii-75628",
-   "titulo": "Material Coordinator III",
-   "empresa": "Halliburton",
-   "local": "Mossoró, RN",
-   "link": "https://jobs.halliburton.com/job/Alto-Sumare-Material-Coordinator-III-RJ-59633-730/1456064500/",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-12-04",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
     ]
    ]
   },
@@ -9764,32 +10024,6 @@
    ]
   },
   {
-   "id": "mfx-analista-de-com-rcio-exterior-jr-3365",
-   "titulo": "Analista de Comércio Exterior Jr",
-   "empresa": "MFX",
-   "local": "Brasil",
-   "link": "https://mfx.inhire.com.br/vagas/a7e72553-a41b-47e0-affc-8dd8af6ddd13",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-11-26",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
    "id": "mfx-analista-de-planejamento-de-projetos-27093",
    "titulo": "Analista de Planejamento de Projetos",
    "empresa": "MFX",
@@ -10034,6 +10268,32 @@
    "tema": "trainee",
    "banco": false,
    "vistaEm": "2026-10-15",
+   "videos": [
+    [
+     "iKkxsnu9rZ8",
+     "Fala de estágio, trainee e primeiro emprego, a função desta vaga."
+    ],
+    [
+     "4eWz_1hX3OI",
+     "Fala de estágio, trainee e primeiro emprego, a função desta vaga."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ]
+   ]
+  },
+  {
+   "id": "mi-electric-brasil-est-gio-de-engenharia-88981",
+   "titulo": "Estágio de Engenharia",
+   "empresa": "MI Electric Brasil",
+   "local": "Belo Horizonte, MG",
+   "link": "https://mielectricbrazil.pandape.infojobs.com.br/Detail/4021213",
+   "regime": "Onshore",
+   "area": "Engenharia",
+   "tema": "engenharia",
+   "banco": false,
+   "vistaEm": "2026-12-11",
    "videos": [
     [
      "iKkxsnu9rZ8",
@@ -10362,58 +10622,6 @@
    ]
   },
   {
-   "id": "modec-inspetor-de-fabrica-o-manufacturing-inspector-pl-51589",
-   "titulo": "INSPETOR DE FABRICAÇÃO / Manufacturing Inspector PL",
-   "empresa": "MODEC",
-   "local": "Macaé, RJ",
-   "link": "https://modec-br.gupy.io/jobs/12201619",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-12-03",
-   "videos": [
-    [
-     "YTu30XI9rhg",
-     "Fala de inspeção e qualidade, a função desta vaga."
-    ],
-    [
-     "nmu4AyYiBC0",
-     "Fala de inspeção e qualidade, a função desta vaga."
-    ],
-    [
-     "7u0m6SwMtzc",
-     "Vídeo do canal sobre a MODEC. Ajuda a chegar preparado na entrevista."
-    ]
-   ]
-  },
-  {
-   "id": "modec-operador-de-caldeira-e-utilidades-boiler-utility-operator-91974",
-   "titulo": "OPERADOR DE CALDEIRA E UTILIDADES / Boiler & Utility Operator",
-   "empresa": "MODEC",
-   "local": "Rio de Janeiro, RJ",
-   "link": "https://modec-br.gupy.io/jobs/12935402",
-   "regime": "Onshore",
-   "area": "Mecânica e manutenção",
-   "tema": "mecanica",
-   "banco": false,
-   "vistaEm": "2026-11-24",
-   "videos": [
-    [
-     "89nmfX5NnpI",
-     "Fala de soldador, caldeireiro e acesso por corda, a função desta vaga."
-    ],
-    [
-     "1xePUBawZBU",
-     "Fala de soldador, caldeireiro e acesso por corda, a função desta vaga."
-    ],
-    [
-     "7u0m6SwMtzc",
-     "Vídeo do canal sobre a MODEC. Ajuda a chegar preparado na entrevista."
-    ]
-   ]
-  },
-  {
    "id": "modec-t-cnico-de-carga-cargo-technician-97829",
    "titulo": "TÉCNICO DE CARGA / Cargo Technician",
    "empresa": "MODEC",
@@ -10458,6 +10666,32 @@
     [
      "TSUnVzxiBjU",
      "Fala de eletricista, a função desta vaga."
+    ],
+    [
+     "7u0m6SwMtzc",
+     "Vídeo do canal sobre a MODEC. Ajuda a chegar preparado na entrevista."
+    ]
+   ]
+  },
+  {
+   "id": "modec-t-cnico-de-seguran-a-do-trabalho-safety-technician-37952",
+   "titulo": "TÉCNICO DE SEGURANÇA DO TRABALHO / Safety Technician",
+   "empresa": "MODEC",
+   "local": "Rio de Janeiro, RJ",
+   "link": "https://modec-br.gupy.io/jobs/13014493",
+   "regime": "Onshore",
+   "area": "Segurança",
+   "tema": "seguranca",
+   "banco": false,
+   "vistaEm": "2026-12-11",
+   "videos": [
+    [
+     "VzHXNdUlHVA",
+     "Fala de técnico de segurança, a função desta vaga."
+    ],
+    [
+     "0uMWC3VBm8A",
+     "Fala de técnico de segurança, a função desta vaga."
     ],
     [
      "7u0m6SwMtzc",
@@ -11714,6 +11948,32 @@
    ]
   },
   {
+   "id": "nov-analista-de-planejamento-de-projetos-24205",
+   "titulo": "Analista de Planejamento de Projetos",
+   "empresa": "NOV",
+   "local": "São João da Barra, RJ",
+   "link": "https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/45637",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-12-11",
+   "videos": [
+    [
+     "wj-tFC2Qpxs",
+     "Vídeo do canal sobre a NOV. Ajuda a chegar preparado na entrevista."
+    ],
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ]
+   ]
+  },
+  {
    "id": "nov-analista-de-projetos-40298",
    "titulo": "Analista de Projetos",
    "empresa": "NOV",
@@ -11974,32 +12234,6 @@
    ]
   },
   {
-   "id": "nov-field-service-specialist-controls-41670",
-   "titulo": "Field Service Specialist - Controls",
-   "empresa": "NOV",
-   "local": "Macaé, RJ",
-   "link": "https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/44558",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-11-18",
-   "videos": [
-    [
-     "-35oTYToV2A",
-     "Fala de eletricista, área vizinha desta vaga."
-    ],
-    [
-     "wj-tFC2Qpxs",
-     "Vídeo do canal sobre a NOV. Ajuda a chegar preparado na entrevista."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
    "id": "nov-lead-process-engineer-7301",
    "titulo": "Lead Process Engineer",
    "empresa": "NOV",
@@ -12204,6 +12438,32 @@
     [
      "sMTU-gjxcLU",
      "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ]
+   ]
+  },
+  {
+   "id": "oceanpact-analista-fiscal-13537",
+   "titulo": "Analista Fiscal",
+   "empresa": "OceanPact",
+   "local": "Rio de Janeiro, RJ",
+   "link": "https://oceanpact.inhire.com.br/vagas/5444c31d-e4cf-48b2-8600-3463b793e827",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-12-11",
+   "videos": [
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ],
+    [
+     "eHqY18dRP8Q",
+     "As perguntas que mais aparecem na entrevista e como responder."
     ]
    ]
   },
@@ -13898,6 +14158,32 @@
    ]
   },
   {
+   "id": "oceaneering-project-coordinator-96567",
+   "titulo": "Project Coordinator",
+   "empresa": "Oceaneering",
+   "local": "Macaé, RJ",
+   "link": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12151",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-12-11",
+   "videos": [
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ],
+    [
+     "eHqY18dRP8Q",
+     "As perguntas que mais aparecem na entrevista e como responder."
+    ]
+   ]
+  },
+  {
    "id": "oceaneering-service-technician-3156",
    "titulo": "Service Technician",
    "empresa": "Oceaneering",
@@ -13998,6 +14284,32 @@
     [
      "lttRYy_P8T8",
      "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ]
+   ]
+  },
+  {
+   "id": "oceaneering-t-cnico-de-servi-os-workshop-14944",
+   "titulo": "Técnico de Serviços - Workshop",
+   "empresa": "Oceaneering",
+   "local": "Macaé, RJ",
+   "link": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11632",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-12-11",
+   "videos": [
+    [
+     "3yOdA-HnSeg",
+     "Fala de mecânico e manutenção, a função desta vaga."
+    ],
+    [
+     "AFQCQwo_5Kc",
+     "Fala de mecânico e manutenção, a função desta vaga."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
     ]
    ]
   },
@@ -15744,32 +16056,6 @@
    ]
   },
   {
-   "id": "radix-engenharia-e-desenvolvimento-de-software-profissional-especialista-em-inte-88237",
-   "titulo": "Profissional Especialista em Intervenção em Poços | Soluções Digitais (O&G SME)",
-   "empresa": "Radix Engenharia E Desenvolvimento De Software",
-   "local": "Brasil",
-   "link": "https://radix.inhire.com.br/vagas/51cdd3fe-17cf-40f7-8b8d-e8560d130c02",
-   "regime": "Onshore",
-   "area": "Perfuração e poços",
-   "tema": "pocos",
-   "banco": false,
-   "vistaEm": "2026-11-04",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
    "id": "radix-engenharia-e-desenvolvimento-de-software-vagas-afirmativas-pessoas-com-def-81850",
    "titulo": "Vagas Afirmativas | Pessoas com Deficiência (PCD)",
    "empresa": "Radix Engenharia E Desenvolvimento De Software",
@@ -15952,58 +16238,6 @@
    ]
   },
   {
-   "id": "subsea7-bosun-crane-operator-2770",
-   "titulo": "Bosun/Crane Operator",
-   "empresa": "Subsea7",
-   "local": "Brasil",
-   "link": "https://careers.subsea7.com/job/Offshore-BosunCrane-Operator/1380206155/",
-   "regime": "Onshore",
-   "area": "Operação e produção",
-   "tema": "operacao",
-   "banco": false,
-   "vistaEm": "2026-12-10",
-   "videos": [
-    [
-     "8UKg6ApoNcw",
-     "Fala de guindasteiro e movimentação de carga, a função desta vaga."
-    ],
-    [
-     "S3f4xuHKtQM",
-     "Fala de guindasteiro e movimentação de carga, a função desta vaga."
-    ],
-    [
-     "kxMbpcGcYks",
-     "Vídeo do canal sobre a Subsea7. Ajuda a chegar preparado na entrevista."
-    ]
-   ]
-  },
-  {
-   "id": "subsea7-engenheira-o-ii-installation-analysis-44613",
-   "titulo": "Engenheira(o) II - Installation Analysis",
-   "empresa": "Subsea7",
-   "local": "Brasil",
-   "link": "https://careers.subsea7.com/job/Rio-de-Janeiro-Engenheira%28o%29-II-Installation-Analysis/1379131355/",
-   "regime": "Onshore",
-   "area": "Engenharia",
-   "tema": "engenharia",
-   "banco": false,
-   "vistaEm": "2026-11-30",
-   "videos": [
-    [
-     "9ZlICqIBUMg",
-     "Fala de engenharia, a função desta vaga."
-    ],
-    [
-     "0uMWC3VBm8A",
-     "Fala de engenharia, a função desta vaga."
-    ],
-    [
-     "kxMbpcGcYks",
-     "Vídeo do canal sobre a Subsea7. Ajuda a chegar preparado na entrevista."
-    ]
-   ]
-  },
-  {
    "id": "subsea7-engenheira-o-sr-riser-design-94937",
    "titulo": "Engenheira(o) Sr - Riser Design",
    "empresa": "Subsea7",
@@ -16108,32 +16342,6 @@
    ]
   },
   {
-   "id": "subsea7-financial-accountant-69616",
-   "titulo": "Financial Accountant",
-   "empresa": "Subsea7",
-   "local": "Brasil",
-   "link": "https://careers.subsea7.com/job/Aberdeen-%28Westhill%29-Financial-Accountant/1371120455/",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-12-08",
-   "videos": [
-    [
-     "kxMbpcGcYks",
-     "Vídeo do canal sobre a Subsea7. Ajuda a chegar preparado na entrevista."
-    ],
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
    "id": "subsea7-hr-advisor-administra-o-de-pessoal-1042",
    "titulo": "HR Advisor (Administração de Pessoal)",
    "empresa": "Subsea7",
@@ -16156,6 +16364,32 @@
     [
      "sMTU-gjxcLU",
      "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ]
+   ]
+  },
+  {
+   "id": "subsea7-hydraulic-mechanical-technician-14406",
+   "titulo": "Hydraulic/Mechanical Technician",
+   "empresa": "Subsea7",
+   "local": "Brasil",
+   "link": "https://careers.subsea7.com/job/Houston-HydraulicMechanical-Technician-TX-77001/1376574855/",
+   "regime": "Onshore",
+   "area": "Mecânica e manutenção",
+   "tema": "mecanica",
+   "banco": false,
+   "vistaEm": "2026-12-11",
+   "videos": [
+    [
+     "3yOdA-HnSeg",
+     "Fala de mecânico e manutenção, a função desta vaga."
+    ],
+    [
+     "AFQCQwo_5Kc",
+     "Fala de mecânico e manutenção, a função desta vaga."
+    ],
+    [
+     "kxMbpcGcYks",
+     "Vídeo do canal sobre a Subsea7. Ajuda a chegar preparado na entrevista."
     ]
    ]
   },
@@ -16238,28 +16472,80 @@
    ]
   },
   {
-   "id": "subsea7-project-quality-advisor-53692",
-   "titulo": "Project Quality Advisor",
+   "id": "subsea7-principal-engineer-projects-39167",
+   "titulo": "Principal Engineer - Projects",
    "empresa": "Subsea7",
    "local": "Brasil",
-   "link": "https://careers.subsea7.com/Seaway7/job/Zoetermeer-Project-Quality-Advisor/1359328655/",
+   "link": "https://careers.subsea7.com/job/Houston-Principal-Engineer-Projects-TX-77001/1376593655/",
    "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
+   "area": "Engenharia",
+   "tema": "engenharia",
    "banco": false,
-   "vistaEm": "2026-12-10",
+   "vistaEm": "2026-12-11",
    "videos": [
     [
-     "YTu30XI9rhg",
-     "Fala de inspeção e qualidade, a função desta vaga."
+     "9ZlICqIBUMg",
+     "Fala de engenharia, a função desta vaga."
     ],
     [
-     "nmu4AyYiBC0",
-     "Fala de inspeção e qualidade, a função desta vaga."
+     "0uMWC3VBm8A",
+     "Fala de engenharia, a função desta vaga."
     ],
     [
      "kxMbpcGcYks",
      "Vídeo do canal sobre a Subsea7. Ajuda a chegar preparado na entrevista."
+    ]
+   ]
+  },
+  {
+   "id": "subsea7-project-engineer-ii-82843",
+   "titulo": "Project Engineer II",
+   "empresa": "Subsea7",
+   "local": "Brasil",
+   "link": "https://careers.subsea7.com/job/Houston-Project-Engineer-II-TX-77001/1376593355/",
+   "regime": "Onshore",
+   "area": "Engenharia",
+   "tema": "engenharia",
+   "banco": false,
+   "vistaEm": "2026-12-11",
+   "videos": [
+    [
+     "9ZlICqIBUMg",
+     "Fala de engenharia, a função desta vaga."
+    ],
+    [
+     "0uMWC3VBm8A",
+     "Fala de engenharia, a função desta vaga."
+    ],
+    [
+     "kxMbpcGcYks",
+     "Vídeo do canal sobre a Subsea7. Ajuda a chegar preparado na entrevista."
+    ]
+   ]
+  },
+  {
+   "id": "subsea7-project-lead-cost-controller-87397",
+   "titulo": "Project Lead Cost Controller",
+   "empresa": "Subsea7",
+   "local": "Brasil",
+   "link": "https://careers.subsea7.com/job/St_-John%E2%80%99s-Project-Lead-Cost-Controller/1380429155/",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-12-11",
+   "videos": [
+    [
+     "kxMbpcGcYks",
+     "Vídeo do canal sobre a Subsea7. Ajuda a chegar preparado na entrevista."
+    ],
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
     ]
    ]
   },
@@ -16290,16 +16576,120 @@
    ]
   },
   {
-   "id": "subsea7-senior-payroll-administrator-75887",
-   "titulo": "Senior Payroll Administrator",
+   "id": "subsea7-senior-engineer-fabrication-60084",
+   "titulo": "Senior Engineer - Fabrication",
    "empresa": "Subsea7",
    "local": "Brasil",
-   "link": "https://careers.subsea7.com/job/Aberdeen-%28Westhill%29-Senior-Payroll-Administrator/1380272455/",
+   "link": "https://careers.subsea7.com/job/Houston-Senior-Engineer-Fabrication-TX-77001/1376572955/",
+   "regime": "Onshore",
+   "area": "Engenharia",
+   "tema": "engenharia",
+   "banco": false,
+   "vistaEm": "2026-12-11",
+   "videos": [
+    [
+     "9ZlICqIBUMg",
+     "Fala de engenharia, a função desta vaga."
+    ],
+    [
+     "0uMWC3VBm8A",
+     "Fala de engenharia, a função desta vaga."
+    ],
+    [
+     "kxMbpcGcYks",
+     "Vídeo do canal sobre a Subsea7. Ajuda a chegar preparado na entrevista."
+    ]
+   ]
+  },
+  {
+   "id": "subsea7-senior-engineer-projects-88971",
+   "titulo": "Senior Engineer - Projects",
+   "empresa": "Subsea7",
+   "local": "Brasil",
+   "link": "https://careers.subsea7.com/job/Houston-Senior-Engineer-Projects-TX-77001/1376593955/",
+   "regime": "Onshore",
+   "area": "Engenharia",
+   "tema": "engenharia",
+   "banco": false,
+   "vistaEm": "2026-12-11",
+   "videos": [
+    [
+     "9ZlICqIBUMg",
+     "Fala de engenharia, a função desta vaga."
+    ],
+    [
+     "0uMWC3VBm8A",
+     "Fala de engenharia, a função desta vaga."
+    ],
+    [
+     "kxMbpcGcYks",
+     "Vídeo do canal sobre a Subsea7. Ajuda a chegar preparado na entrevista."
+    ]
+   ]
+  },
+  {
+   "id": "subsea7-senior-engineer-structures-84976",
+   "titulo": "Senior Engineer - Structures",
+   "empresa": "Subsea7",
+   "local": "Brasil",
+   "link": "https://careers.subsea7.com/job/Houston-Senior-Engineer-Structures-TX-77001/1376595855/",
+   "regime": "Onshore",
+   "area": "Engenharia",
+   "tema": "engenharia",
+   "banco": false,
+   "vistaEm": "2026-12-11",
+   "videos": [
+    [
+     "9ZlICqIBUMg",
+     "Fala de engenharia, a função desta vaga."
+    ],
+    [
+     "0uMWC3VBm8A",
+     "Fala de engenharia, a função desta vaga."
+    ],
+    [
+     "kxMbpcGcYks",
+     "Vídeo do canal sobre a Subsea7. Ajuda a chegar preparado na entrevista."
+    ]
+   ]
+  },
+  {
+   "id": "subsea7-senior-quality-advisor-59179",
+   "titulo": "Senior Quality Advisor",
+   "empresa": "Subsea7",
+   "local": "Brasil",
+   "link": "https://careers.subsea7.com/job/Kuala-Lumpur-Senior-Quality-Advisor/1374293655/",
    "regime": "Onshore",
    "area": "Outras",
    "tema": "geral",
    "banco": false,
-   "vistaEm": "2026-12-10",
+   "vistaEm": "2026-12-11",
+   "videos": [
+    [
+     "YTu30XI9rhg",
+     "Fala de inspeção e qualidade, a função desta vaga."
+    ],
+    [
+     "nmu4AyYiBC0",
+     "Fala de inspeção e qualidade, a função desta vaga."
+    ],
+    [
+     "kxMbpcGcYks",
+     "Vídeo do canal sobre a Subsea7. Ajuda a chegar preparado na entrevista."
+    ]
+   ]
+  },
+  {
+   "id": "subsea7-sr-hr-analyst-56974",
+   "titulo": "Sr HR Analyst",
+   "empresa": "Subsea7",
+   "local": "Brasil",
+   "link": "https://careers.subsea7.com/job/Rio-Das-Ostras-Sr-HR-Analyst/1380443855/",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-12-11",
    "videos": [
     [
      "kxMbpcGcYks",
@@ -16312,32 +16702,6 @@
     [
      "sMTU-gjxcLU",
      "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
-   "id": "subsea7-welder-21310",
-   "titulo": "Welder",
-   "empresa": "Subsea7",
-   "local": "Brasil",
-   "link": "https://careers.subsea7.com/job/Onshore-Welder/1380232555/",
-   "regime": "Onshore",
-   "area": "Mecânica e manutenção",
-   "tema": "mecanica",
-   "banco": false,
-   "vistaEm": "2026-12-10",
-   "videos": [
-    [
-     "89nmfX5NnpI",
-     "Fala de soldador, caldeireiro e acesso por corda, a função desta vaga."
-    ],
-    [
-     "1xePUBawZBU",
-     "Fala de soldador, caldeireiro e acesso por corda, a função desta vaga."
-    ],
-    [
-     "kxMbpcGcYks",
-     "Vídeo do canal sobre a Subsea7. Ajuda a chegar preparado na entrevista."
     ]
    ]
   },
@@ -16442,58 +16806,6 @@
     [
      "eHqY18dRP8Q",
      "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
-   "id": "technipfmc-analista-de-planejamento-jr-afirmativa-pcd-46432",
-   "titulo": "Analista de Planejamento JR - Afirmativa PcD",
-   "empresa": "TechnipFMC",
-   "local": "Vitória, Espirito Santo",
-   "link": "https://careers.technipfmc.com/job/Vit%C3%B3ria-Analista-de-Planejamento-JR-Afirmativa-PcD-Espi-29020-300/1454028900/",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-11-26",
-   "videos": [
-    [
-     "0uMWC3VBm8A",
-     "Vídeo do canal sobre a TechnipFMC. Ajuda a chegar preparado na entrevista."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
-   "id": "technipfmc-control-automation-devops-engineer-4311",
-   "titulo": "Control & Automation Devops Engineer",
-   "empresa": "TechnipFMC",
-   "local": "Rio de Janeiro, RJ",
-   "link": "https://careers.technipfmc.com/job/Rio-de-Janeiro-Control-&amp;-Automation-Devops-Engineer-RJ-21941-850/1434774800/",
-   "regime": "Onshore",
-   "area": "Engenharia",
-   "tema": "engenharia",
-   "banco": false,
-   "vistaEm": "2026-11-30",
-   "videos": [
-    [
-     "-35oTYToV2A",
-     "Fala de eletricista, área vizinha desta vaga."
-    ],
-    [
-     "0uMWC3VBm8A",
-     "Vídeo do canal sobre a TechnipFMC. Ajuda a chegar preparado na entrevista."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
     ]
    ]
   },
@@ -16940,58 +17252,6 @@
    ]
   },
   {
-   "id": "trackfy-project-manager-foco-industria-77770",
-   "titulo": "Project Manager- Foco Industria",
-   "empresa": "Trackfy",
-   "local": "Brasil",
-   "link": "https://trackfy.inhire.com.br/vagas/7df65907-38bc-41c7-aaec-6cae2a4559f6",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-10-15",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
-   "id": "trackfy-project-manager-foco-industria-19277",
-   "titulo": "Project Manager- Foco Industria",
-   "empresa": "Trackfy",
-   "local": "Brasil",
-   "link": "https://trackfy.inhire.com.br/vagas/c3af9a46-2e13-4036-a778-3335724d18cc",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-10-15",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
    "id": "trackfy-project-manager-foco-industria-15232",
    "titulo": "Project Manager- Foco Industria",
    "empresa": "Trackfy",
@@ -17144,32 +17404,6 @@
     [
      "lttRYy_P8T8",
      "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ]
-   ]
-  },
-  {
-   "id": "vinci-energies-analista-desenvolvedor-junior-31338",
-   "titulo": "Analista Desenvolvedor Junior",
-   "empresa": "Vinci Energies",
-   "local": "Macaé, RJ",
-   "link": "https://vinci-energies.gupy.io/jobs/12953523",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-11-27",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
     ]
    ]
   },
@@ -17590,6 +17824,32 @@
    ]
   },
   {
+   "id": "wilson-sons-2227-coordenador-a-de-sa-de-rebocadores-matriz-rj-90550",
+   "titulo": "2227 - Coordenador(a) de Saúde | Rebocadores - Matriz (RJ)",
+   "empresa": "Wilson Sons",
+   "local": "Rio de Janeiro, RJ",
+   "link": "https://wilsonsons.gupy.io/jobs/13017372",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-12-11",
+   "videos": [
+    [
+     "LeI6KBdvdQc",
+     "Fala de enfermagem offshore, a função desta vaga."
+    ],
+    [
+     "sUpavBK4AFM",
+     "Fala de enfermagem offshore, a função desta vaga."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ]
+   ]
+  },
+  {
    "id": "wilson-sons-2613-agente-mar-timo-j-nior-santos-sp-34789",
    "titulo": "2613 - Agente Marítimo Júnior | Santos- SP",
    "empresa": "Wilson Sons",
@@ -17612,6 +17872,32 @@
     [
      "eHqY18dRP8Q",
      "As perguntas que mais aparecem na entrevista e como responder."
+    ]
+   ]
+  },
+  {
+   "id": "wilson-sons-3581-aprendiz-i-rh-sa-de-rebocadores-matriz-rj-76086",
+   "titulo": "3581 - Aprendiz I (RH Saúde) | Rebocadores - Matriz (RJ)",
+   "empresa": "Wilson Sons",
+   "local": "Rio de Janeiro, RJ",
+   "link": "https://wilsonsons.gupy.io/jobs/13018532",
+   "regime": "Onshore",
+   "area": "Trainee e estágio",
+   "tema": "trainee",
+   "banco": false,
+   "vistaEm": "2026-12-11",
+   "videos": [
+    [
+     "LeI6KBdvdQc",
+     "Fala de enfermagem offshore, a função desta vaga."
+    ],
+    [
+     "sUpavBK4AFM",
+     "Fala de enfermagem offshore, a função desta vaga."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
     ]
    ]
   },
