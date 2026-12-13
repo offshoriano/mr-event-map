@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T03:32:06+00:00",
+ "atualizado": "2026-12-13T02:24:21+00:00",
  "fontes": [
   {
    "empresa": "PRIO",
@@ -83,7 +83,7 @@
   },
   {
    "empresa": "PetroReconcavo",
-   "vagas": 12,
+   "vagas": 13,
    "ok": true
   },
   {
@@ -108,7 +108,7 @@
   },
   {
    "empresa": "Subsea7",
-   "vagas": 20,
+   "vagas": 21,
    "ok": true
   },
   {
@@ -124,7 +124,7 @@
   {
    "empresa": "Shell",
    "vagas": 0,
-   "ok": true
+   "ok": false
   },
   {
    "empresa": "Equinor",
@@ -133,18 +133,18 @@
   },
   {
    "empresa": "Noble",
-   "vagas": 3,
-   "ok": true
+   "vagas": 0,
+   "ok": false
   },
   {
    "empresa": "Fugro",
-   "vagas": 4,
-   "ok": true
+   "vagas": 0,
+   "ok": false
   },
   {
    "empresa": "Repsol Sinopec",
-   "vagas": 1,
-   "ok": true
+   "vagas": 0,
+   "ok": false
   },
   {
    "empresa": "Transocean",
@@ -153,8 +153,8 @@
   },
   {
    "empresa": "Bristow",
-   "vagas": 2,
-   "ok": true
+   "vagas": 0,
+   "ok": false
   },
   {
    "empresa": "NOV",
@@ -284,7 +284,7 @@
   {
    "empresa": "Framo Do Brasil Ltda",
    "vagas": 0,
-   "ok": true
+   "ok": false
   },
   {
    "empresa": "Iconic Lubrificantes S/A",
@@ -349,7 +349,7 @@
   {
    "empresa": "Damen",
    "vagas": 0,
-   "ok": true
+   "ok": false
   },
   {
    "empresa": "DNV",
@@ -359,7 +359,7 @@
   {
    "empresa": "Jotun",
    "vagas": 0,
-   "ok": true
+   "ok": false
   },
   {
    "empresa": "MHWIRTH DO BRASIL EQUIPAMENTOS LTDA.",
@@ -378,8 +378,8 @@
   },
   {
    "empresa": "Wilhelmsen Ship Management",
-   "vagas": 2,
-   "ok": true
+   "vagas": 0,
+   "ok": false
   },
   {
    "empresa": "Diesel Line Cambuí LTDA.",
@@ -439,7 +439,7 @@
   {
    "empresa": "Prysmian",
    "vagas": 0,
-   "ok": true
+   "ok": false
   },
   {
    "empresa": "Fluxo Soluções Integradas",
@@ -2428,32 +2428,6 @@
     [
      "eHqY18dRP8Q",
      "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
-   "id": "subsea7-t-cnica-o-de-mec-nica-offshore-86927",
-   "titulo": "Técnica(o) de Mecânica Offshore",
-   "empresa": "Subsea7",
-   "local": "Brasil",
-   "link": "https://careers.subsea7.com/job/Offshore-T%C3%A9cnica%28o%29-de-Mec%C3%A2nica-Offshore/1361968355/",
-   "regime": "Offshore",
-   "area": "Mecânica e manutenção",
-   "tema": "mecanica",
-   "banco": false,
-   "vistaEm": "2026-12-11",
-   "videos": [
-    [
-     "3yOdA-HnSeg",
-     "Fala de mecânico e manutenção, a função desta vaga."
-    ],
-    [
-     "AFQCQwo_5Kc",
-     "Fala de mecânico e manutenção, a função desta vaga."
-    ],
-    [
-     "kxMbpcGcYks",
-     "Vídeo do canal sobre a Subsea7. Ajuda a chegar preparado na entrevista."
     ]
    ]
   },
@@ -9296,37 +9270,11 @@
    ]
   },
   {
-   "id": "halliburton-landmark-59080",
+   "id": "halliburton-landmark-57194",
    "titulo": "Landmark",
    "empresa": "Halliburton",
    "local": "Rio de Janeiro, RJ",
-   "link": "https://jobs.halliburton.com/job/Rio-de-Janeiro-Brazil-RJ-Data-Management-Consultant-Landmark-RJ-20011-000/1450023000/",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-11-11",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
-   "id": "halliburton-landmark-34577",
-   "titulo": "Landmark",
-   "empresa": "Halliburton",
-   "local": "Rio de Janeiro, RJ",
-   "link": "https://jobs.halliburton.com/job/Rio-de-Janeiro-Brazil-RJ-Geomechanics-Consultant-Landmark-RJ-20011-000/1449788600/",
+   "link": "https://jobs.halliburton.com/job/Rio-de-Janeiro-Brazil-RJ-Geology-Consultant-Landmark-RJ-20011-000/1449783200/",
    "regime": "Onshore",
    "area": "Outras",
    "tema": "geral",
@@ -9374,11 +9322,37 @@
    ]
   },
   {
-   "id": "halliburton-landmark-57194",
+   "id": "halliburton-landmark-59080",
    "titulo": "Landmark",
    "empresa": "Halliburton",
    "local": "Rio de Janeiro, RJ",
-   "link": "https://jobs.halliburton.com/job/Rio-de-Janeiro-Brazil-RJ-Geology-Consultant-Landmark-RJ-20011-000/1449783200/",
+   "link": "https://jobs.halliburton.com/job/Rio-de-Janeiro-Brazil-RJ-Data-Management-Consultant-Landmark-RJ-20011-000/1450023000/",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-11-11",
+   "videos": [
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ],
+    [
+     "eHqY18dRP8Q",
+     "As perguntas que mais aparecem na entrevista e como responder."
+    ]
+   ]
+  },
+  {
+   "id": "halliburton-landmark-34577",
+   "titulo": "Landmark",
+   "empresa": "Halliburton",
+   "local": "Rio de Janeiro, RJ",
+   "link": "https://jobs.halliburton.com/job/Rio-de-Janeiro-Brazil-RJ-Geomechanics-Consultant-Landmark-RJ-20011-000/1449788600/",
    "regime": "Onshore",
    "area": "Outras",
    "tema": "geral",
@@ -11870,6 +11844,32 @@
    ]
   },
   {
+   "id": "mota-engil-assistente-administrativo-a-24209",
+   "titulo": "Assistente Administrativo(a)",
+   "empresa": "Mota-Engil",
+   "local": "São Paulo, SP",
+   "link": "https://careers.mota-engil.com/job/S%C3%A3o-Paulo-Assistente-Administrativo%28a%29-SP/1465558133/",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-12-13",
+   "videos": [
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ],
+    [
+     "eHqY18dRP8Q",
+     "As perguntas que mais aparecem na entrevista e como responder."
+    ]
+   ]
+  },
+  {
    "id": "mota-engil-controlador-a-de-manuten-o-51482",
    "titulo": "Controlador(a) de Manutenção",
    "empresa": "Mota-Engil",
@@ -11940,32 +11940,6 @@
     [
      "AFQCQwo_5Kc",
      "Fala de mecânico e manutenção, a função desta vaga."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
-   "id": "mota-engil-estagi-rio-em-administra-o-94480",
-   "titulo": "Estagiário em Administração",
-   "empresa": "Mota-Engil",
-   "local": "Belo Horizonte, MG",
-   "link": "https://careers.mota-engil.com/job/Belo-Horizonte-Estagi%C3%A1rio-em-Administra%C3%A7%C3%A3o-MG/1457807133/",
-   "regime": "Onshore",
-   "area": "Trainee e estágio",
-   "tema": "trainee",
-   "banco": false,
-   "vistaEm": "2026-11-17",
-   "videos": [
-    [
-     "iKkxsnu9rZ8",
-     "Fala de estágio, trainee e primeiro emprego, a função desta vaga."
-    ],
-    [
-     "4eWz_1hX3OI",
-     "Fala de estágio, trainee e primeiro emprego, a função desta vaga."
     ],
     [
      "sMTU-gjxcLU",
@@ -16004,6 +15978,32 @@
    ]
   },
   {
+   "id": "petroreconcavo-analista-de-apoio-de-engenharia-i-78148",
+   "titulo": "Analista de Apoio de Engenharia I",
+   "empresa": "PetroReconcavo",
+   "local": "Brasil",
+   "link": "https://petroreconcavo.inhire.com.br/vagas/f93d3fb0-b962-40a0-a230-3a761982491c",
+   "regime": "Onshore",
+   "area": "Engenharia",
+   "tema": "engenharia",
+   "banco": false,
+   "vistaEm": "2026-12-13",
+   "videos": [
+    [
+     "9ZlICqIBUMg",
+     "Fala de engenharia, a função desta vaga."
+    ],
+    [
+     "0uMWC3VBm8A",
+     "Fala de engenharia, a função desta vaga."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ]
+   ]
+  },
+  {
    "id": "petroreconcavo-analista-de-planejamento-financeiro-i-85005",
    "titulo": "Analista de Planejamento Financeiro I",
    "empresa": "PetroReconcavo",
@@ -16728,6 +16728,58 @@
     [
      "sMTU-gjxcLU",
      "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ]
+   ]
+  },
+  {
+   "id": "subsea7-principal-engineer-projects-39167",
+   "titulo": "Principal Engineer - Projects",
+   "empresa": "Subsea7",
+   "local": "Brasil",
+   "link": "https://careers.subsea7.com/job/Houston-Principal-Engineer-Projects-TX-77001/1376593655/",
+   "regime": "Onshore",
+   "area": "Engenharia",
+   "tema": "engenharia",
+   "banco": false,
+   "vistaEm": "2026-12-13",
+   "videos": [
+    [
+     "9ZlICqIBUMg",
+     "Fala de engenharia, a função desta vaga."
+    ],
+    [
+     "0uMWC3VBm8A",
+     "Fala de engenharia, a função desta vaga."
+    ],
+    [
+     "kxMbpcGcYks",
+     "Vídeo do canal sobre a Subsea7. Ajuda a chegar preparado na entrevista."
+    ]
+   ]
+  },
+  {
+   "id": "subsea7-project-installation-engineers-registration-of-interest-63873",
+   "titulo": "Project & Installation Engineers - Registration of Interest",
+   "empresa": "Subsea7",
+   "local": "Brasil",
+   "link": "https://careers.subsea7.com/job/Aberdeen-%28Westhill%29-Project-&amp;-Installation-Engineers-Registration-of-Interest/1165443555/",
+   "regime": "Onshore",
+   "area": "Engenharia",
+   "tema": "engenharia",
+   "banco": false,
+   "vistaEm": "2026-12-13",
+   "videos": [
+    [
+     "9ZlICqIBUMg",
+     "Fala de engenharia, a função desta vaga."
+    ],
+    [
+     "0uMWC3VBm8A",
+     "Fala de engenharia, a função desta vaga."
+    ],
+    [
+     "kxMbpcGcYks",
+     "Vídeo do canal sobre a Subsea7. Ajuda a chegar preparado na entrevista."
     ]
    ]
   },
