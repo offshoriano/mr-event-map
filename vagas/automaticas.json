@@ -1,9 +1,9 @@
 {
- "atualizado": "2026-12-13T02:24:21+00:00",
+ "atualizado": "2026-12-14T02:04:41+00:00",
  "fontes": [
   {
    "empresa": "PRIO",
-   "vagas": 6,
+   "vagas": 5,
    "ok": true
   },
   {
@@ -18,7 +18,7 @@
   },
   {
    "empresa": "Foresea",
-   "vagas": 11,
+   "vagas": 10,
    "ok": true
   },
   {
@@ -108,7 +108,7 @@
   },
   {
    "empresa": "Subsea7",
-   "vagas": 21,
+   "vagas": 20,
    "ok": true
   },
   {
@@ -118,13 +118,13 @@
   },
   {
    "empresa": "Baker Hughes",
-   "vagas": 10,
+   "vagas": 9,
    "ok": true
   },
   {
    "empresa": "Shell",
    "vagas": 0,
-   "ok": false
+   "ok": true
   },
   {
    "empresa": "Equinor",
@@ -133,18 +133,18 @@
   },
   {
    "empresa": "Noble",
-   "vagas": 0,
-   "ok": false
+   "vagas": 3,
+   "ok": true
   },
   {
    "empresa": "Fugro",
-   "vagas": 0,
-   "ok": false
+   "vagas": 4,
+   "ok": true
   },
   {
    "empresa": "Repsol Sinopec",
-   "vagas": 0,
-   "ok": false
+   "vagas": 1,
+   "ok": true
   },
   {
    "empresa": "Transocean",
@@ -153,8 +153,8 @@
   },
   {
    "empresa": "Bristow",
-   "vagas": 0,
-   "ok": false
+   "vagas": 2,
+   "ok": true
   },
   {
    "empresa": "NOV",
@@ -178,7 +178,7 @@
   },
   {
    "empresa": "Halliburton",
-   "vagas": 44,
+   "vagas": 41,
    "ok": true
   },
   {
@@ -284,7 +284,7 @@
   {
    "empresa": "Framo Do Brasil Ltda",
    "vagas": 0,
-   "ok": false
+   "ok": true
   },
   {
    "empresa": "Iconic Lubrificantes S/A",
@@ -349,7 +349,7 @@
   {
    "empresa": "Damen",
    "vagas": 0,
-   "ok": false
+   "ok": true
   },
   {
    "empresa": "DNV",
@@ -359,7 +359,7 @@
   {
    "empresa": "Jotun",
    "vagas": 0,
-   "ok": false
+   "ok": true
   },
   {
    "empresa": "MHWIRTH DO BRASIL EQUIPAMENTOS LTDA.",
@@ -378,8 +378,8 @@
   },
   {
    "empresa": "Wilhelmsen Ship Management",
-   "vagas": 0,
-   "ok": false
+   "vagas": 2,
+   "ok": true
   },
   {
    "empresa": "Diesel Line Cambuí LTDA.",
@@ -439,7 +439,7 @@
   {
    "empresa": "Prysmian",
    "vagas": 0,
-   "ok": false
+   "ok": true
   },
   {
    "empresa": "Fluxo Soluções Integradas",
@@ -463,7 +463,7 @@
   },
   {
    "empresa": "Tecnogera",
-   "vagas": 10,
+   "vagas": 9,
    "ok": true
   }
  ],
@@ -2428,32 +2428,6 @@
     [
      "eHqY18dRP8Q",
      "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
-   "id": "tecnogera-t-cnico-de-manuten-o-de-compressores-offshore-i-maca-rj-46440",
-   "titulo": "Técnico de Manutenção de Compressores Offshore I | Macaé | RJ",
-   "empresa": "Tecnogera",
-   "local": "Macaé, RJ",
-   "link": "https://tecnogera.gupy.io/jobs/12719568",
-   "regime": "Offshore",
-   "area": "Mecânica e manutenção",
-   "tema": "mecanica",
-   "banco": false,
-   "vistaEm": "2026-11-28",
-   "videos": [
-    [
-     "3yOdA-HnSeg",
-     "Fala de mecânico e manutenção, a função desta vaga."
-    ],
-    [
-     "AFQCQwo_5Kc",
-     "Fala de mecânico e manutenção, a função desta vaga."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
     ]
    ]
   },
@@ -5474,32 +5448,6 @@
    ]
   },
   {
-   "id": "baker-hughes-lead-procurement-specialist-43589",
-   "titulo": "Lead Procurement Specialist",
-   "empresa": "Baker Hughes",
-   "local": "Rio de Janeiro, RJ",
-   "link": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-RJ-RIO-DE-JANEIRO-RETIC-ILHA-DO-FUNDAO-R36-2757/Lead-Procurement-Specialist_R173341",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-12-04",
-   "videos": [
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ],
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ]
-   ]
-  },
-  {
    "id": "baker-hughes-regional-finance-manager-39141",
    "titulo": "Regional Finance Manager",
    "empresa": "Baker Hughes",
@@ -8230,32 +8178,6 @@
    ]
   },
   {
-   "id": "foresea-engenheiro-de-manuten-o-ii-maintenance-engineer-ii-1778",
-   "titulo": "Engenheiro de Manutenção II | Maintenance Engineer II",
-   "empresa": "Foresea",
-   "local": "Macaé, RJ",
-   "link": "https://foresea.gupy.io/jobs/12988869",
-   "regime": "Onshore",
-   "area": "Mecânica e manutenção",
-   "tema": "mecanica",
-   "banco": false,
-   "vistaEm": "2026-12-04",
-   "videos": [
-    [
-     "3yOdA-HnSeg",
-     "Fala de mecânico e manutenção, a função desta vaga."
-    ],
-    [
-     "AFQCQwo_5Kc",
-     "Fala de mecânico e manutenção, a função desta vaga."
-    ],
-    [
-     "wNai9-JZxOI",
-     "Vídeo do canal sobre a Foresea. Ajuda a chegar preparado na entrevista."
-    ]
-   ]
-  },
-  {
    "id": "foresea-t-cnico-de-eletr-nica-ii-electronic-technician-39701",
    "titulo": "Técnico de Eletrônica  II | Electronic Technician",
    "empresa": "Foresea",
@@ -9036,32 +8958,6 @@
    ]
   },
   {
-   "id": "halliburton-directional-driller-sperry-drilling-svcs-97186",
-   "titulo": "Directional Driller - Sperry Drilling Svcs",
-   "empresa": "Halliburton",
-   "local": "Mossoró, RN",
-   "link": "https://jobs.halliburton.com/job/Alto-Sumare-Brazil-RN-Mossor%C3%B3-Directional-Driller-Sperry-Drilling-Svcs-RN-59633-730/1433128700/",
-   "regime": "Onshore",
-   "area": "Perfuração e poços",
-   "tema": "pocos",
-   "banco": false,
-   "vistaEm": "2026-10-15",
-   "videos": [
-    [
-     "bFgYyXPn2Bc",
-     "Fala de sondador e equipe de perfuração, a função desta vaga."
-    ],
-    [
-     "NVZzQiqt8_w",
-     "Fala de sondador e equipe de perfuração, a função desta vaga."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
    "id": "halliburton-electrical-electronic-engineer-wireline-and-perforating-52830",
    "titulo": "Electrical/Electronic Engineer - Wireline and Perforating",
    "empresa": "Halliburton",
@@ -9270,58 +9166,6 @@
    ]
   },
   {
-   "id": "halliburton-landmark-57194",
-   "titulo": "Landmark",
-   "empresa": "Halliburton",
-   "local": "Rio de Janeiro, RJ",
-   "link": "https://jobs.halliburton.com/job/Rio-de-Janeiro-Brazil-RJ-Geology-Consultant-Landmark-RJ-20011-000/1449783200/",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-11-11",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
-   "id": "halliburton-landmark-22899",
-   "titulo": "Landmark",
-   "empresa": "Halliburton",
-   "local": "Rio de Janeiro, RJ",
-   "link": "https://jobs.halliburton.com/job/Rio-de-Janeiro-Brazil-RJ-Geology-Consultant-Landmark-RJ-20011-000/1449783500/",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-11-11",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
    "id": "halliburton-landmark-59080",
    "titulo": "Landmark",
    "empresa": "Halliburton",
@@ -9374,6 +9218,58 @@
    ]
   },
   {
+   "id": "halliburton-landmark-22899",
+   "titulo": "Landmark",
+   "empresa": "Halliburton",
+   "local": "Rio de Janeiro, RJ",
+   "link": "https://jobs.halliburton.com/job/Rio-de-Janeiro-Brazil-RJ-Geology-Consultant-Landmark-RJ-20011-000/1449783500/",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-11-11",
+   "videos": [
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ],
+    [
+     "eHqY18dRP8Q",
+     "As perguntas que mais aparecem na entrevista e como responder."
+    ]
+   ]
+  },
+  {
+   "id": "halliburton-landmark-57194",
+   "titulo": "Landmark",
+   "empresa": "Halliburton",
+   "local": "Rio de Janeiro, RJ",
+   "link": "https://jobs.halliburton.com/job/Rio-de-Janeiro-Brazil-RJ-Geology-Consultant-Landmark-RJ-20011-000/1449783200/",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-11-11",
+   "videos": [
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ],
+    [
+     "eHqY18dRP8Q",
+     "As perguntas que mais aparecem na entrevista e como responder."
+    ]
+   ]
+  },
+  {
    "id": "halliburton-logistics-specialist-64851",
    "titulo": "Logistics Specialist",
    "empresa": "Halliburton",
@@ -9396,32 +9292,6 @@
     [
      "lttRYy_P8T8",
      "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ]
-   ]
-  },
-  {
-   "id": "halliburton-materials-control-spec-assoc-17572",
-   "titulo": "Materials Control Spec, Assoc",
-   "empresa": "Halliburton",
-   "local": "Macaé, RJ",
-   "link": "https://jobs.halliburton.com/job/Macae-Materials-Control-Spec%2C-Assoc-RJ-27930-070/1453818100/",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-11-25",
-   "videos": [
-    [
-     "-35oTYToV2A",
-     "Fala de eletricista, área vizinha desta vaga."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
     ]
    ]
   },
@@ -9712,11 +9582,11 @@
    ]
   },
   {
-   "id": "halliburton-tecnico-de-seguran-a-hse-37194",
+   "id": "halliburton-tecnico-de-seguran-a-hse-41726",
    "titulo": "Tecnico de Segurança [HSE]",
    "empresa": "Halliburton",
-   "local": "Catu, BA",
-   "link": "https://jobs.halliburton.com/job/Catu-BR-Maca%C3%A9-Tecnico-de-Seguran%C3%A7a-HSE-BA-48110-000/1457999600/",
+   "local": "Macaé, RJ",
+   "link": "https://jobs.halliburton.com/job/Macae-BR-Maca%C3%A9-Tecnico-de-Seguran%C3%A7a-HSE-RJ-27930-070/1457999400/",
    "regime": "Onshore",
    "area": "Segurança",
    "tema": "seguranca",
@@ -9738,11 +9608,11 @@
    ]
   },
   {
-   "id": "halliburton-tecnico-de-seguran-a-hse-41726",
+   "id": "halliburton-tecnico-de-seguran-a-hse-37194",
    "titulo": "Tecnico de Segurança [HSE]",
    "empresa": "Halliburton",
-   "local": "Macaé, RJ",
-   "link": "https://jobs.halliburton.com/job/Macae-BR-Maca%C3%A9-Tecnico-de-Seguran%C3%A7a-HSE-RJ-27930-070/1457999400/",
+   "local": "Catu, BA",
+   "link": "https://jobs.halliburton.com/job/Catu-BR-Maca%C3%A9-Tecnico-de-Seguran%C3%A7a-HSE-BA-48110-000/1457999600/",
    "regime": "Onshore",
    "area": "Segurança",
    "tema": "seguranca",
@@ -9812,32 +9682,6 @@
     [
      "eHqY18dRP8Q",
      "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
-   "id": "halliburton-t-cnico-de-manuten-o-eletr-nica-sperry-drilling-svcs-57616",
-   "titulo": "Técnico de Manutenção Eletrônica - Sperry Drilling Svcs",
-   "empresa": "Halliburton",
-   "local": "Macaé, RJ",
-   "link": "https://jobs.halliburton.com/job/Macae-Brazil-RJ-Maca%C3%A9-T%C3%A9cnico-de-Manuten%C3%A7%C3%A3o-Eletr%C3%B4nica-Sperry-Drilling-Svcs-RJ-27930-070/1435428800/",
-   "regime": "Onshore",
-   "area": "Elétrica e instrumentação",
-   "tema": "eletrica",
-   "banco": false,
-   "vistaEm": "2026-10-15",
-   "videos": [
-    [
-     "3yOdA-HnSeg",
-     "Fala de mecânico e manutenção, a função desta vaga."
-    ],
-    [
-     "AFQCQwo_5Kc",
-     "Fala de mecânico e manutenção, a função desta vaga."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
     ]
    ]
   },
@@ -15484,6 +15328,32 @@
    ]
   },
   {
+   "id": "origem-energia-analista-de-suprimentos-matriz-rio-de-janeiro-95730",
+   "titulo": "Analista de Suprimentos - Matriz (Rio de Janeiro)",
+   "empresa": "Origem Energia",
+   "local": "Rio de Janeiro, RJ",
+   "link": "https://origemenergia.gupy.io/jobs/13025439",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-12-14",
+   "videos": [
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ],
+    [
+     "eHqY18dRP8Q",
+     "As perguntas que mais aparecem na entrevista e como responder."
+    ],
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ]
+   ]
+  },
+  {
    "id": "origem-energia-assistente-administrativo-gera-o-termel-trica-ute-matriz-rio-de-j-91106",
    "titulo": "Assistente Administrativo - Geração Termelétrica (UTE) - Matriz (Rio de Janeiro)",
    "empresa": "Origem Energia",
@@ -15662,58 +15532,6 @@
     [
      "eHqY18dRP8Q",
      "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
-   "id": "origem-energia-tecnico-de-seguranca-do-trabalho-polo-alagoas-83232",
-   "titulo": "TECNICO DE SEGURANCA DO TRABALHO - Polo Alagoas",
-   "empresa": "Origem Energia",
-   "local": "Maceió, AL",
-   "link": "https://origemenergia.gupy.io/jobs/12991887",
-   "regime": "Onshore",
-   "area": "Segurança",
-   "tema": "seguranca",
-   "banco": false,
-   "vistaEm": "2026-12-05",
-   "videos": [
-    [
-     "VzHXNdUlHVA",
-     "Fala de técnico de segurança, a função desta vaga."
-    ],
-    [
-     "0uMWC3VBm8A",
-     "Fala de técnico de segurança, a função desta vaga."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
-   "id": "prio-analista-de-comunica-o-com-imprensa-s-nior-27833",
-   "titulo": "Analista de Comunicação com Imprensa Sênior",
-   "empresa": "PRIO",
-   "local": "Rio de Janeiro, RJ",
-   "link": "https://prio.gupy.io/jobs/12716037",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-10-15",
-   "videos": [
-    [
-     "bY0r9BqrwYw",
-     "Vídeo do canal sobre a PRIO. Ajuda a chegar preparado na entrevista."
-    ],
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
     ]
    ]
   },
@@ -16650,32 +16468,6 @@
     [
      "sMTU-gjxcLU",
      "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
-   "id": "subsea7-hydraulic-mechanical-technician-14406",
-   "titulo": "Hydraulic/Mechanical Technician",
-   "empresa": "Subsea7",
-   "local": "Brasil",
-   "link": "https://careers.subsea7.com/job/Houston-HydraulicMechanical-Technician-TX-77001/1376574855/",
-   "regime": "Onshore",
-   "area": "Mecânica e manutenção",
-   "tema": "mecanica",
-   "banco": false,
-   "vistaEm": "2026-12-11",
-   "videos": [
-    [
-     "3yOdA-HnSeg",
-     "Fala de mecânico e manutenção, a função desta vaga."
-    ],
-    [
-     "AFQCQwo_5Kc",
-     "Fala de mecânico e manutenção, a função desta vaga."
-    ],
-    [
-     "kxMbpcGcYks",
-     "Vídeo do canal sobre a Subsea7. Ajuda a chegar preparado na entrevista."
     ]
    ]
   },
