@@ -124,6 +124,13 @@ form input:focus{outline:none;border-color:var(--gold)}
 .faq details[open] summary::after{content:'–'}
 .faq details p{margin-top:10px;font-size:16px}
 
+.an-res{background:var(--card);border:1px solid var(--border2);border-radius:4px;padding:26px}
+.an-res .nt{display:flex;gap:18px;align-items:center}.an-res .nt b{font-family:'Bebas Neue',sans-serif;font-size:96px;line-height:.9;color:var(--gold-l)}.an-res .nt span{color:var(--muted2);font-size:16px;line-height:1.5}
+.an-res h3{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:22px 0 10px}
+.an-res li{color:var(--muted2);font-size:16px;line-height:1.6;margin:0 0 10px 20px}.an-res li b{color:var(--white)}
+.borrado{filter:blur(6px);user-select:none;pointer-events:none}
+.tranca{position:relative;display:block}.tranca::after{content:'Liberado no Currículo Sob Medida';position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-l)}
+.an-load{text-align:center;padding:40px 0;color:var(--muted2)}.an-load i{display:block;width:40px;height:40px;margin:0 auto 16px;border:3px solid var(--border2);border-top-color:var(--gold);border-radius:50%;animation:gira 1s linear infinite}@keyframes gira{to{transform:rotate(360deg)}}
 footer{text-align:center;font-size:12px;color:var(--muted);padding:26px 20px;border-top:1px solid var(--border)}
 footer a{color:inherit}
 
@@ -158,11 +165,29 @@ footer a{color:inherit}
   <h1>Seu currículo passa por um robô <em>antes</em> de chegar em alguém do RH</h1>
   <p class="sub">A gente adapta o seu currículo para a vaga de óleo e gás que você escolheu. As palavras que o filtro procura, os cursos no lugar certo, a experiência contada do jeito que o recrutador do setor lê. Sem inventar nada.</p>
   <div class="cta">
-    <a class="btn gold" href="#lista">Entrar na lista de espera</a>
-    <a class="btn ghost" href="#como">Ver como funciona</a>
+    <a class="btn gold" href="#analise" id="cta-analise">Analisar o meu currículo grátis</a>
+    <a class="btn ghost" href="#lista">Entrar na lista de espera</a>
   </div>
   <p class="nota">R$ 97 por vaga, entregue em até 24 horas. Lançamento em breve: quem está na lista recebe primeiro e paga o preço de lançamento.</p>
 </div></header>
+
+<section id="analise"><div class="wrap">
+  <h2>Seu currículo passa na triagem desta vaga?</h2>
+  <p>Envie o seu currículo e cole a vaga que você quer. Em menos de um minuto você recebe a nota dele para essa vaga e vê onde ele está perdendo pontos. Grátis.</p>
+  <div id="an-area" style="max-width:640px">
+  <form id="an-f" novalidate enctype="multipart/form-data">
+    <label for="an-nome">Nome</label><input id="an-nome" name="nome" autocomplete="name">
+    <label for="an-email">E-mail</label><input id="an-email" name="email" type="email" autocomplete="email" inputmode="email">
+    <label for="an-cv">Seu currículo atual (PDF ou Word)</label><input id="an-cv" name="cv" type="file" accept=".pdf,.docx">
+    <label for="an-vaga">Texto completo da vaga</label><textarea id="an-vaga" name="vaga_texto" placeholder="Abra o anúncio, copie tudo (atividades, requisitos, local) e cole aqui." style="width:100%;min-height:140px;font-family:inherit;font-size:15px;background:var(--card);border:1px solid var(--border2);color:var(--white);padding:13px 14px;border-radius:3px"></textarea>
+    <label class="legal" style="display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--muted2)"><input type="checkbox" id="an-ok" style="width:auto;margin-top:4px"> Autorizo a MR Group a analisar o meu currículo para esta vaga. O arquivo é apagado assim que a análise termina.</label>
+    <input class="hp" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="cta"><button class="btn gold" type="submit" id="an-enviar">Ver a nota do meu currículo</button></div>
+    <p class="msg" id="an-msg" role="status"></p>
+    <p class="legal">Grátis, até 3 análises por pessoa por dia. Procurando vaga? Em <a href="/vagas/">vagas</a>, cada anúncio tem o botão de análise já pronto.</p>
+  </form>
+  </div>
+</div></section>
 
 <section><div class="wrap">
   <h2>Quarenta candidaturas, nenhuma resposta</h2>
@@ -312,6 +337,7 @@ footer a{color:inherit}
 
 <script>
 const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let exp = '';
 // No celular o menu rola de lado: deixa a aba Currículo à vista
 try { const on = $('.nav-links .on'); on.parentNode.scrollLeft = on.offsetLeft - 40; } catch (e) {}
@@ -379,6 +405,55 @@ $('#fp').onsubmit = e => {
       location.href = d.url;
     }).catch(err => { erro(err.message); $('#p-enviar').disabled = false; });
 };
+
+// Análise grátis (api/analise.php, vaga colada): mostra a nota, o veredito e o primeiro erro; o resto fica borrado até a compra
+try { const l = JSON.parse(localStorage.getItem('mr-lead') || '{}'); if (l.nome) $('#an-nome').value = l.nome; if (l.email) $('#an-email').value = l.email; } catch (e) {}
+$('#an-f').onsubmit = e => {
+  e.preventDefault();
+  const msg = $('#an-msg'); msg.className = 'msg';
+  const erro = t => { msg.classList.add('erro'); msg.textContent = t; };
+  const nome = $('#an-nome').value.trim(), email = $('#an-email').value.trim(), vaga = $('#an-vaga').value.trim();
+  if (!nome || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return erro('Preencha nome e e-mail.');
+  if (!$('#an-cv').files.length) return erro('Anexe o seu currículo em PDF ou Word.');
+  if (vaga.length < 120) return erro('Cole o texto completo da vaga, com atividades e requisitos.');
+  if (!$('#an-ok').checked) return erro('Marque a autorização para analisarmos o seu currículo.');
+  const f = new FormData($('#an-f')); f.append('action', 'analisar'); f.append('vaga_id', ''); f.append('aceite', 'sim');
+  try { localStorage.setItem('mr-lead', JSON.stringify({...JSON.parse(localStorage.getItem('mr-lead') || '{}'), nome, email})); } catch (x) {}
+  $('#an-enviar').disabled = true; msg.textContent = 'Enviando...';
+  fetch('/api/analise.php', {method:'POST', body:f}).then(async r => ({ok:r.ok, d:await r.json().catch(() => ({}))}))
+    .then(({ok, d}) => {
+      if (!ok || !d.id) throw new Error(d.error || 'Não deu certo agora. Tente de novo em instantes.');
+      if (window.gtag) gtag('event', 'analise_curriculo_pagina');
+      $('#an-area').innerHTML = '<div class="an-load"><i></i>Lendo o seu currículo e comparando com a vaga...<br>Leva menos de um minuto.</div>';
+      esperarAn(d.id, d.t, nome, email, vaga, 0);
+    }).catch(x => { erro(x.message); $('#an-enviar').disabled = false; });
+};
+function esperarAn(id, t, nome, email, vaga, n){
+  fetch('/api/analise.php', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({action:'resultado', id, t})})
+    .then(r => r.json()).then(d => {
+      if (d.situacao === 'analisando' && n < 80) return setTimeout(() => esperarAn(id, t, nome, email, vaga, n + 1), 3000);
+      if (d.situacao !== 'pronta') { $('#an-area').innerHTML = '<p class="msg erro">Não conseguimos analisar agora. Tente de novo em alguns minutos.</p>'; return; }
+      const r = d.resultado, er = r.erros || [];
+      if (window.gtag) gtag('event', 'analise_curriculo_resultado', {nota:r.nota});
+      $('#an-area').innerHTML = `<div class="an-res">
+        <div class="nt"><b>${r.nota}</b><span>de 100 é o quanto o seu currículo, do jeito que está, combina com esta vaga.</span></div>
+        <p style="margin-top:16px;font-size:17px;color:var(--white);line-height:1.6">${esc(r.veredito)}</p>
+        <h3>Os 3 erros que mais atrapalham</h3>
+        <ul>${er.map((x, i) => i === 0 ? `<li><b>${esc(x.problema)}.</b> ${esc(x.porque)}</li>`
+          : `<li><b>${esc(x.problema)}.</b> <span class="borrado">${esc(x.porque)}</span></li>`).join('')}</ul>
+        <p class="nota" style="margin:-2px 0 0 20px;color:var(--gold-l)">O porquê dos erros 2 e 3 e como corrigir são liberados no Currículo Sob Medida.</p>
+        ${(r.faltando || []).length ? `<h3>O que a vaga pede e o seu currículo não mostra</h3><div class="tranca"><ul class="borrado">${r.faltando.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}
+        ${(r.pontos_fortes || []).length ? `<h3>O que já está bom</h3><ul>${r.pontos_fortes.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
+        <div class="regra" style="margin-top:24px"><h2 style="font-size:34px">Quer o currículo 100% alinhado a esta vaga?</h2>
+          <p>No Currículo Sob Medida a gente corrige esses pontos, mostra tudo o que ficou borrado aqui e entrega o currículo pronto em Word e PDF, com carta de apresentação e ajustes no LinkedIn. Sem inventar nada. R$ 97, em até 24 horas úteis.</p>
+          <div class="cta"><a class="btn gold" href="#lista" id="an-cta">Quero o meu currículo sob medida por R$ 97</a></div></div>
+      </div>`;
+      $('#an-cta').onclick = () => {
+        if (window.gtag) gtag('event', 'analise_curriculo_cta', {nota:r.nota});
+        if ($('#p-nome')) { $('#p-nome').value = nome; $('#p-email').value = email; $('#p-vaga').value = vaga; }
+      };
+    }).catch(() => setTimeout(() => esperarAn(id, t, nome, email, vaga, n + 1), 4000));
+}
 </script>
 </body>
 </html>

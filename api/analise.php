@@ -175,7 +175,12 @@ if ($action === 'analisar') {
     if ($nome === '' || !filter_var($email, FILTER_VALIDATE_EMAIL)) out(422, ['error' => 'Preencha nome e e-mail válido']);
     if (($in['aceite'] ?? '') !== 'sim') out(422, ['error' => 'Marque a autorização para analisarmos o seu currículo']);
     $v = acharVaga((string)($in['vaga_id'] ?? ''));
-    if (!$v) out(404, ['error' => 'Não achei esta vaga. Recarregue a página e tente de novo.']);
+    // Vaga colada pela pessoa (página do Currículo Sob Medida): não está na lista do site
+    if (!$v && ($in['vaga_id'] ?? '') === '' && mb_strlen(trim((string)($in['vaga_texto'] ?? ''))) >= 120) {
+        $primeira = trim(strtok(trim(strip_tags((string)$in['vaga_texto'])), "\n"));
+        $v = ['id' => '', 'titulo' => mb_substr($primeira, 0, 90) ?: 'Vaga informada', 'empresa' => 'Vaga colada pela pessoa', 'local' => '', 'link' => ''];
+    }
+    if (!$v) out(($in['vaga_id'] ?? '') === '' ? 422 : 404, ['error' => ($in['vaga_id'] ?? '') === '' ? 'Cole o texto completo da vaga (atividades e requisitos)' : 'Não achei esta vaga. Recarregue a página e tente de novo.']);
     $f = $_FILES['cv'] ?? null;
     if (!$f || ($f['error'] ?? 1) !== UPLOAD_ERR_OK) out(422, ['error' => 'Anexe o seu currículo em PDF ou Word (.docx)']);
     if ($f['size'] > 8 * 1024 * 1024) out(422, ['error' => 'Arquivo grande demais (máximo 8 MB)']);
