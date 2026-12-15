@@ -2,6 +2,9 @@
 
 ## Legenda curta (8 palavras)
 
+Recomendada: A Colômbia comprou essa petroleira. Você sabia?
+
+
 Opção 1: Terra e mar no Brasil, agora com dona colombiana.
 
 Opção 2: Duas petroleiras viraram uma. E a Colômbia comprou.
