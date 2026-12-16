@@ -1,14 +1,14 @@
 {
- "atualizado": "2026-12-16T04:51:57+00:00",
+ "atualizado": "2026-12-16T20:08:49+00:00",
  "fontes": [
   {
    "empresa": "PRIO",
-   "vagas": 5,
+   "vagas": 6,
    "ok": true
   },
   {
    "empresa": "Brava Energia",
-   "vagas": 19,
+   "vagas": 20,
    "ok": true
   },
   {
@@ -28,7 +28,7 @@
   },
   {
    "empresa": "Perbras",
-   "vagas": 44,
+   "vagas": 42,
    "ok": true
   },
   {
@@ -48,7 +48,7 @@
   },
   {
    "empresa": "Origem Energia",
-   "vagas": 9,
+   "vagas": 10,
    "ok": true
   },
   {
@@ -73,23 +73,23 @@
   },
   {
    "empresa": "OceanPact",
-   "vagas": 76,
+   "vagas": 77,
    "ok": true
   },
   {
    "empresa": "Camorim",
-   "vagas": 12,
-   "ok": true
-  },
-  {
-   "empresa": "PetroReconcavo",
    "vagas": 13,
    "ok": true
   },
   {
-   "empresa": "Wilson Sons Offshore",
-   "vagas": 17,
+   "empresa": "PetroReconcavo",
+   "vagas": 14,
    "ok": true
+  },
+  {
+   "empresa": "Wilson Sons Offshore",
+   "vagas": 0,
+   "ok": false
   },
   {
    "empresa": "Solstad",
@@ -113,7 +113,7 @@
   },
   {
    "empresa": "Yinson",
-   "vagas": 0,
+   "vagas": 1,
    "ok": true
   },
   {
@@ -158,7 +158,7 @@
   },
   {
    "empresa": "NOV",
-   "vagas": 18,
+   "vagas": 17,
    "ok": true
   },
   {
@@ -178,12 +178,12 @@
   },
   {
    "empresa": "Halliburton",
-   "vagas": 44,
+   "vagas": 43,
    "ok": true
   },
   {
    "empresa": "Oceânica",
-   "vagas": 46,
+   "vagas": 41,
    "ok": true
   },
   {
@@ -198,13 +198,13 @@
   },
   {
    "empresa": "BW Energy",
-   "vagas": 28,
-   "ok": true
+   "vagas": 0,
+   "ok": false
   },
   {
    "empresa": "Mota-Engil",
-   "vagas": 10,
-   "ok": true
+   "vagas": 0,
+   "ok": false
   },
   {
    "empresa": "Manserv",
@@ -213,7 +213,7 @@
   },
   {
    "empresa": "Brunel",
-   "vagas": 4,
+   "vagas": 2,
    "ok": true
   },
   {
@@ -253,7 +253,7 @@
   },
   {
    "empresa": "CLAM ENGENHARIA",
-   "vagas": 27,
+   "vagas": 26,
    "ok": true
   },
   {
@@ -278,7 +278,7 @@
   },
   {
    "empresa": "Forship",
-   "vagas": 34,
+   "vagas": 35,
    "ok": true
   },
   {
@@ -303,7 +303,7 @@
   },
   {
    "empresa": "Radix Engenharia E Desenvolvimento De Software",
-   "vagas": 4,
+   "vagas": 3,
    "ok": true
   },
   {
@@ -314,7 +314,7 @@
   {
    "empresa": "Rystad",
    "vagas": 0,
-   "ok": true
+   "ok": false
   },
   {
    "empresa": "Supergasbras Energia",
@@ -338,7 +338,7 @@
   },
   {
    "empresa": "American Bureau of Shipping",
-   "vagas": 9,
+   "vagas": 10,
    "ok": true
   },
   {
@@ -368,7 +368,7 @@
   },
   {
    "empresa": "NOV INTERVENTION AND STIMULATION EQUIPMENT",
-   "vagas": 18,
+   "vagas": 17,
    "ok": true
   },
   {
@@ -413,7 +413,7 @@
   },
   {
    "empresa": "ABS (American Bureau of Shipping)",
-   "vagas": 9,
+   "vagas": 10,
    "ok": true
   },
   {
@@ -458,7 +458,7 @@
   },
   {
    "empresa": "Vinci Energies",
-   "vagas": 29,
+   "vagas": 31,
    "ok": true
   },
   {
@@ -677,6 +677,7 @@
   "jurHKwqu7lg": "Trainee eletroeletrônico para trabalhar embarcado - constellation (antiga queiroz galvão)",
   "kJZqpRE1bvY": "Operador de produção trainee - altera&ocyan [como se cadastrar e dicas incríveis]",
   "kxMbpcGcYks": "O que faz a subsea7? principais informações para ir bem na entrevista e conquistar sua vaga offshore",
+  "lfLBkaSj0p4": "Trainee operador de produção na yinson",
   "lttRYy_P8T8": "Como ser encontrado pelos recrutadores no linkedin?",
   "lz5Da9ACjyY": "Profissões - O que é Taifeiro? O que é Saloneiro?",
   "mXqvw28koz4": "II Fórum da Sociedade Brasileira de Marinha Mercante - SOBRAMAM (2022) - Highlights",
@@ -4070,6 +4071,32 @@
    ]
   },
   {
+   "id": "american-bureau-of-shipping-associate-finance-accounting-86223",
+   "titulo": "Associate, Finance / Accounting",
+   "empresa": "American Bureau of Shipping",
+   "local": "Rio de Janeiro, RJ",
+   "link": "https://hbbq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5129",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-12-16",
+   "videos": [
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ],
+    [
+     "eHqY18dRP8Q",
+     "As perguntas que mais aparecem na entrevista e como responder."
+    ]
+   ]
+  },
+  {
    "id": "american-bureau-of-shipping-contractor-auditor-inspector-55748",
    "titulo": "Contractor, Auditor/Inspector",
    "empresa": "American Bureau of Shipping",
@@ -5838,6 +5865,32 @@
    ]
   },
   {
+   "id": "brava-energia-analista-de-informa-es-gerenciais-s-nior-16453",
+   "titulo": "Analista de Informações Gerenciais Sênior",
+   "empresa": "Brava Energia",
+   "local": "Rio de Janeiro, RJ",
+   "link": "https://bravaenergia.gupy.io/jobs/13031033",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-12-16",
+   "videos": [
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ],
+    [
+     "eHqY18dRP8Q",
+     "As perguntas que mais aparecem na entrevista e como responder."
+    ]
+   ]
+  },
+  {
    "id": "brava-energia-analista-de-programa-o-e-opera-es-de-g-s-jr-82666",
    "titulo": "Analista de Programação e Operações de Gás Jr.",
    "empresa": "Brava Energia",
@@ -6202,58 +6255,6 @@
    ]
   },
   {
-   "id": "brunel-full-stack-ai-developer-3238",
-   "titulo": "Full Stack AI Developer",
-   "empresa": "Brunel",
-   "local": "Rio de Janeiro, RJ",
-   "link": "https://www.brunel.net/en/jobs/full-stack-ai-developer-pr-308951",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-11-16",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
-   "id": "brunel-full-stack-scientific-developer-python-90586",
-   "titulo": "Full-Stack / Scientific Developer (Python)",
-   "empresa": "Brunel",
-   "local": "Rio de Janeiro, RJ",
-   "link": "https://www.brunel.net/en/jobs/full-stack-scientific-developer-python-pr-308952",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-11-16",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
    "id": "brunel-gerente-de-hse-58584",
    "titulo": "Gerente de HSE",
    "empresa": "Brunel",
@@ -6276,32 +6277,6 @@
     [
      "sMTU-gjxcLU",
      "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
-   "id": "clam-engenharia-analista-ambiental-patrim-nio-cultural-pleno-belo-horizonte-mg-90832",
-   "titulo": "Analista Ambiental (Patrimônio Cultural) Pleno - Belo Horizonte MG",
-   "empresa": "CLAM ENGENHARIA",
-   "local": "Brasil",
-   "link": "https://clam.inhire.com.br/vagas/3ce17ed9-c573-48d2-bc74-59306d17160b",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-10-15",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
     ]
    ]
   },
@@ -6410,32 +6385,6 @@
    ]
   },
   {
-   "id": "clam-engenharia-analista-ambiental-j-nior-ictiologia-belo-horizonte-mg-31162",
-   "titulo": "Analista Ambiental Júnior (Ictiologia) — Belo Horizonte MG",
-   "empresa": "CLAM ENGENHARIA",
-   "local": "Brasil",
-   "link": "https://clam.inhire.com.br/vagas/fe86ff27-6ef3-4dcc-99d2-5c9d1fadbdd9",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-11-24",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
    "id": "clam-engenharia-analista-ambiental-j-nior-limnologia-belo-horizonte-mg-9827",
    "titulo": "Analista Ambiental Júnior (Limnologia) — Belo Horizonte/MG",
    "empresa": "CLAM ENGENHARIA",
@@ -6524,6 +6473,32 @@
    "tema": "geral",
    "banco": false,
    "vistaEm": "2026-12-04",
+   "videos": [
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ],
+    [
+     "eHqY18dRP8Q",
+     "As perguntas que mais aparecem na entrevista e como responder."
+    ]
+   ]
+  },
+  {
+   "id": "clam-engenharia-analista-ambiental-pleno-parauapebas-pa-44430",
+   "titulo": "Analista Ambiental Pleno - Parauapebas-PA",
+   "empresa": "CLAM ENGENHARIA",
+   "local": "Brasil",
+   "link": "https://clam.inhire.com.br/vagas/46b0753d-6896-4dc5-a5e9-4c56a7c5c1f5",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-12-16",
    "videos": [
     [
      "lttRYy_P8T8",
@@ -7130,6 +7105,32 @@
     [
      "sUpavBK4AFM",
      "Fala de enfermagem offshore, a função desta vaga."
+    ],
+    [
+     "jHvoPOebDx8",
+     "Vídeo do canal sobre a Camorim. Ajuda a chegar preparado na entrevista."
+    ]
+   ]
+  },
+  {
+   "id": "camorim-est-gio-em-manuten-o-81702",
+   "titulo": "Estágio em Manutenção",
+   "empresa": "Camorim",
+   "local": "Niterói, RJ",
+   "link": "https://camorim.inhire.com.br/vagas/f707437b-57d2-4fa0-9014-6c0b5811d491",
+   "regime": "Onshore",
+   "area": "Mecânica e manutenção",
+   "tema": "mecanica",
+   "banco": false,
+   "vistaEm": "2026-12-16",
+   "videos": [
+    [
+     "3yOdA-HnSeg",
+     "Fala de mecânico e manutenção, a função desta vaga."
+    ],
+    [
+     "AFQCQwo_5Kc",
+     "Fala de mecânico e manutenção, a função desta vaga."
     ],
     [
      "jHvoPOebDx8",
@@ -8620,6 +8621,32 @@
    ]
   },
   {
+   "id": "forship-auxiliar-de-servi-os-gerais-62007",
+   "titulo": "Auxiliar de Serviços Gerais",
+   "empresa": "Forship",
+   "local": "Itaboraí, RJ",
+   "link": "https://atracaodetalentos.totvs.app/forshipvagas/19/auxiliar-de-servicos-gerais",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-12-16",
+   "videos": [
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ],
+    [
+     "eHqY18dRP8Q",
+     "As perguntas que mais aparecem na entrevista e como responder."
+    ]
+   ]
+  },
+  {
    "id": "forship-auxiliar-de-servi-os-gerais-itaborai-72681",
    "titulo": "Auxiliar de Serviços Gerais - Itaborai",
    "empresa": "Forship",
@@ -9348,32 +9375,6 @@
    ]
   },
   {
-   "id": "halliburton-deep-program-brazil-2027-49242",
-   "titulo": "DEEP Program Brazil 2027",
-   "empresa": "Halliburton",
-   "local": "Macaé, RJ",
-   "link": "https://jobs.halliburton.com/job/Macae-DEEP-Program-Brazil-2027-RJ-27930-070/1440144800/",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-10-15",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
    "id": "halliburton-electrical-electronic-engineer-wireline-and-perforating-52830",
    "titulo": "Electrical/Electronic Engineer - Wireline and Perforating",
    "empresa": "Halliburton",
@@ -9608,6 +9609,32 @@
    ]
   },
   {
+   "id": "halliburton-landmark-57194",
+   "titulo": "Landmark",
+   "empresa": "Halliburton",
+   "local": "Rio de Janeiro, RJ",
+   "link": "https://jobs.halliburton.com/job/Rio-de-Janeiro-Brazil-RJ-Geology-Consultant-Landmark-RJ-20011-000/1449783200/",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-11-11",
+   "videos": [
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ],
+    [
+     "eHqY18dRP8Q",
+     "As perguntas que mais aparecem na entrevista e como responder."
+    ]
+   ]
+  },
+  {
    "id": "halliburton-landmark-22899",
    "titulo": "Landmark",
    "empresa": "Halliburton",
@@ -9639,32 +9666,6 @@
    "empresa": "Halliburton",
    "local": "Rio de Janeiro, RJ",
    "link": "https://jobs.halliburton.com/job/Rio-de-Janeiro-Brazil-RJ-Geomechanics-Consultant-Landmark-RJ-20011-000/1449788600/",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-11-11",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
-   "id": "halliburton-landmark-57194",
-   "titulo": "Landmark",
-   "empresa": "Halliburton",
-   "local": "Rio de Janeiro, RJ",
-   "link": "https://jobs.halliburton.com/job/Rio-de-Janeiro-Brazil-RJ-Geology-Consultant-Landmark-RJ-20011-000/1449783200/",
    "regime": "Onshore",
    "area": "Outras",
    "tema": "geral",
@@ -10050,11 +10051,11 @@
    ]
   },
   {
-   "id": "halliburton-tecnico-de-seguran-a-hse-37194",
+   "id": "halliburton-tecnico-de-seguran-a-hse-41726",
    "titulo": "Tecnico de Segurança [HSE]",
    "empresa": "Halliburton",
-   "local": "Catu, BA",
-   "link": "https://jobs.halliburton.com/job/Catu-BR-Maca%C3%A9-Tecnico-de-Seguran%C3%A7a-HSE-BA-48110-000/1457999600/",
+   "local": "Macaé, RJ",
+   "link": "https://jobs.halliburton.com/job/Macae-BR-Maca%C3%A9-Tecnico-de-Seguran%C3%A7a-HSE-RJ-27930-070/1457999400/",
    "regime": "Onshore",
    "area": "Segurança",
    "tema": "seguranca",
@@ -10076,11 +10077,11 @@
    ]
   },
   {
-   "id": "halliburton-tecnico-de-seguran-a-hse-41726",
+   "id": "halliburton-tecnico-de-seguran-a-hse-37194",
    "titulo": "Tecnico de Segurança [HSE]",
    "empresa": "Halliburton",
-   "local": "Macaé, RJ",
-   "link": "https://jobs.halliburton.com/job/Macae-BR-Maca%C3%A9-Tecnico-de-Seguran%C3%A7a-HSE-RJ-27930-070/1457999400/",
+   "local": "Catu, BA",
+   "link": "https://jobs.halliburton.com/job/Catu-BR-Maca%C3%A9-Tecnico-de-Seguran%C3%A7a-HSE-BA-48110-000/1457999600/",
    "regime": "Onshore",
    "area": "Segurança",
    "tema": "seguranca",
@@ -10310,6 +10311,58 @@
    ]
   },
   {
+   "id": "kaefer-analista-de-controladoria-jr-reporting-indaiatuba-sp-68350",
+   "titulo": "Analista de Controladoria Jr (Reporting)  - Indaiatuba/SP",
+   "empresa": "Kaefer",
+   "local": "Indaiatuba, SP",
+   "link": "https://kaeferbrasil.gupy.io/jobs/13043304",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-12-16",
+   "videos": [
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ],
+    [
+     "eHqY18dRP8Q",
+     "As perguntas que mais aparecem na entrevista e como responder."
+    ]
+   ]
+  },
+  {
+   "id": "kaefer-analista-de-ssma-seguran-a-sa-de-e-meio-ambiente-indaiatuba-sp-77800",
+   "titulo": "Analista de SSMA (Segurança, Saúde e Meio Ambiente) - Indaiatuba/SP",
+   "empresa": "Kaefer",
+   "local": "Indaiatuba, SP",
+   "link": "https://kaeferbrasil.gupy.io/jobs/13042845",
+   "regime": "Onshore",
+   "area": "Segurança",
+   "tema": "seguranca",
+   "banco": false,
+   "vistaEm": "2026-12-16",
+   "videos": [
+    [
+     "VzHXNdUlHVA",
+     "Fala de técnico de segurança, a função desta vaga."
+    ],
+    [
+     "0uMWC3VBm8A",
+     "Fala de técnico de segurança, a função desta vaga."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ]
+   ]
+  },
+  {
    "id": "kaefer-analista-de-suprimentos-indaiatuba-sp-44133",
    "titulo": "Analista de Suprimentos - Indaiatuba/SP",
    "empresa": "Kaefer",
@@ -10362,32 +10415,6 @@
    ]
   },
   {
-   "id": "kaefer-auxiliar-de-almoxarifado-indaiatuba-sp-87376",
-   "titulo": "Auxiliar de Almoxarifado - Indaiatuba/SP",
-   "empresa": "Kaefer",
-   "local": "Indaiatuba, SP",
-   "link": "https://kaeferbrasil.gupy.io/jobs/12874857",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-10-15",
-   "videos": [
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ],
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ]
-   ]
-  },
-  {
    "id": "kaefer-especialista-em-planejamento-tribut-rio-indaiatuba-sp-66642",
    "titulo": "Especialista em Planejamento Tributário - Indaiatuba/SP",
    "empresa": "Kaefer",
@@ -10398,32 +10425,6 @@
    "tema": "geral",
    "banco": false,
    "vistaEm": "2026-12-08",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
-   "id": "kaefer-lean-leader-melhoria-cont-nua-espirito-santo-es-77555",
-   "titulo": "Lean Leader (Melhoria Contínua) – Espirito Santo/ES",
-   "empresa": "Kaefer",
-   "local": "Serra, ES",
-   "link": "https://kaeferbrasil.gupy.io/jobs/12846434",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-11-06",
    "videos": [
     [
      "lttRYy_P8T8",
@@ -10596,8 +10597,8 @@
    ]
   },
   {
-   "id": "mi-electric-brasil-analista-administrativo-cadastro-de-produtos-95928",
-   "titulo": "Analista Administrativo - Cadastro de Produtos",
+   "id": "mi-electric-brasil-analista-administrativo-t-cnico-em-materiais-95928",
+   "titulo": "Analista Administrativo - Técnico em Materiais",
    "empresa": "MI Electric Brasil",
    "local": "Belo Horizonte, MG",
    "link": "https://mielectricbrazil.pandape.infojobs.com.br/Detail/4015961",
@@ -12156,32 +12157,6 @@
    ]
   },
   {
-   "id": "nov-analista-administrativo-financeiro-92375",
-   "titulo": "Analista Administrativo / Financeiro",
-   "empresa": "NOV",
-   "local": "Macaé, RJ",
-   "link": "https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/45603",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-11-24",
-   "videos": [
-    [
-     "wj-tFC2Qpxs",
-     "Vídeo do canal sobre a NOV. Ajuda a chegar preparado na entrevista."
-    ],
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
    "id": "nov-analista-de-interface-em-projetos-50146",
    "titulo": "Analista de Interface em Projetos",
    "empresa": "NOV",
@@ -13092,6 +13067,32 @@
    ]
   },
   {
+   "id": "oceanpact-coordenador-de-opera-es-de-resposta-a-emerg-ncia-8186",
+   "titulo": "Coordenador de Operações de Resposta a Emergência",
+   "empresa": "OceanPact",
+   "local": "São Luís, MA",
+   "link": "https://oceanpact.inhire.com.br/vagas/871a4af5-e154-4203-a5a0-8c456fc18996",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-12-07",
+   "videos": [
+    [
+     "VzHXNdUlHVA",
+     "Fala de técnico de segurança, a função desta vaga."
+    ],
+    [
+     "0uMWC3VBm8A",
+     "Fala de técnico de segurança, a função desta vaga."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ]
+   ]
+  },
+  {
    "id": "oceanpact-coordenador-a-comercial-59188",
    "titulo": "Coordenador(a) Comercial",
    "empresa": "OceanPact",
@@ -13248,32 +13249,6 @@
    ]
   },
   {
-   "id": "oceanpact-especialista-de-planejamento-financeiro-fp-a-50706",
-   "titulo": "Especialista de Planejamento Financeiro (FP&A)",
-   "empresa": "OceanPact",
-   "local": "Niterói, RJ",
-   "link": "https://oceanpact.inhire.com.br/vagas/1153874d-7b94-48aa-b7a1-247a5eeea3c8",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-11-07",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
    "id": "oceanpact-especialista-em-el-trica-e-eletr-nica-subsea-rio-de-janeiro-7087",
    "titulo": "Especialista em Elétrica e Eletrônica - Subsea | Rio de Janeiro",
    "empresa": "OceanPact",
@@ -13336,6 +13311,32 @@
    "tema": "trainee",
    "banco": false,
    "vistaEm": "2026-10-15",
+   "videos": [
+    [
+     "iKkxsnu9rZ8",
+     "Fala de estágio, trainee e primeiro emprego, a função desta vaga."
+    ],
+    [
+     "4eWz_1hX3OI",
+     "Fala de estágio, trainee e primeiro emprego, a função desta vaga."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ]
+   ]
+  },
+  {
+   "id": "oceanpact-estagi-rio-a-de-dados-e-analytics-46760",
+   "titulo": "Estagiário(a) de Dados e Analytics",
+   "empresa": "OceanPact",
+   "local": "Rio de Janeiro, RJ",
+   "link": "https://oceanpact.inhire.com.br/vagas/0e905ab0-e651-4867-84e2-0697f2f8e433",
+   "regime": "Onshore",
+   "area": "Trainee e estágio",
+   "tema": "trainee",
+   "banco": false,
+   "vistaEm": "2026-12-16",
    "videos": [
     [
      "iKkxsnu9rZ8",
@@ -14704,32 +14705,6 @@
    ]
   },
   {
-   "id": "oce-nica-assistente-de-contratos-maca-rj-11849",
-   "titulo": "Assistente de Contratos | Macaé/RJ",
-   "empresa": "Oceânica",
-   "local": "Macaé, RJ",
-   "link": "https://sejaoceanica.gupy.io/jobs/12686469",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-11-30",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
    "id": "oce-nica-assistente-de-contratos-rio-das-ostras-rj-45335",
    "titulo": "Assistente de Contratos | Rio das Ostras/RJ",
    "empresa": "Oceânica",
@@ -14912,32 +14887,6 @@
    ]
   },
   {
-   "id": "oce-nica-comprador-rio-de-janeiro-rj-48936",
-   "titulo": "Comprador | Rio de Janeiro/RJ",
-   "empresa": "Oceânica",
-   "local": "Rio de Janeiro, RJ",
-   "link": "https://sejaoceanica.gupy.io/jobs/10752031",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-11-30",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
    "id": "oce-nica-eletrot-cnico-onshore-maca-rj-9240",
    "titulo": "Eletrotécnico | Onshore | Macaé/RJ",
    "empresa": "Oceânica",
@@ -15038,32 +14987,6 @@
     [
      "eHqY18dRP8Q",
      "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
-   "id": "oce-nica-especialista-de-compras-rio-de-janeiro-niter-i-ou-rio-das-ostras-71251",
-   "titulo": "Especialista de Compras | Rio de Janeiro, Niterói ou Rio das Ostras",
-   "empresa": "Oceânica",
-   "local": "Rio de Janeiro, RJ",
-   "link": "https://sejaoceanica.gupy.io/jobs/11674580",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-11-30",
-   "videos": [
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ],
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
     ]
    ]
   },
@@ -15250,32 +15173,6 @@
    ]
   },
   {
-   "id": "oce-nica-t-cnico-de-planejamento-onshore-maca-rj-63453",
-   "titulo": "Técnico de Planejamento | Onshore | Macaé/RJ",
-   "empresa": "Oceânica",
-   "local": "Macaé, RJ",
-   "link": "https://sejaoceanica.gupy.io/jobs/12418898",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-11-30",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
    "id": "oce-nica-t-cnico-de-planejamento-onshore-maca-rj-89826",
    "titulo": "Técnico de Planejamento | Onshore | Macaé/RJ",
    "empresa": "Oceânica",
@@ -15324,32 +15221,6 @@
     [
      "eHqY18dRP8Q",
      "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
-   "id": "oce-nica-t-cnico-de-seguran-a-do-trabalho-onshore-niter-i-rj-89756",
-   "titulo": "Técnico de Segurança do Trabalho | Onshore | Niterói/RJ",
-   "empresa": "Oceânica",
-   "local": "Niterói, RJ",
-   "link": "https://sejaoceanica.gupy.io/jobs/12506636",
-   "regime": "Onshore",
-   "area": "Segurança",
-   "tema": "seguranca",
-   "banco": false,
-   "vistaEm": "2026-11-30",
-   "videos": [
-    [
-     "VzHXNdUlHVA",
-     "Fala de técnico de segurança, a função desta vaga."
-    ],
-    [
-     "0uMWC3VBm8A",
-     "Fala de técnico de segurança, a função desta vaga."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
     ]
    ]
   },
@@ -15692,6 +15563,32 @@
    ]
   },
   {
+   "id": "origem-energia-operador-mantenedor-multimodal-tamac-12948",
+   "titulo": "OPERADOR MANTENEDOR MULTIMODAL- TAMAC",
+   "empresa": "Origem Energia",
+   "local": "Maceió, AL",
+   "link": "https://origemenergia.gupy.io/jobs/13043562",
+   "regime": "Onshore",
+   "area": "Operação e produção",
+   "tema": "operacao",
+   "banco": false,
+   "vistaEm": "2026-12-16",
+   "videos": [
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ],
+    [
+     "eHqY18dRP8Q",
+     "As perguntas que mais aparecem na entrevista e como responder."
+    ]
+   ]
+  },
+  {
    "id": "origem-energia-operador-mantenedor-de-compress-o-polo-alagoas-6535",
    "titulo": "Operador Mantenedor de Compressão - Polo Alagoas",
    "empresa": "Origem Energia",
@@ -15714,6 +15611,32 @@
     [
      "eHqY18dRP8Q",
      "As perguntas que mais aparecem na entrevista e como responder."
+    ]
+   ]
+  },
+  {
+   "id": "prio-analista-de-comunica-o-com-imprensa-s-nior-27833",
+   "titulo": "Analista de Comunicação com Imprensa Sênior",
+   "empresa": "PRIO",
+   "local": "Rio de Janeiro, RJ",
+   "link": "https://prio.gupy.io/jobs/12716037",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-12-16",
+   "videos": [
+    [
+     "bY0r9BqrwYw",
+     "Vídeo do canal sobre a PRIO. Ajuda a chegar preparado na entrevista."
+    ],
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
     ]
    ]
   },
@@ -15922,32 +15845,6 @@
     [
      "eHqY18dRP8Q",
      "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
-   "id": "perbras-t-cnico-de-manuten-o-onshore-maca-94983",
-   "titulo": "TÉCNICO DE MANUTENÇÃO (ONSHORE MACAÉ)",
-   "empresa": "Perbras",
-   "local": "Macaé, RJ",
-   "link": "https://perbras.gupy.io/jobs/5809535",
-   "regime": "Onshore",
-   "area": "Mecânica e manutenção",
-   "tema": "mecanica",
-   "banco": false,
-   "vistaEm": "2026-12-04",
-   "videos": [
-    [
-     "3yOdA-HnSeg",
-     "Fala de mecânico e manutenção, a função desta vaga."
-    ],
-    [
-     "AFQCQwo_5Kc",
-     "Fala de mecânico e manutenção, a função desta vaga."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
     ]
    ]
   },
@@ -16264,6 +16161,32 @@
    ]
   },
   {
+   "id": "petroreconcavo-supervisor-a-de-sms-72671",
+   "titulo": "Supervisor(a) de SMS",
+   "empresa": "PetroReconcavo",
+   "local": "Brasil",
+   "link": "https://petroreconcavo.inhire.com.br/vagas/7d95702d-10e6-42ea-8990-320d66634fc8",
+   "regime": "Onshore",
+   "area": "Segurança",
+   "tema": "seguranca",
+   "banco": false,
+   "vistaEm": "2026-12-16",
+   "videos": [
+    [
+     "VzHXNdUlHVA",
+     "Fala de técnico de segurança, a função desta vaga."
+    ],
+    [
+     "0uMWC3VBm8A",
+     "Fala de técnico de segurança, a função desta vaga."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ]
+   ]
+  },
+  {
    "id": "porto-do-a-u-coordenador-de-ti-87707",
    "titulo": "Coordenador de TI",
    "empresa": "Porto do Açu",
@@ -16312,32 +16235,6 @@
     [
      "lttRYy_P8T8",
      "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ]
-   ]
-  },
-  {
-   "id": "radix-engenharia-e-desenvolvimento-de-software-digital-implementation-coordinato-65580",
-   "titulo": "Digital Implementation Coordinator | HungaryHungary · Hybrid · Contractor · Job reference 2926 Help bring digital and data solutions into day-to-day use at industrial client sites. You’ll coordinate rollouts, work directly with client operations teams and partner with technical specialists to make sure each solution works for the people who use it. This is a hands-on role where you’ll own the day-to-day coordination of deployments in Hungary, working with colleagues in Brazil and across international teams. You’ll see each rollout through from site readiness and testing to go-live, training and adoption. What you’ll do - Get to know each site’s processes, operational needs and level of digital maturity. Use what you learn to shape the rollout with the client and the project team. - Serve as the main point of contact for each deployment, keeping operations teams, technical specialists and project leaders aligned on scope, milestones and expected outcomes. - Keep the delivery plan and backlog up to date, with clear priorities, owners and deadlines. Track risks, dependencies and blockers, and bring the right people together to resolve issues. - Work alongside technical teams on application configuration, testing and troubleshooting. Contribute to discussions on data, system integrations and solution architecture. - Lead progress meetings and share concise updates that help stakeholders make decisions. Document key decisions, procedures, test results and lessons learned. - Train users, provide support during and after go-live, and work with change management colleagues to help teams adopt the solution. - Build a close working relationship with each client and ensure that on-site activities follow local safety procedures and client policies. What you’ll bring - A degree in engineering, IT, data science or a related field. - Experience coordinating projects, implementing digital solutions or supporting delivery as a business analyst. We’re also interested in senior business analysts who have taken ownership of rollouts. - A working understanding of data engineering, data analysis, system integrations or digital applications. - The ability to plan, prioritise and negotiate across teams, make day-to-day decisions independently and escalate critical issues when needed. - Clear communication with technical teams, site users, clients and senior stakeholders, including when priorities change. - Fluent English, assessed during the recruitment process, and intermediate to advanced Hungarian. - Availability for occasional travel within Hungary and internationally, including temporary assignments at client sites when the project requires it. Useful experience - Rolling out digital or data solutions in manufacturing, engineering or other industrial environments. - Working on-site with operational teams or coordinating delivery with international stakeholders. - Training users, supporting go-live or helping teams adopt new technology. - Working with SQL or PostgreSQL, REST APIs and JSON, Git and GitHub, Azure DevOps, Power BI, or backlog management tools. - Familiarity with software development, architecture or Agile delivery. Certifications in project delivery, Agile, data, technology or cloud are welcome. About Radix Radix is a global engineering and technology company with teams in Brazil and the United States. We develop digital solutions for clients across industries. At Radix, you’ll work across disciplines and cultures, with the autonomy to solve practical problems and see how your work improves day-to-day operations. Interested? Apply for the Digital Implementation Coordinator roleHungary · Hybrid · Contractor · Job reference 2926 Help bring digital and data solutions into day-to-day use at industrial client sites. You’ll coordinate rollouts, work directly with client operations teams and partner with technical specialists to make sure each solution works for the people who use it. This is a hands-on role where you’ll own the day-to-day coordination of deployments in Hungary, working with colleagues in Brazil and across international teams. You’ll see each rollout through from site readiness and testing to go-live, training and adoption. What you’ll do - Get to know each site’s processes, operational needs and level of digital maturity. Use what you learn to shape the rollout with the client and the project team. - Serve as the main point of contact for each deployment, keeping operations teams, technical specialists and project leaders aligned on scope, milestones and expected outcomes. - Keep the delivery plan and backlog up to date, with clear priorities, owners and deadlines. Track risks, dependencies and blockers, and bring the right people together to resolve issues. - Work alongside technical teams on application configuration, testing and troubleshooting. Contribute to discussions on data, system integrations and solution architecture. - Lead progress meetings and share concise updates that help stakeholders make decisions. Document key decisions, procedures, test results and lessons learned. - Train users, provide support during and after go-live, and work with change management colleagues to help teams adopt the solution. - Build a close working relationship with each client and ensure that on-site activities follow local safety procedures and client policies. What you’ll bring - A degree in engineering, IT, data science or a related field. - Experience coordinating projects, implementing digital solutions or supporting delivery as a business analyst. We’re also interested in senior business analysts who have taken ownership of rollouts. - A working understanding of data engineering, data analysis, system integrations or digital applications. - The ability to plan, prioritise and negotiate across teams, make day-to-day decisions independently and escalate critical issues when needed. - Clear communication with technical teams, site users, clients and senior stakeholders, including when priorities change. - Fluent English, assessed during the recruitment process, and intermediate to advanced Hungarian. - Availability for occasional travel within Hungary and internationally, including temporary assignments at client sites when the project requires it. Useful experience - Rolling out digital or data solutions in manufacturing, engineering or other industrial environments. - Working on-site with operational teams or coordinating delivery with international stakeholders. - Training users, supporting go-live or helping teams adopt new technology. - Working with SQL or PostgreSQL, REST APIs and JSON, Git and GitHub, Azure DevOps, Power BI, or backlog management tools. - Familiarity with software development, architecture or Agile delivery. Certifications in project delivery, Agile, data, technology or cloud are welcome. About Radix Radix is a global engineering and technology company with teams in Brazil and the United States. We develop digital solutions for clients across industries. At Radix, you’ll work across disciplines and cultures, with the autonomy to solve practical problems and see how your work improves day-to-day operations. Interested? Apply for the Digital Implementation Coordinator ro",
-   "empresa": "Radix Engenharia E Desenvolvimento De Software",
-   "local": "Brasil",
-   "link": "https://radix.inhire.com.br/vagas/cdb1f89f-bcd2-460e-96cf-52177e50644c",
-   "regime": "Onshore",
-   "area": "Segurança",
-   "tema": "seguranca",
-   "banco": false,
-   "vistaEm": "2026-12-10",
-   "videos": [
-    [
-     "VzHXNdUlHVA",
-     "Fala de técnico de segurança, a função desta vaga."
-    ],
-    [
-     "0uMWC3VBm8A",
-     "Fala de técnico de segurança, a função desta vaga."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
     ]
    ]
   },
@@ -16810,16 +16707,16 @@
    ]
   },
   {
-   "id": "subsea7-principal-engineer-44556",
-   "titulo": "Principal Engineer",
+   "id": "subsea7-project-installation-engineers-registration-of-interest-63873",
+   "titulo": "Project & Installation Engineers - Registration of Interest",
    "empresa": "Subsea7",
    "local": "Brasil",
-   "link": "https://careers.subsea7.com/job/Houston-Principal-Engineer-TX-77001/1381126355/",
+   "link": "https://careers.subsea7.com/job/Aberdeen-%28Westhill%29-Project-&amp;-Installation-Engineers-Registration-of-Interest/1165443555/",
    "regime": "Onshore",
    "area": "Engenharia",
    "tema": "engenharia",
    "banco": false,
-   "vistaEm": "2026-12-16",
+   "vistaEm": "2026-12-13",
    "videos": [
     [
      "9ZlICqIBUMg",
@@ -16836,16 +16733,16 @@
    ]
   },
   {
-   "id": "subsea7-project-installation-engineers-registration-of-interest-63873",
-   "titulo": "Project & Installation Engineers - Registration of Interest",
+   "id": "subsea7-project-engineer-all-levels-32999",
+   "titulo": "Project Engineer - All Levels",
    "empresa": "Subsea7",
    "local": "Brasil",
-   "link": "https://careers.subsea7.com/job/Aberdeen-%28Westhill%29-Project-&amp;-Installation-Engineers-Registration-of-Interest/1165443555/",
+   "link": "https://careers.subsea7.com/job/St_-John%E2%80%99s-Project-Engineer-All-Levels/1381231055/",
    "regime": "Onshore",
    "area": "Engenharia",
    "tema": "engenharia",
    "banco": false,
-   "vistaEm": "2026-12-13",
+   "vistaEm": "2026-12-16",
    "videos": [
     [
      "9ZlICqIBUMg",
@@ -17538,32 +17435,6 @@
    ]
   },
   {
-   "id": "vinci-energies-coordenador-de-contratos-11463",
-   "titulo": "Coordenador de Contratos",
-   "empresa": "Vinci Energies",
-   "local": "Macaé, RJ",
-   "link": "https://vinci-energies.gupy.io/jobs/12954424",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-11-27",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
    "id": "vinci-energies-engenheiro-de-processos-e-melhoria-continua-61874",
    "titulo": "ENGENHEIRO DE PROCESSOS E MELHORIA CONTINUA",
    "empresa": "Vinci Energies",
@@ -17612,6 +17483,58 @@
     [
      "sMTU-gjxcLU",
      "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ]
+   ]
+  },
+  {
+   "id": "vinci-energies-est-gio-ensino-superior-afirmativa-feminina-45475",
+   "titulo": "Estágio Ensino Superior - Afirmativa Feminina",
+   "empresa": "Vinci Energies",
+   "local": "Macaé, RJ",
+   "link": "https://vinci-energies.gupy.io/jobs/13039474",
+   "regime": "Onshore",
+   "area": "Trainee e estágio",
+   "tema": "trainee",
+   "banco": false,
+   "vistaEm": "2026-12-16",
+   "videos": [
+    [
+     "iKkxsnu9rZ8",
+     "Fala de estágio, trainee e primeiro emprego, a função desta vaga."
+    ],
+    [
+     "4eWz_1hX3OI",
+     "Fala de estágio, trainee e primeiro emprego, a função desta vaga."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ]
+   ]
+  },
+  {
+   "id": "vinci-energies-fiscal-supervisor-a-fiscal-maca-rj-71198",
+   "titulo": "FISCAL | Supervisor(a) Fiscal - Macaé/RJ",
+   "empresa": "Vinci Energies",
+   "local": "Macaé, RJ",
+   "link": "https://vinci-energies.gupy.io/jobs/13043633",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-12-16",
+   "videos": [
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ],
+    [
+     "eHqY18dRP8Q",
+     "As perguntas que mais aparecem na entrevista e como responder."
     ]
    ]
   },
@@ -17803,6 +17726,32 @@
    "empresa": "Vinci Energies",
    "local": "Macaé, RJ",
    "link": "https://vinci-energies.gupy.io/jobs/13037705",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-12-16",
+   "videos": [
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ],
+    [
+     "eHqY18dRP8Q",
+     "As perguntas que mais aparecem na entrevista e como responder."
+    ]
+   ]
+  },
+  {
+   "id": "vinci-energies-ti-e-sistemas-analista-de-suporte-i-maca-rj-83943",
+   "titulo": "TI E SISTEMAS | Analista de Suporte I - Macaé/RJ",
+   "empresa": "Vinci Energies",
+   "local": "Macaé, RJ",
+   "link": "https://vinci-energies.gupy.io/jobs/13039843",
    "regime": "Onshore",
    "area": "Outras",
    "tema": "geral",
@@ -18262,6 +18211,32 @@
     [
      "sMTU-gjxcLU",
      "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ]
+   ]
+  },
+  {
+   "id": "yinson-hseq-engineer-20170",
+   "titulo": "HSEQ Engineer",
+   "empresa": "Yinson",
+   "local": "Brasil",
+   "link": "https://careers.yinson.com/job/Rio-de-Janeiro-HSEQ-Engineer-RJ/1381281055/",
+   "regime": "Onshore",
+   "area": "Segurança",
+   "tema": "seguranca",
+   "banco": false,
+   "vistaEm": "2026-12-16",
+   "videos": [
+    [
+     "9ZlICqIBUMg",
+     "Fala de engenharia, a função desta vaga."
+    ],
+    [
+     "0uMWC3VBm8A",
+     "Fala de engenharia, a função desta vaga."
+    ],
+    [
+     "lfLBkaSj0p4",
+     "Vídeo do canal sobre a Yinson. Ajuda a chegar preparado na entrevista."
     ]
    ]
   },
@@ -19428,32 +19403,6 @@
     [
      "lttRYy_P8T8",
      "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
-   "id": "perbras-banco-de-talentos-auxiliar-de-movimenta-o-de-cargas-maca-rj-onshore-81416",
-   "titulo": "[ BANCO DE TALENTOS ] AUXILIAR DE MOVIMENTAÇÃO DE CARGAS [MACAÉ/RJ] [ONSHORE]",
-   "empresa": "Perbras",
-   "local": "Macaé, RJ",
-   "link": "https://perbras.gupy.io/jobs/5367551",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": true,
-   "vistaEm": "2026-12-12",
-   "videos": [
-    [
-     "8UKg6ApoNcw",
-     "Fala de guindasteiro e movimentação de carga, a função desta vaga."
-    ],
-    [
-     "S3f4xuHKtQM",
-     "Fala de guindasteiro e movimentação de carga, a função desta vaga."
     ],
     [
      "sMTU-gjxcLU",
