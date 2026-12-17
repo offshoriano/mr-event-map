@@ -8,6 +8,8 @@
     '.mr-ck button{font:700 12px "DM Sans",system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:11px 16px;border-radius:2px;cursor:pointer;border:1px solid #243040;background:none;color:#EEE9E2}' +
     '.mr-ck button.ok{background:#C9933A;border-color:#C9933A;color:#090C10}';
   document.head.appendChild(css);
+  // Divulgação de parceiro (pop-up e banner da revista), carregada em todas as páginas que têm este aviso
+  var pc = document.createElement('script'); pc.src = '/assets/parceiro.js?v=1'; pc.defer = true; document.head.appendChild(pc);
   var escolha = null;
   try { escolha = localStorage.getItem('mr-cookies'); } catch (e) {}
   if (escolha) return;

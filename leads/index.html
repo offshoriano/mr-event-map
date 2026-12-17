@@ -132,10 +132,11 @@ function painel(){
       <button class="tab ${aba === 'pagamentos' ? 'on' : ''}" data-aba="pagamentos">Pagamentos</button>
       <button class="tab ${aba === 'divulgar' ? 'on' : ''}" data-aba="divulgar">Telegram e WhatsApp</button>
       <button class="tab ${aba === 'comentarios' ? 'on' : ''}" data-aba="comentarios">Comentários</button>
+      <button class="tab ${aba === 'parceiros' ? 'on' : ''}" data-aba="parceiros">Parceiros</button>
     </div>
     <div id="conteudo"></div></div>`;
   document.querySelectorAll('.tab').forEach(t => t.onclick = () => { aba = t.dataset.aba; history.replaceState(null, '', aba === 'contatos' ? '#' : '#' + aba); painel(); });
-  aba === 'analises' ? painelAnalises() : aba === 'comentarios' ? painelComentarios() : aba === 'divulgar' ? painelDivulgar() : aba === 'pagamentos' ? painelPagamentos() : aba === 'curriculo' ? painelCurriculo() : aba === 'alertas' ? painelAlertas() : aba === 'mensagens' ? painelMensagens() : aba === 'diagnosticos' ? painelDiagnosticos() : aba === 'vagas' ? painelVagas() : aba === 'ranking' ? painelRanking() : aba === 'empresas' ? painelEmpresas() : painelContatos();
+  aba === 'parceiros' ? painelParceiros() : aba === 'analises' ? painelAnalises() : aba === 'comentarios' ? painelComentarios() : aba === 'divulgar' ? painelDivulgar() : aba === 'pagamentos' ? painelPagamentos() : aba === 'curriculo' ? painelCurriculo() : aba === 'alertas' ? painelAlertas() : aba === 'mensagens' ? painelMensagens() : aba === 'diagnosticos' ? painelDiagnosticos() : aba === 'vagas' ? painelVagas() : aba === 'ranking' ? painelRanking() : aba === 'empresas' ? painelEmpresas() : painelContatos();
 }
 
 function painelVagas(){
@@ -353,6 +354,26 @@ function painelComentarios(){
 }
 
 // Análises grátis feitas na página de vagas ("seu currículo combina com esta vaga?")
+// Divulgação de parceiros: quantas vezes o pop-up e o banner apareceram e quantos cliques tiveram
+function painelParceiros(){
+  $('#conteudo').innerHTML = '<p class="note">Carregando...</p>';
+  fetch('../api/parceiros.php', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({action:'painel', senha})}).then(r => r.json()).then(d => {
+    const dt = s => s.split('-').reverse().join('/');
+    const n = v => Number(v || 0).toLocaleString('pt-BR');
+    $('#conteudo').innerHTML = `<p class="sub" style="margin-top:16px">Pop-up (aparece depois de 10 segundos, uma vez por dia por pessoa) e banner no canto da tela. Cada aparição e cada clique é contado. Pessoas = navegadores diferentes.</p>` + (d.campanhas || []).map(c => {
+      const T = c.total, vistas = T.popup + T.banner, cliques = T.clique_popup + T.clique_banner;
+      const rel = location.origin + '/parceiros/?c=' + encodeURIComponent(c.campanha) + '&t=' + c.codigo;
+      return `<h2 class="sec">${esc(c.nome)}</h2><p class="note" style="margin:0 0 10px">No ar de ${dt(c.inicio)} a ${dt(c.fim)}</p>
+      <div class="kpis"><div class="kpi"><b>${n(c.pessoas)}</b><span>Pessoas que viram</span></div><div class="kpi"><b>${n(T.popup)}</b><span>Vezes que o pop-up apareceu</span></div>
+      <div class="kpi"><b>${n(T.banner)}</b><span>Vezes que o banner apareceu</span></div><div class="kpi"><b>${n(cliques)}</b><span>Cliques (${n(c.pessoas_clicaram)} pessoas)</span></div>
+      <div class="kpi"><b>${vistas ? (cliques / vistas * 100).toLocaleString('pt-BR', {maximumFractionDigits:1}) : 0}%</b><span>Taxa de clique</span></div></div>
+      <div class="bar"><label class="note" style="margin:0">Link do relatório para mostrar ao parceiro</label><input readonly value="${esc(rel)}" style="flex:1;min-width:240px"><button class="btn pc-copiar" type="button" data-l="${esc(rel)}">Copiar link</button></div>
+      <div class="tbl">${c.dias.length ? `<table><thead><tr><th>Dia</th><th>Pessoas</th><th>Pop-up visto</th><th>Clique no pop-up</th><th>Banner visto</th><th>Clique no banner</th></tr></thead><tbody>${c.dias.map(l => `<tr><td class="m">${dt(l.dia)}</td><td>${n(l.pessoas)}</td><td>${n(l.popup)}</td><td><b>${n(l.clique_popup)}</b></td><td>${n(l.banner)}</td><td><b>${n(l.clique_banner)}</b></td></tr>`).join('')}</tbody></table>` : '<p style="padding:24px;color:var(--muted)">Nenhuma aparição ainda.</p>'}</div>`;
+    }).join('');
+    $('#conteudo').onclick = e => { const b = e.target.closest('.pc-copiar'); if (!b) return; navigator.clipboard.writeText(b.dataset.l).then(() => { b.textContent = 'Copiado'; }); };
+  }).catch(() => { $('#conteudo').innerHTML = '<p class="note">Não foi possível carregar.</p>'; });
+}
+
 function painelAnalises(){
   $('#conteudo').innerHTML = '<p class="note">Carregando...</p>';
   const apost = body => fetch('../api/analise.php', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(body)}).then(r => r.json());

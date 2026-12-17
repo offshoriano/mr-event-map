@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /leads/
+Disallow: /parceiros/
 Disallow: /api/
 Disallow: /data/
 Disallow: /scripts/
