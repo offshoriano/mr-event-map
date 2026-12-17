@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Relatório de divulgação · MR Group</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="/favicon.ico" sizes="any"><meta name="theme-color" content="#0D1117">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:opsz,wght@9..40,400..800&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#0D1117;--card:#111820;--line:#243040;--white:#EEE9E2;--muted:#8B98A5;--muted2:#A0B2C4;--gold:#C9933A;--gold-l:#E8B86D}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',system-ui,sans-serif;background:var(--deep);color:var(--white);min-height:100vh}
+.w{max-width:920px;margin:0 auto;padding:40px 16px 60px}
+.eyebrow{font-size:11px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-l)}
+h1{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:48px;line-height:1;margin:10px 0 8px}
+.sub{color:var(--muted2);font-size:15px;line-height:1.55;margin-bottom:28px}
+.topo{display:flex;gap:20px;align-items:center;margin-bottom:30px}.topo img{width:110px;border-radius:3px;box-shadow:0 8px 24px rgba(0,0,0,.5)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-bottom:30px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:18px}.kpi b{display:block;font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:42px;line-height:1;color:var(--gold-l)}.kpi span{font-size:13px;color:var(--muted2)}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:4px}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:11px 14px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}th:first-child,td:first-child{text-align:left}
+th{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.nota{font-size:13px;color:var(--muted);line-height:1.6;margin-top:20px}
+.nota a{color:var(--gold-l)}
+@media(max-width:600px){h1{font-size:38px}.topo{align-items:flex-start}.topo img{width:80px}}
+</style>
+</head>
+<body>
+<main class="w" id="r"><p class="sub">Carregando...</p></main>
+<script>
+(function(){
+  var q = new URLSearchParams(location.search), $r = document.getElementById('r');
+  function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+  function n(v){ return Number(v || 0).toLocaleString('pt-BR'); }
+  function dt(s){ return s.split('-').reverse().join('/'); }
+  fetch('/api/parceiros.php', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({action:'relatorio', c:q.get('c') || '', t:q.get('t') || ''})})
+    .then(function(r){ return r.json().then(function(d){ return {ok:r.ok, d:d}; }); })
+    .then(function(x){
+      if (!x.ok) { $r.innerHTML = '<p class="sub">Relatório não encontrado. Confira o link.</p>'; return; }
+      var c = x.d, T = c.total, vistas = T.popup + T.banner, cliques = T.clique_popup + T.clique_banner;
+      $r.innerHTML = '<div class="topo"><img src="/assets/parceiros/subsea-magazine-64.jpg" alt=""><div><div class="eyebrow">Relatório de divulgação · MR Group</div><h1>' + esc(c.nome) + '</h1>' +
+        '<p class="sub" style="margin:0">Divulgação em mrgroup.com.br de ' + dt(c.inicio) + ' a ' + dt(c.fim) + '. Números atualizados a cada visita a esta página.</p></div></div>' +
+        '<div class="kpis"><div class="kpi"><b>' + n(c.pessoas) + '</b><span>Pessoas que viram a revista</span></div>' +
+        '<div class="kpi"><b>' + n(vistas) + '</b><span>Aparições (pop-up + banner)</span></div>' +
+        '<div class="kpi"><b>' + n(cliques) + '</b><span>Cliques para a revista</span></div>' +
+        '<div class="kpi"><b>' + n(c.pessoas_clicaram) + '</b><span>Pessoas que clicaram</span></div>' +
+        '<div class="kpi"><b>' + (vistas ? (cliques / vistas * 100).toLocaleString('pt-BR', {maximumFractionDigits:1}) : 0) + '%</b><span>Taxa de clique</span></div></div>' +
+        '<div class="tbl"><table><thead><tr><th>Dia</th><th>Pessoas</th><th>Pop-up visto</th><th>Clique no pop-up</th><th>Banner visto</th><th>Clique no banner</th></tr></thead><tbody>' +
+        (c.dias.length ? c.dias.map(function(l){ return '<tr><td>' + dt(l.dia) + '</td><td>' + n(l.pessoas) + '</td><td>' + n(l.popup) + '</td><td><b>' + n(l.clique_popup) + '</b></td><td>' + n(l.banner) + '</td><td><b>' + n(l.clique_banner) + '</b></td></tr>'; }).join('') : '<tr><td colspan="6">Ainda sem aparições.</td></tr>') +
+        '</tbody></table></div>' +
+        '<p class="nota">Pop-up: aparece depois de 10 segundos no site, no máximo uma vez por dia para cada pessoa. Banner: fica fixo no canto da tela enquanto a pessoa navega. Pessoas são navegadores diferentes, sem identificar ninguém. Os cliques levam direto para <a href="' + esc(c.link) + '" target="_blank" rel="noopener">a edição digital</a>, com a marcação utm_source=mrgroup.</p>';
+    }).catch(function(){ $r.innerHTML = '<p class="sub">Não foi possível carregar agora. Tente de novo em instantes.</p>'; });
+})();
+</script>
+</body>
+</html>
