@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T15:32:46+00:00",
+ "atualizado": "2026-12-20T15:45:22+00:00",
  "fontes": [
   {
    "empresa": "PRIO",
@@ -28,7 +28,7 @@
   },
   {
    "empresa": "Perbras",
-   "vagas": 42,
+   "vagas": 41,
    "ok": true
   },
   {
@@ -108,7 +108,7 @@
   },
   {
    "empresa": "Subsea7",
-   "vagas": 17,
+   "vagas": 16,
    "ok": true
   },
   {
@@ -118,7 +118,7 @@
   },
   {
    "empresa": "Baker Hughes",
-   "vagas": 15,
+   "vagas": 14,
    "ok": true
   },
   {
@@ -213,8 +213,8 @@
   },
   {
    "empresa": "Brunel",
-   "vagas": 2,
-   "ok": true
+   "vagas": 0,
+   "ok": false
   },
   {
    "empresa": "Airswift",
@@ -223,7 +223,7 @@
   },
   {
    "empresa": "Atlas NextWave",
-   "vagas": 27,
+   "vagas": 26,
    "ok": true
   },
   {
@@ -943,32 +943,6 @@
     [
      "WP-YqW9rW3E",
      "Fala de oficial de náutica e DP, a função desta vaga."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
-   "id": "atlas-nextwave-taifeiro-74815",
-   "titulo": "Taifeiro",
-   "empresa": "Atlas NextWave",
-   "local": "Brasil",
-   "link": "https://atlasnextwave.com/job/taifeiro/",
-   "regime": "Offshore",
-   "area": "Hotelaria",
-   "tema": "hotelaria",
-   "banco": false,
-   "vistaEm": "2026-12-03",
-   "videos": [
-    [
-     "lz5Da9ACjyY",
-     "Fala de hotelaria e taifa, a função desta vaga."
-    ],
-    [
-     "31OGhlFoE9Y",
-     "Fala de hotelaria e taifa, a função desta vaga."
     ],
     [
      "sMTU-gjxcLU",
@@ -2403,6 +2377,32 @@
     [
      "bY0r9BqrwYw",
      "Vídeo do canal sobre a PRIO. Ajuda a chegar preparado na entrevista."
+    ]
+   ]
+  },
+  {
+   "id": "subsea7-pilota-o-de-rov-10069",
+   "titulo": "Pilota(o) de ROV",
+   "empresa": "Subsea7",
+   "local": "Brasil",
+   "link": "https://careers.subsea7.com/job/Offshore-Pilota%28o%29-de-ROV/1167712355/",
+   "regime": "Offshore",
+   "area": "Marítimo",
+   "tema": "maritimo",
+   "banco": false,
+   "vistaEm": "2026-12-20",
+   "videos": [
+    [
+     "f3XoJANQNPk",
+     "Fala de piloto e técnico de ROV, a função desta vaga."
+    ],
+    [
+     "iNN7An0Uq_U",
+     "Fala de piloto e técnico de ROV, a função desta vaga."
+    ],
+    [
+     "kxMbpcGcYks",
+     "Vídeo do canal sobre a Subsea7. Ajuda a chegar preparado na entrevista."
     ]
    ]
   },
@@ -5575,32 +5575,6 @@
     [
      "eHqY18dRP8Q",
      "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
-   "id": "baker-hughes-reliability-engineer-77579",
-   "titulo": "Reliability Engineer",
-   "empresa": "Baker Hughes",
-   "local": "Campinas, SP",
-   "link": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-SP-CAMPINAS-RUA-MANUEL-THOMAZ-245/Reliability-Engineer_R171904",
-   "regime": "Onshore",
-   "area": "Engenharia",
-   "tema": "engenharia",
-   "banco": false,
-   "vistaEm": "2026-12-12",
-   "videos": [
-    [
-     "9ZlICqIBUMg",
-     "Fala de engenharia, a função desta vaga."
-    ],
-    [
-     "0uMWC3VBm8A",
-     "Fala de engenharia, a função desta vaga."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
     ]
    ]
   },
@@ -9063,32 +9037,6 @@
    ]
   },
   {
-   "id": "halliburton-consultor-de-opera-es-completion-tools-89129",
-   "titulo": "Consultor de Operações (Completion Tools)",
-   "empresa": "Halliburton",
-   "local": "Macaé, RJ",
-   "link": "https://jobs.halliburton.com/job/Macae-Brasil-RJ-Maca%C3%A9-Consultor-de-Opera%C3%A7%C3%B5es-%28Completion-Tools%29-RJ-27930-070/1459859900/",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-12-16",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
    "id": "halliburton-consultor-de-opera-es-completion-tools-36572",
    "titulo": "Consultor de Operações (Completion Tools)",
    "empresa": "Halliburton",
@@ -9120,6 +9068,32 @@
    "empresa": "Halliburton",
    "local": "Macaé, RJ",
    "link": "https://jobs.halliburton.com/job/Macae-Brasil-RJ-Maca%C3%A9-Consultor-de-Opera%C3%A7%C3%B5es-%28Completion-Tools%29-RJ-27930-070/1459885300/",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-12-16",
+   "videos": [
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ],
+    [
+     "eHqY18dRP8Q",
+     "As perguntas que mais aparecem na entrevista e como responder."
+    ]
+   ]
+  },
+  {
+   "id": "halliburton-consultor-de-opera-es-completion-tools-89129",
+   "titulo": "Consultor de Operações (Completion Tools)",
+   "empresa": "Halliburton",
+   "local": "Macaé, RJ",
+   "link": "https://jobs.halliburton.com/job/Macae-Brasil-RJ-Maca%C3%A9-Consultor-de-Opera%C3%A7%C3%B5es-%28Completion-Tools%29-RJ-27930-070/1459859900/",
    "regime": "Onshore",
    "area": "Outras",
    "tema": "geral",
@@ -9505,11 +9479,11 @@
    ]
   },
   {
-   "id": "halliburton-landmark-34577",
+   "id": "halliburton-landmark-57194",
    "titulo": "Landmark",
    "empresa": "Halliburton",
    "local": "Rio de Janeiro, RJ",
-   "link": "https://jobs.halliburton.com/job/Rio-de-Janeiro-Brazil-RJ-Geomechanics-Consultant-Landmark-RJ-20011-000/1449788600/",
+   "link": "https://jobs.halliburton.com/job/Rio-de-Janeiro-Brazil-RJ-Geology-Consultant-Landmark-RJ-20011-000/1449783200/",
    "regime": "Onshore",
    "area": "Outras",
    "tema": "geral",
@@ -9557,11 +9531,11 @@
    ]
   },
   {
-   "id": "halliburton-landmark-57194",
+   "id": "halliburton-landmark-34577",
    "titulo": "Landmark",
    "empresa": "Halliburton",
    "local": "Rio de Janeiro, RJ",
-   "link": "https://jobs.halliburton.com/job/Rio-de-Janeiro-Brazil-RJ-Geology-Consultant-Landmark-RJ-20011-000/1449783200/",
+   "link": "https://jobs.halliburton.com/job/Rio-de-Janeiro-Brazil-RJ-Geomechanics-Consultant-Landmark-RJ-20011-000/1449788600/",
    "regime": "Onshore",
    "area": "Outras",
    "tema": "geral",
@@ -11767,16 +11741,42 @@
    ]
   },
   {
-   "id": "mota-engil-analista-de-ti-39228",
-   "titulo": "Analista de TI",
+   "id": "mota-engil-analista-cont-bil-48491",
+   "titulo": "Analista Contábil",
    "empresa": "Mota-Engil",
    "local": "São Paulo, SP",
-   "link": "https://careers.mota-engil.com/job/S%C3%A3o-Paulo-Analista-de-TI-SP/1463156033/",
+   "link": "https://careers.mota-engil.com/job/S%C3%A3o-Paulo-Analista-Cont%C3%A1bil-SP/1464739733/",
    "regime": "Onshore",
    "area": "Outras",
    "tema": "geral",
    "banco": false,
-   "vistaEm": "2026-12-18",
+   "vistaEm": "2026-12-20",
+   "videos": [
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ],
+    [
+     "eHqY18dRP8Q",
+     "As perguntas que mais aparecem na entrevista e como responder."
+    ]
+   ]
+  },
+  {
+   "id": "mota-engil-analista-de-recursos-humanos-generalista-41202",
+   "titulo": "Analista de Recursos Humanos - Generalista",
+   "empresa": "Mota-Engil",
+   "local": "São Paulo, SP",
+   "link": "https://careers.mota-engil.com/job/S%C3%A3o-Paulo-Analista-de-Recursos-Humanos-Generalista-SP/1464824733/",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-12-20",
    "videos": [
     [
      "lttRYy_P8T8",
@@ -11819,6 +11819,32 @@
    ]
   },
   {
+   "id": "mota-engil-assistente-de-ti-suporte-n1-33389",
+   "titulo": "Assistente de TI (Suporte N1)",
+   "empresa": "Mota-Engil",
+   "local": "São Paulo, SP",
+   "link": "https://careers.mota-engil.com/job/S%C3%A3o-Paulo-Assistente-de-TI-%28Suporte-N1%29-SP/1467819133/",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-12-20",
+   "videos": [
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ],
+    [
+     "eHqY18dRP8Q",
+     "As perguntas que mais aparecem na entrevista e como responder."
+    ]
+   ]
+  },
+  {
    "id": "mota-engil-controlador-a-de-manuten-o-51482",
    "titulo": "Controlador(a) de Manutenção",
    "empresa": "Mota-Engil",
@@ -11841,6 +11867,32 @@
     [
      "sMTU-gjxcLU",
      "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ]
+   ]
+  },
+  {
+   "id": "mota-engil-coordenador-a-de-suprimentos-70412",
+   "titulo": "Coordenador/a de Suprimentos",
+   "empresa": "Mota-Engil",
+   "local": "Santos, SP, SP",
+   "link": "https://careers.mota-engil.com/job/Santos%2C-SP-Coordenadora-de-Suprimentos-SP/1467938933/",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-12-20",
+   "videos": [
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ],
+    [
+     "eHqY18dRP8Q",
+     "As perguntas que mais aparecem na entrevista e como responder."
+    ],
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
     ]
    ]
   },
@@ -11897,58 +11949,6 @@
    ]
   },
   {
-   "id": "mota-engil-estagi-rio-em-administra-o-94480",
-   "titulo": "Estagiário em Administração",
-   "empresa": "Mota-Engil",
-   "local": "Belo Horizonte, MG",
-   "link": "https://careers.mota-engil.com/job/Belo-Horizonte-Estagi%C3%A1rio-em-Administra%C3%A7%C3%A3o-MG/1457807133/",
-   "regime": "Onshore",
-   "area": "Trainee e estágio",
-   "tema": "trainee",
-   "banco": false,
-   "vistaEm": "2026-12-15",
-   "videos": [
-    [
-     "iKkxsnu9rZ8",
-     "Fala de estágio, trainee e primeiro emprego, a função desta vaga."
-    ],
-    [
-     "4eWz_1hX3OI",
-     "Fala de estágio, trainee e primeiro emprego, a função desta vaga."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
-   "id": "mota-engil-gerente-de-comunica-ao-55269",
-   "titulo": "Gerente de Comunicaçao",
-   "empresa": "Mota-Engil",
-   "local": "São Paulo, SP",
-   "link": "https://careers.mota-engil.com/job/S%C3%A3o-Paulo-Gerente-de-Comunica%C3%A7ao-SP/1463161033/",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-12-19",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
    "id": "mota-engil-mec-nico-de-equipamentos-pesados-50603",
    "titulo": "Mecânico de Equipamentos Pesados",
    "empresa": "Mota-Engil",
@@ -11967,32 +11967,6 @@
     [
      "AFQCQwo_5Kc",
      "Fala de mecânico e manutenção, a função desta vaga."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
-   "id": "mota-engil-supervisor-a-de-rh-foco-dp-82925",
-   "titulo": "Supervisor(a) de RH - Foco DP",
-   "empresa": "Mota-Engil",
-   "local": "Macaé, RJ",
-   "link": "https://careers.mota-engil.com/job/Maca%C3%A9-Supervisor%28a%29-de-RH-Foco-DP-RJ/1467448733/",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-12-18",
-   "videos": [
-    [
-     "IVGvdu3BEwI",
-     "Fala de oficial de náutica e DP, a função desta vaga."
-    ],
-    [
-     "WP-YqW9rW3E",
-     "Fala de oficial de náutica e DP, a função desta vaga."
     ],
     [
      "sMTU-gjxcLU",
@@ -15719,32 +15693,6 @@
    ]
   },
   {
-   "id": "perbras-t-cnico-em-refrigera-o-urucu-am-32841",
-   "titulo": "TÉCNICO EM REFRIGERAÇÃO - (URUCU-AM)",
-   "empresa": "Perbras",
-   "local": "Manaus, AM",
-   "link": "https://perbras.gupy.io/jobs/12752837",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-10-15",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
    "id": "perbras-t-cnico-de-seguran-a-do-trabalho-suape-pe-14249",
    "titulo": "Técnico de Segurança do Trabalho - [SUAPE/PE]",
    "empresa": "Perbras",
@@ -16577,32 +16525,6 @@
    ]
   },
   {
-   "id": "subsea7-hr-data-analyst-20720",
-   "titulo": "HR Data Analyst",
-   "empresa": "Subsea7",
-   "local": "Brasil",
-   "link": "https://careers.subsea7.com/job/London-%28Sutton%29-HR-Data-Analyst/1368740555/",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-12-17",
-   "videos": [
-    [
-     "kxMbpcGcYks",
-     "Vídeo do canal sobre a Subsea7. Ajuda a chegar preparado na entrevista."
-    ],
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
    "id": "subsea7-installation-analysis-engineer-85198",
    "titulo": "Installation Analysis Engineer",
    "empresa": "Subsea7",
@@ -16613,32 +16535,6 @@
    "tema": "engenharia",
    "banco": false,
    "vistaEm": "2026-12-19",
-   "videos": [
-    [
-     "9ZlICqIBUMg",
-     "Fala de engenharia, a função desta vaga."
-    ],
-    [
-     "0uMWC3VBm8A",
-     "Fala de engenharia, a função desta vaga."
-    ],
-    [
-     "kxMbpcGcYks",
-     "Vídeo do canal sobre a Subsea7. Ajuda a chegar preparado na entrevista."
-    ]
-   ]
-  },
-  {
-   "id": "subsea7-principal-engineer-materials-welding-75786",
-   "titulo": "Principal Engineer - Materials/Welding",
-   "empresa": "Subsea7",
-   "local": "Brasil",
-   "link": "https://careers.subsea7.com/job/Houston-Principal-Engineer-MaterialsWelding-TX-77001/1377556055/",
-   "regime": "Onshore",
-   "area": "Engenharia",
-   "tema": "engenharia",
-   "banco": false,
-   "vistaEm": "2026-12-17",
    "videos": [
     [
      "9ZlICqIBUMg",
