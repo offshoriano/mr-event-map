@@ -5,8 +5,9 @@ slug: surf-pre-sal-integrado-ou-por-pecas
 data: 2026-12-21
 rascunho: não
 tema: Mercado
-foto: /assets/artigos/surf-pre-sal/o-que-e-surf.jpg
-capa_pronta: /assets/artigos/surf-pre-sal/capa-compartilhamento.jpg
+foto: /assets/artigos/surf-pre-sal/capa-surf.jpg
+capa_pronta: /assets/artigos/surf-pre-sal/capa-surf.jpg
+capa_topo: sim
 palavras: o que é surf offshore, surf subsea, umbilicais risers flowlines, o que é plsv, navio de lançamento de linha, epci submarino, búzios 10 allseas, búzios 11 subsea7, atapu 2 allseas, sépia 2 subsea7, seap sergipe águas profundas, búzios 12, tubo flexível pré-sal, riser rígido, scc-co2, contratos submarinos petrobras
 ---
 Debaixo de todo FPSO existe uma teia de linhas que quase ninguém vê.
