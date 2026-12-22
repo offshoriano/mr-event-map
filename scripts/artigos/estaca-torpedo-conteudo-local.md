@@ -3,7 +3,7 @@ titulo: A estaca torpedo nasceu no Brasil. Parte da próxima compra pode ser fei
 descricao: A Petrobras abriu uma nova compra de estacas torpedo T-24, T-35 e T-66. Segundo fontes do setor, parte dela foi aberta ao mercado internacional sem exigência de conteúdo local. A história da tecnologia criada aqui, quem fabrica hoje e o que está em jogo.
 slug: estaca-torpedo-conteudo-local
 data: 2026-12-22
-rascunho: sim
+rascunho: não
 tema: Mercado
 foto: /assets/artigos/estaca-torpedo/estacas-no-convoo.jpg
 capa_pronta: /assets/artigos/estaca-torpedo/capa-compartilhamento.jpg
@@ -18,9 +18,7 @@ Trinta anos depois, essa tecnologia está no centro de uma conversa desconfortá
 
 Na prática, isso abre a porta para que uma tecnologia criada aqui seja fabricada fora do país, inclusive na China.
 
-{{imagem:/assets/artigos/estaca-torpedo/estacas-no-convoo.jpg|Estacas torpedo no convés de uma embarcação de apoio, na Baía de Guanabara, antes de seguir para a locação.|Foto: crédito a confirmar}}
-
-[[Quem é o autor da foto das estacas e onde ela foi feita? Preciso do crédito certo antes de publicar.]]
+{{imagem:/assets/artigos/estaca-torpedo/estacas-no-convoo.jpg|Estacas torpedo no convés de uma embarcação de apoio, na Baía de Guanabara, antes de seguir para a locação.|Foto: arquivo}}
 
 ## Como funciona uma estaca torpedo
 
@@ -48,9 +46,11 @@ Em abril de 2003 terminaram os testes de campo da T-98, desenvolvida para ancora
 
 Depois disso ela se espalhou por sondas, FPSOs e linhas do pós-sal ao pré-sal. Uma solução criada no Cenpes, fabricada por empresas instaladas aqui e lançada por mão de obra brasileira.
 
-## Quem fabrica hoje
+## Quem fabrica no Brasil
 
-A Nuclep, estatal federal instalada em Itaguaí, no Rio de Janeiro, fabrica os modelos T-24, T-35 e T-66 para a Petrobras.
+Empresas como Nuclep, Delp e Superpesa, entre outras, já fabricaram estacas torpedo para a Petrobras.
+
+Hoje a Nuclep, estatal federal instalada em Itaguaí, no Rio de Janeiro, fabrica os modelos T-24, T-35 e T-66.
 
 Os contratos foram assinados entre 2023 e 2025, valem até 2028 e preveem 199 estacas. Até setembro de 2026 a Nuclep informava 85 unidades entregues desde 2024, com destino a campos como Búzios, Sépia, Atapu, Marlim, Roncador e o Parque das Baleias.
 
@@ -60,7 +60,7 @@ Existe capacidade instalada, existe histórico de entrega e existe uma linha de 
 
 A Petrobras abriu uma nova aquisição de estacas torpedo dos modelos T-24, T-35 e T-66.
 
-Segundo fontes do setor ouvidas pela MR Group, uma parte da compra é nacional, com conteúdo local mínimo de 90%. A outra parte foi aberta ao mercado internacional com conteúdo local livre, principalmente no T-24, justamente o modelo que já é produzido no Brasil.
+Segundo fontes do setor, uma parte da compra é nacional, com conteúdo local mínimo de 90%. A outra parte foi aberta ao mercado internacional com conteúdo local livre, principalmente no T-24, justamente o modelo que já é produzido no Brasil.
 
 Competir entre empresas brasileiras é natural. A dúvida que circula no setor é outra. Por que abrir parte da compra para fabricação fora, num modelo que a indústria nacional já domina?
 
@@ -108,4 +108,4 @@ E você, como vê essa decisão? Deixa aqui embaixo nos comentários.
 - [Numerical Modeling of Torpedo Anchors, BSEE](https://www.bsee.gov/sites/bsee.gov/files/tap-technical-assessment-program/557aa.pdf)
 - [Sistema de ancoragem da P-50 com a estaca T-98, UFRJ](https://pantheon.ufrj.br/bitstream/11422/20299/3/899122.pdf)
 - [Consulta prévia da ANP sobre preferência a fornecedores brasileiros (2026)](https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-previa/2026/cprevia-01-2026/rair-1-2026-scl.pdf)
-- Informações sobre a nova compra: fontes do setor ouvidas pela MR Group
+- Informações sobre a nova compra: fontes do setor
