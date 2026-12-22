@@ -6,6 +6,8 @@ data: 2026-10-26
 rascunho: não
 tema: Concursos
 palavras: concurso petrobras, concurso petrobras 2026, próximo edital petrobras, concurso petrobras nível técnico, cesgranrio petrobras, como estudar para o concurso petrobras, concurso transpetro, vagas petrobras
+capa_pronta: /assets/artigos/capas-carreira/concurso-petrobras-como-se-preparar.jpg
+capa_topo: sim
 ---
 O concurso da Petrobras é o sonho de muita gente que me acompanha, e faz sentido: estabilidade, bons salários e a chance de trabalhar na maior empresa de energia do país. O último edital de nível técnico ofereceu mais de 6 mil vagas, somando as imediatas e o cadastro de reserva.
 

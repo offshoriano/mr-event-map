@@ -6,6 +6,8 @@ data: 2026-10-27
 rascunho: não
 tema: Currículo
 palavras: currículo offshore, como fazer currículo offshore, currículo para trabalhar embarcado, modelo de currículo offshore, currículo para vaga offshore sem experiência, resumo profissional currículo, currículo word ou pdf, currículo gupy
+capa_pronta: /assets/artigos/capas-carreira/curriculo-alinhado-vaga-offshore.jpg
+capa_topo: sim
 ---
 "Mando currículo direto e não sou chamado para nada." Essa é a frase que eu mais escuto de quem quer embarcar. Na maioria das vezes a pessoa tem perfil para a vaga. Quem não ajuda é o currículo.
 
