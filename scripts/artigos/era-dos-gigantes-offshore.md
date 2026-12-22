@@ -3,11 +3,12 @@ titulo: A era dos gigantes do offshore
 descricao: Transocean e Valaris, Saipem e Subsea7, OceanPact e CBO, Constellation e Foresea, Expro e Baker Hughes. Por que as grandes empresas de óleo e gás estão se unindo, a conta das sinergias, o papel do CADE e o que isso muda para fornecedores e profissionais até 2030.
 slug: era-dos-gigantes-offshore
 data: 2026-12-16
+atualizado: 2026-12-22
 rascunho: não
 tema: Mercado
 foto: /assets/artigos/era-dos-gigantes/fusoes-2026.jpg
 capa_pronta: /assets/artigos/era-dos-gigantes/capa-compartilhamento.jpg
-palavras: fusões offshore, consolidação offshore, transocean valaris, saipem subsea7, constellation foresea, oceanpact cbo, expro baker hughes, sinergias fusão, cade fusão, seven borealis, perfuração offshore brasil, m&a óleo e gás, mercado offshore 2030
+palavras: fusões offshore, consolidação offshore, transocean valaris, saipem subsea7, constellation foresea, oceanpact cbo, expro baker hughes, sinergias fusão, cade fusão, seven borealis, allseas seven borealis, perfuração offshore brasil, m&a óleo e gás, mercado offshore 2030
 ---
 A indústria offshore está passando por um processo de consolidação que merece a nossa atenção.
 
@@ -96,6 +97,14 @@ Saipem e Subsea7 são concorrentes importantes em projetos de engenharia e insta
 A Petrobras e outros participantes do mercado manifestaram preocupação com a redução da concorrência.
 
 Em 4 de novembro de 2026, o CADE aprovou a operação com um acordo que estabelece medidas para preservar a competição. Entre elas está a venda da embarcação Seven Borealis para um comprador independente, sujeita à aprovação do órgão.
+
+**Atualização de 22 de dezembro de 2026.** O comprador apareceu, e ele tem a ver com o pré-sal. A Subsea7 anunciou a venda do Seven Borealis para a Allseas por US$ 260 milhões.
+
+O navio tem 182 metros, foi construído em 2012 e lança dutos rígidos em dois modos: S-lay, com 600 toneladas de tração, e J-lay, com 937 toneladas, além de 2.800 toneladas de capacidade para tubos no convés.
+
+A Subsea7 não sai do navio de uma vez. O acordo prevê que ela continue usando o Seven Borealis em regime de afretamento até o fim de 2028, para terminar os projetos que já tem em carteira. A venda ainda depende dos órgãos reguladores e da conclusão da fusão com a Saipem.
+
+O detalhe que chama atenção é quem comprou. A Allseas venceu os contratos submarinos de Búzios 10 e Atapu 2 na Petrobras e agora ganha mais um navio de lançamento de linhas rígidas pensado para águas profundas. A medida do CADE para preservar a concorrência acabou fortalecendo justamente o principal rival da nova Saipem7 no Brasil.
 
 A decisão mostra que ter vários fornecedores no mercado internacional não significa que todos consigam competir de verdade por determinado projeto no Brasil.
 
@@ -235,4 +244,4 @@ A próxima grande transformação do offshore pode estar tanto na composição d
 
 {{vagas:sonda|perfura|drill|subsea|submarin|flex[ií]ve|rov|transocean|valaris|constellation|foresea|saipem|subsea ?7|oceanpact|cbo|expro|baker::Vagas abertas em perfuração, subsea e apoio marítimo}}
 
-Fontes: [CADE, aprovação da operação Saipem e Subsea7](https://www.gov.br/cade/en/matters/news/cade-reaches-agreement-and-approves-merger-between-saipem-and-subsea7), [World Oil, Transocean conclui a compra da Valaris](https://www.worldoil.com/news/2026/12/1/transocean-closes-valaris-acquisition-bringing-fleet-to-68-drilling-units/), [World Oil, Expro compra os negócios de subsea e flexíveis da Baker Hughes](https://www.worldoil.com/news/2026/12/14/expro-to-acquire-baker-hughes-subsea-flexibles-units-for-3-5-billion/), [World Oil, fusão Constellation e Foresea](https://www.worldoil.com/news/2026/12/10/constellation-foresea-to-merge-creating-brazil-focused-offshore-driller-with-4-billion-backlog/), [Offshore Magazine](https://www.offshore-mag.com/), comunicados das empresas.
+Fontes: [CADE, aprovação da operação Saipem e Subsea7](https://www.gov.br/cade/en/matters/news/cade-reaches-agreement-and-approves-merger-between-saipem-and-subsea7), [World Oil, Transocean conclui a compra da Valaris](https://www.worldoil.com/news/2026/12/1/transocean-closes-valaris-acquisition-bringing-fleet-to-68-drilling-units/), [World Oil, Expro compra os negócios de subsea e flexíveis da Baker Hughes](https://www.worldoil.com/news/2026/12/14/expro-to-acquire-baker-hughes-subsea-flexibles-units-for-3-5-billion/), [World Oil, fusão Constellation e Foresea](https://www.worldoil.com/news/2026/12/10/constellation-foresea-to-merge-creating-brazil-focused-offshore-driller-with-4-billion-backlog/), [Offshore Magazine](https://www.offshore-mag.com/), [Offshore Energy, Allseas compra o Seven Borealis](https://www.offshore-energy.biz/2026/12/22/allseas-to-buy-subsea7s-182-meter-pipelayer-for-dollar260-million), comunicados das empresas.

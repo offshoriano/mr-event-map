@@ -3,6 +3,7 @@ titulo: SURF no pré-sal, quem instala as linhas que ninguém vê
 descricao: O que são umbilicais, risers e flowlines, como trabalham os PLSVs e por que a Petrobras ora compra o pacote submarino inteiro, ora compra por peças. Com Búzios 10, Búzios 11, Atapu 2, Sépia 2 e os próximos desafios de SEAP e Búzios 12.
 slug: surf-pre-sal-integrado-ou-por-pecas
 data: 2026-12-21
+atualizado: 2026-12-22
 rascunho: não
 tema: Mercado
 foto: /assets/artigos/surf-pre-sal/capa-surf.jpg
@@ -126,6 +127,8 @@ Para a frota de navios que atende vários campos, e para o tubo flexível que el
 É a teoria de Christensen aplicada: integrar onde a interface é difícil, modularizar onde ela já é conhecida. A Petrobras consegue operar os dois modelos porque tem uma engenharia interna grande. Na prática, ela trata as compras como uma carteira e encaixa cada projeto no modelo que faz sentido para ele.
 
 A fusão entre Saipem e Subsea7, que deve ser concluída no começo de 2027 e criar a Saipem7, é uma aposta de que a faixa integrada vai continuar crescendo.
+
+Para aprovar essa fusão, o CADE exigiu a venda do Seven Borealis, um dos navios de lançamento de linhas rígidas da Subsea7. Em 22 de dezembro de 2026, a compradora foi anunciada: a Allseas, a mesma de Búzios 10 e Atapu 2, por US$ 260 milhões. A Subsea7 segue usando o navio até o fim de 2028. Mais detalhes no artigo [A era dos gigantes do offshore](/artigos/era-dos-gigantes-offshore/).
 
 ## Os próximos desafios, SEAP e Búzios 12
 
