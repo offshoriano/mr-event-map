@@ -128,7 +128,7 @@ Para a frota de navios que atende vários campos, e para o tubo flexível que el
 
 A fusão entre Saipem e Subsea7, que deve ser concluída no começo de 2027 e criar a Saipem7, é uma aposta de que a faixa integrada vai continuar crescendo.
 
-Para aprovar essa fusão, o CADE exigiu a venda do Seven Borealis, um dos navios de lançamento de linhas rígidas da Subsea7. Em 22 de dezembro de 2026, a compradora foi anunciada: a Allseas, a mesma de Búzios 10 e Atapu 2, por US$ 260 milhões. A Subsea7 segue usando o navio até o fim de 2028. Mais detalhes no artigo [A era dos gigantes do offshore](/artigos/era-dos-gigantes-offshore/).
+Para aprovar essa fusão, o CADE exigiu a venda do Seven Borealis, um dos navios de lançamento de linhas rígidas da Subsea7. Em 22 de dezembro de 2026, a compradora foi anunciada: a Allseas, a mesma de Búzios 10 e Atapu 2, por US$ 260 milhões. A Subsea7 segue usando o navio até o fim de 2028. Contei o negócio em detalhes na matéria [A Allseas comprou o Seven Borealis](/artigos/allseas-compra-seven-borealis/).
 
 ## Os próximos desafios, SEAP e Búzios 12
 
