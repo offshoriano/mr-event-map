@@ -106,6 +106,8 @@ A Subsea7 não sai do navio de uma vez. O acordo prevê que ela continue usando 
 
 O detalhe que chama atenção é quem comprou. A Allseas venceu os contratos submarinos de Búzios 10 e Atapu 2 na Petrobras e agora ganha mais um navio de lançamento de linhas rígidas pensado para águas profundas. A medida do CADE para preservar a concorrência acabou fortalecendo justamente o principal rival da nova Saipem7 no Brasil.
 
+Contei o negócio em detalhes na matéria [A Allseas comprou o Seven Borealis](/artigos/allseas-compra-seven-borealis/).
+
 A decisão mostra que ter vários fornecedores no mercado internacional não significa que todos consigam competir de verdade por determinado projeto no Brasil.
 
 Um navio pode ter a capacidade técnica necessária e estar contratado em outra região justamente na janela de execução de um projeto brasileiro.
