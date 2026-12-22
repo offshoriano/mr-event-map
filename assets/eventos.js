@@ -368,8 +368,8 @@ window.CONFERENCES = [
   {
     id:'macae2027mar',
     name:'Macaé Energy 2027',
-    dates:'Mar · Data a confirmar', month:'Março', monthShort:'MAR', year:2027,
-    location:'Macaé, RJ — Brasil',
+    dates:'16 – 18', month:'Março', monthShort:'MAR', year:2027,
+    location:'Centro de Convenções Jornalista Roberto Marinho, Macaé, RJ — Brasil',
     access:'public', link:'https://macaeenergy.com.br/',
     past:false,
     parallel:[]
