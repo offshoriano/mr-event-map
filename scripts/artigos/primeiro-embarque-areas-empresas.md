@@ -6,6 +6,8 @@ data: 2026-10-24
 rascunho: não
 tema: Primeiro embarque
 palavras: primeiro embarque offshore, vagas offshore sem experiência, empresas que contratam sem experiência, homem de área, trainee offshore, trainee de produção, piloto de rov trainee, auxiliar de plataforma, como trabalhar embarcado
+capa_pronta: /assets/artigos/capas-carreira/primeiro-embarque-areas-empresas.jpg
+capa_topo: sim
 ---
 Quem nunca embarcou costuma achar que o mercado offshore é fechado para iniciantes. Não é bem assim. Existem áreas e empresas que todo ano abrem a porta para quem está começando, e a diferença entre quem consegue e quem fica de fora quase sempre está em mirar no lugar certo.
 

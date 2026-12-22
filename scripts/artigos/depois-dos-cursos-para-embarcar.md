@@ -6,6 +6,8 @@ data: 2026-10-25
 rascunho: não
 tema: Primeiro embarque
 palavras: cbsp e t-huet e agora, o que fazer depois do cbsp, como conseguir o primeiro embarque, processo seletivo offshore, currículo offshore, entrevista offshore, trabalhar embarcado, vagas offshore sem experiência
+capa_pronta: /assets/artigos/capas-carreira/depois-dos-cursos-para-embarcar.jpg
+capa_topo: sim
 ---
 Você investiu tempo e dinheiro, fez o CBSP e o T-HUET e está com os certificados na mão. Aí vem a pergunta que eu mais recebo depois desse momento: "e agora, já posso embarcar?"
 
