@@ -436,5 +436,41 @@ window.CONFERENCES = [
     access:'public', link:'https://www.riopipeline.com.br/',
     past:false,
     parallel:[]
+  },
+  {
+    id:'drilling2027',
+    name:'SPE/IADC International Drilling Conference & Exhibition 2027',
+    dates:'9 – 11', month:'Março', monthShort:'MAR', year:2027,
+    location:'Stavanger — Noruega',
+    access:'inscricao', link:'https://www.drillingconference.org/',
+    past:false,
+    parallel:[]
+  },
+  {
+    id:'subseaexpo2027',
+    name:'Subsea Expo 2027',
+    dates:'10 – 11', month:'Março', monthShort:'MAR', year:2027,
+    location:'P&J Live, Aberdeen — Escócia',
+    access:'public', link:'https://www.subseaexpo.com/',
+    past:false,
+    parallel:[]
+  },
+  {
+    id:'futureenergyindia2027',
+    name:'Future Energy India 2027',
+    dates:'14 – 16', month:'Junho', monthShort:'JUN', year:2027,
+    location:'Yashobhoomi Convention Centre, Nova Délhi — Índia',
+    access:'public', link:'https://www.indiafutureenergy.com/',
+    past:false,
+    parallel:[]
+  },
+  {
+    id:'iadcworlddrilling2027',
+    name:'IADC World Drilling 2027',
+    dates:'15 – 16', month:'Junho', monthShort:'JUN', year:2027,
+    location:'Milan Marriott Hotel, Milão — Itália',
+    access:'inscricao', link:'https://iadc.org/event/iadc-world-drilling-2027/',
+    past:false,
+    parallel:[]
   }
 ];
