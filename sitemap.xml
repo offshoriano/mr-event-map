@@ -7,6 +7,8 @@
   <url><loc>https://mrgroup.com.br/vagas/macae/</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://mrgroup.com.br/vagas/rio-de-janeiro/</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://mrgroup.com.br/artigos/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mrgroup.com.br/artigos/noticias/</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mrgroup.com.br/artigos/carreira/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://mrgroup.com.br/radar/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://mrgroup.com.br/guia/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://mrgroup.com.br/sobre/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>

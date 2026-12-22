@@ -32,8 +32,32 @@ MESES = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'a
 
 PAGINAS_FIXAS = [('', 'weekly', '1.0'), ('vagas/', 'daily', '0.9'), ('vagas/embarcado/', 'daily', '0.8'),
                  ('vagas/sem-experiencia/', 'daily', '0.8'), ('vagas/macae/', 'daily', '0.8'), ('vagas/rio-de-janeiro/', 'daily', '0.8'),
-                 ('artigos/', 'weekly', '0.8'), ('radar/', 'weekly', '0.8'), ('guia/', 'monthly', '0.8'), ('sobre/', 'monthly', '0.6'),
+                 ('artigos/', 'weekly', '0.8'), ('artigos/noticias/', 'daily', '0.8'), ('artigos/carreira/', 'weekly', '0.8'), ('radar/', 'weekly', '0.8'), ('guia/', 'monthly', '0.8'), ('sobre/', 'monthly', '0.6'),
                  ('vagas/divulgar/', 'monthly', '0.5'), ('diagnostico/', 'monthly', '0.7'), ('curriculo/', 'monthly', '0.7'), ('linkedin/', 'monthly', '0.7'), ('privacidade/', 'yearly', '0.2'), ('termos/', 'yearly', '0.2'), ('contato/', 'yearly', '0.4')]
+
+# Duas abas do blog. O artigo cai na aba pelo tema; 'secao: carreira' ou 'secao: noticias' no front matter força a aba.
+SECOES = {
+    'noticias': {'nome': 'Notícias do setor', 'h1': 'O que está mudando<br><span>no óleo e gás</span>',
+                 'lead': 'Contratos, fusões, descobertas e decisões que mexem com o mercado offshore, explicados por quem passou 14 anos embarcado. Com o que cada notícia muda para empresas e profissionais.',
+                 'titulo': 'Notícias do setor de óleo e gás offshore',
+                 'desc': 'Contratos da Petrobras, fusões, descobertas, conteúdo local e o mercado offshore explicados por quem passou 14 anos embarcado.'},
+    'carreira': {'nome': 'Carreira offshore', 'h1': 'Carreira offshore<br><span>sem enrolação</span>',
+                 'lead': 'O que eu aprendi em 14 anos embarcado e nas lives do canal, escrito para você consultar quando precisar: cursos, currículo, concursos, funções e o primeiro embarque.',
+                 'titulo': 'Carreira offshore, como trabalhar embarcado',
+                 'desc': 'Como trabalhar embarcado: cursos, CBSP e T-HUET, currículo, concursos, funções e o primeiro embarque, escrito por quem passou 14 anos offshore.'},
+}
+TEMAS_NOTICIA = ('mercado',)
+
+def secao(a):
+    s = (a.get('secao') or '').lower()
+    if s in SECOES:
+        return s
+    return 'noticias' if (a.get('tema') or '').lower() in TEMAS_NOTICIA else 'carreira'
+
+def abas(atual):
+    return '<div class="abas" role="tablist">' + ''.join(
+        f'<a role="tab" href="/artigos/{k}/"' + (' class="on" aria-selected="true"' if k == atual else '') + f'>{v["nome"]}</a>'
+        for k, v in SECOES.items()) + '</div>'
 
 def e(x):
     return html.escape(str(x or ''), quote=True)
@@ -164,11 +188,11 @@ def cabeca(titulo, desc, url, imagem, extra='', noindex=False):
 <style>{CSS}</style>
 </head>
 <body>
-<nav><a class="logo" href="/"><img src="/assets/mr-solutions-branco.png" alt="MR Group" width="34" height="28"><span>Artigos</span></a>
-<div class="links"><a href="/artigos/">Artigos</a><a href="/vagas/">Vagas</a><a href="/curriculo/">Currículo</a><a href="/linkedin/">LinkedIn</a><a href="/#calendar-main">Agenda</a><a href="/guia/">Guia</a></div></nav>
+<nav><a class="logo" href="/"><img src="/assets/mr-solutions-branco.png" alt="MR Group" width="34" height="28"><span>Blog</span></a>
+<div class="links"><a href="/artigos/">Blog</a><a href="/vagas/">Vagas</a><a href="/curriculo/">Currículo</a><a href="/linkedin/">LinkedIn</a><a href="/#calendar-main">Agenda</a><a href="/guia/">Guia</a></div></nav>
 """
 
-RODAPE = """<footer>MR Group · Conhecimento que conecta. <a href="/sobre/">Sobre</a> · <a href="/vagas/">Vagas</a> · <a href="/artigos/">Artigos</a><p style="margin-top:10px;font-size:12px;line-height:2"><a href="https://www.instagram.com/matheus_rangel/" target="_blank" rel="noopener" style="color:inherit">Instagram</a> · <a href="https://www.linkedin.com/in/omatheusrangel/" target="_blank" rel="noopener" style="color:inherit">LinkedIn</a> · <a href="https://www.youtube.com/@carreiraoffshore" target="_blank" rel="noopener" style="color:inherit">YouTube</a> · <a href="/contato/" style="color:inherit">Fale com a gente</a> · <a href="/privacidade/" style="color:inherit">Privacidade</a> · <a href="/termos/" style="color:inherit">Termos de uso</a></p></footer>
+RODAPE = """<footer>MR Group · Conhecimento que conecta. <a href="/sobre/">Sobre</a> · <a href="/vagas/">Vagas</a> · <a href="/artigos/">Blog</a><p style="margin-top:10px;font-size:12px;line-height:2"><a href="https://www.instagram.com/matheus_rangel/" target="_blank" rel="noopener" style="color:inherit">Instagram</a> · <a href="https://www.linkedin.com/in/omatheusrangel/" target="_blank" rel="noopener" style="color:inherit">LinkedIn</a> · <a href="https://www.youtube.com/@carreiraoffshore" target="_blank" rel="noopener" style="color:inherit">YouTube</a> · <a href="/contato/" style="color:inherit">Fale com a gente</a> · <a href="/privacidade/" style="color:inherit">Privacidade</a> · <a href="/termos/" style="color:inherit">Termos de uso</a></p></footer>
 <script>
 // Curtir, compartilhar e comentar (só nas páginas de artigo)
 (() => {
@@ -240,7 +264,7 @@ def pagina_artigo(a, publicados=()):
     sumario = ('<div class="sumario" role="navigation" aria-label="Neste artigo"><b>Neste artigo</b>' + ''.join(f'<a href="#{ancora}">{e(t)}</a>' for ancora, t in indice) + '</div>') if len(indice) > 2 else ''
     minutos = max(2, round(len(re.sub(r'\{\{.*?\}\}', '', a['corpo']).split()) / 200))
     # Continue lendo: até 3 artigos publicados, primeiro os do mesmo tema
-    outros = sorted([x for x in publicados if x['slug'] != a['slug']], key=lambda x: x.get('tema') != a.get('tema'))[:3]
+    outros = sorted([x for x in publicados if x['slug'] != a['slug']], key=lambda x: (secao(x) != secao(a), x.get('tema') != a.get('tema')))[:3]
     continuar = ('<section class="continuar"><h2>Continue lendo</h2><div class="cards">' + ''.join(
         f'<a class="card" href="/artigos/{e(x["slug"])}/">' + (f'<img src="{e(x["capa"])}" alt="" width="1200" height="630" loading="lazy">' if x.get('capa') else '')
         + f'<span class="tema">{e(x.get("tema", "Carreira offshore"))}</span><b>{e(x["titulo"])}</b></a>' for x in outros) + '</div></section>') if outros else ''
@@ -250,7 +274,7 @@ def pagina_artigo(a, publicados=()):
     return cabeca(f"{a['titulo']} · MR Group", a['descricao'], url, imagem, extra, noindex=a['rascunho']) + f"""
 <main class="artigo">
 {aviso}
-<a class="voltar" href="/artigos/">Artigos</a>
+<a class="voltar" href="/artigos/{secao(a)}/">{SECOES[secao(a)]['nome']}</a>
 <h1>{e(a['titulo'])}</h1>
 <p class="lead">{e(a['descricao'])}</p>
 <div class="autor"><img src="/guia/img/matheus-embarcado.jpg" alt="Matheus Rangel" width="48" height="48"><div><b>Matheus Rangel</b><span>14 anos offshore · {data_br(a['data'])}{atualizado} · {minutos} min de leitura</span></div></div>
@@ -278,19 +302,45 @@ def pagina_artigo(a, publicados=()):
 </main>
 """ + RODAPE
 
+def card(a):
+    return f"""<a class="card" href="/artigos/{e(a['slug'])}/">{f'<img src="{e(a["capa"])}" alt="" width="1200" height="630" loading="lazy">' if a.get('capa') else ''}<span class="tema">{e(a.get('tema', 'Carreira offshore'))}</span>
+<b>{e(a['titulo'])}</b><p>{e(a['descricao'])}</p><span class="data">{data_br(a.get('atualizado') or a['data'])}</span></a>"""
+
+def ld_blog(nome, url):
+    return f'<script type="application/ld+json">{json.dumps({"@context": "https://schema.org", "@type": "Blog", "name": nome, "url": url, "author": {"@type": "Person", "name": "Matheus Rangel"}, "inLanguage": "pt-BR"}, ensure_ascii=False)}</script>'
+
 def pagina_lista(publicados):
-    itens = ''.join(f"""<a class="card" href="/artigos/{e(a['slug'])}/">{f'<img src="{e(a["capa"])}" alt="" width="1200" height="630" loading="lazy">' if a.get('capa') else ''}<span class="tema">{e(a.get('tema', 'Carreira offshore'))}</span>
-<b>{e(a['titulo'])}</b><p>{e(a['descricao'])}</p><span class="data">{data_br(a.get('atualizado') or a['data'])}</span></a>""" for a in publicados)
-    ld = {'@context': 'https://schema.org', '@type': 'Blog', 'name': 'Artigos MR Group', 'url': f'{SITE}/artigos/',
-          'author': {'@type': 'Person', 'name': 'Matheus Rangel'}, 'inLanguage': 'pt-BR'}
-    return cabeca('Artigos sobre carreira offshore e óleo e gás · MR Group',
-                  'Como trabalhar embarcado, cursos, salários, funções e o mercado de óleo e gás, escrito por quem passou 14 anos offshore.',
-                  f'{SITE}/artigos/', f'{SITE}/assets/og/home.jpg', f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>') + f"""
+    # Página inicial do blog: as duas abas e os artigos mais recentes de cada uma
+    blocos = ''
+    for k, v in SECOES.items():
+        da = [a for a in publicados if secao(a) == k]
+        if not da:
+            continue
+        blocos += (f'<section class="secao"><div class="secao-topo"><h2>{v["nome"]}</h2><a href="/artigos/{k}/">Ver todos ({len(da)})</a></div>'
+                   f'<div class="cards">{"".join(card(a) for a in da[:4])}</div></section>')
+    return cabeca('Blog MR Group, carreira offshore e notícias do setor de óleo e gás',
+                  'Carreira offshore sem enrolação e as notícias que mexem com o mercado de óleo e gás, escritas por quem passou 14 anos embarcado.',
+                  f'{SITE}/artigos/', f'{SITE}/assets/og/home.jpg', ld_blog('Blog MR Group', f'{SITE}/artigos/')) + f"""
 <main class="lista">
-<div class="eyebrow">Artigos</div>
-<h1>Carreira offshore<br><span>sem enrolação</span></h1>
-<p class="lead">O que eu aprendi em 14 anos embarcado e nas lives do canal, escrito para você consultar quando precisar: cursos, salários, funções e o mercado.</p>
-<div class="cards">{itens or '<p class="lead">Os primeiros artigos estão chegando.</p>'}</div>
+<div class="eyebrow">Blog MR Group</div>
+<h1>Carreira e mercado<br><span>offshore</span></h1>
+<p class="lead">Dois jeitos de ler o setor. Um para quem quer embarcar e crescer na carreira, outro para quem quer entender o que está mudando no mercado.</p>
+{abas(None)}
+{blocos or '<p class="lead">Os primeiros artigos estão chegando.</p>'}
+</main>
+""" + RODAPE
+
+def pagina_secao(k, publicados):
+    v = SECOES[k]
+    da = [a for a in publicados if secao(a) == k]
+    url = f'{SITE}/artigos/{k}/'
+    return cabeca(f'{v["titulo"]} · MR Group', v['desc'], url, f'{SITE}/assets/og/home.jpg', ld_blog(f'{v["nome"]} · Blog MR Group', url)) + f"""
+<main class="lista">
+<a class="eyebrow" href="/artigos/">Blog MR Group</a>
+<h1>{v['h1']}</h1>
+<p class="lead">{v['lead']}</p>
+{abas(k)}
+<div class="cards">{''.join(card(a) for a in da) or '<p class="lead">Os primeiros artigos estão chegando.</p>'}</div>
 </main>
 """ + RODAPE
 
@@ -320,6 +370,9 @@ def main():
             if velho.exists():
                 velho.unlink(); velho.parent.rmdir()
     (RAIZ / 'artigos' / 'index.html').write_text(pagina_lista(publicados))
+    for k in SECOES:
+        (RAIZ / 'artigos' / k).mkdir(exist_ok=True)
+        (RAIZ / 'artigos' / k / 'index.html').write_text(pagina_secao(k, publicados))
     sitemap(publicados)
     agendados = sorted(a['data'] for a in artigos if a['agendado'])
     print(f"{len(publicados)} publicados, {len(agendados)} agendados {agendados}, {len(artigos) - len(publicados) - len(agendados)} rascunhos")
