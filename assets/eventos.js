@@ -472,5 +472,86 @@ window.CONFERENCES = [
     access:'inscricao', link:'https://iadc.org/event/iadc-world-drilling-2027/',
     past:false,
     parallel:[]
+  },
+  {
+    id:'vew2027',
+    name:'Venezuela Energy Week 2027',
+    dates:'22 – 25', month:'Fevereiro', monthShort:'FEV', year:2027,
+    location:'Centro de Convenções Simón Bolívar, La Carlota, Caracas — Venezuela',
+    access:'public', link:'https://www.venezuelaenergyweek.com/',
+    past:false,
+    parallel:[]
+  },
+  {
+    id:'wcmo2027',
+    name:'WCMO, Workshop de Campos Maduros Offshore (SPE Macaé)',
+    dates:'25 – 26', month:'Maio', monthShort:'MAI', year:2027,
+    location:'Macaé, RJ — Brasil',
+    access:'public', link:'https://wcmo.spemacae.org/',
+    past:false,
+    parallel:[]
+  },
+  {
+    id:'lacss2027',
+    name:'LACSS, Latin America and the Caribbean Student Symposium (SPE)',
+    dates:'11 – 13', month:'Junho', monthShort:'JUN', year:2027,
+    location:'Macaé, RJ — Brasil',
+    access:'public', link:'https://www.lacss.spemacae.org/',
+    past:false,
+    parallel:[]
+  },
+  {
+    id:'wsop2027',
+    name:'WSOP, Workshop de Segurança Operacional de Poços (SPE Macaé)',
+    dates:'11 – 12', month:'Agosto', monthShort:'AGO', year:2027,
+    location:'Macaé, RJ — Brasil',
+    access:'public', link:'https://wsop.spemacae.org/',
+    past:false,
+    parallel:[]
+  },
+  {
+    id:'tcps2027',
+    name:'TCPS, SPE Brazil Turbomachinery, Compressor and Pump Symposium',
+    dates:'1 – 2', month:'Setembro', monthShort:'SET', year:2027,
+    location:'Rio de Janeiro, RJ — Brasil',
+    access:'public', link:'https://spebraziltcpsymposium.com.br/',
+    past:false,
+    parallel:[]
+  },
+  {
+    id:'fpsosymposium2027',
+    name:'SPE Brazil FPSO Symposium',
+    dates:'22 – 23', month:'Setembro', monthShort:'SET', year:2027,
+    location:'Rio de Janeiro, RJ — Brasil',
+    access:'public', link:'https://spebrazilfpsosymposium.com.br/',
+    past:false,
+    parallel:[]
+  },
+  {
+    id:'inovatec2027',
+    name:'Inovatec (SPE Macaé)',
+    dates:'6 – 7', month:'Outubro', monthShort:'OUT', year:2027,
+    location:'Rio de Janeiro, RJ — Brasil',
+    access:'public', link:'https://inovatec.spemacae.org/',
+    past:false,
+    parallel:[]
+  },
+  {
+    id:'subseasymposium2027',
+    name:'SPE Brazil Subsea Symposium & Exhibition',
+    dates:'16 – 17', month:'Novembro', monthShort:'NOV', year:2027,
+    location:'Rio de Janeiro, RJ — Brasil',
+    access:'public', link:'https://subsea-symposium.spebrasil.org/',
+    past:false,
+    parallel:[]
+  },
+  {
+    id:'corridaengenheiro2027',
+    name:'VI Corrida do Engenheiro',
+    dates:'12', month:'Dezembro', monthShort:'DEZ', year:2027,
+    location:'Macaé, RJ — Brasil',
+    access:'public', link:'https://corridadoengenheiro.com.br/',
+    past:false,
+    parallel:[]
   }
 ];
