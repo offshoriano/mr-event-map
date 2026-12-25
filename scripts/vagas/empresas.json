@@ -6776,5 +6776,19 @@
   "manter_local": "maca[eé]|rio das ostras|campos dos goytacazes|s[aã]o jo[aã]o da barra",
   "manter_estrito": true,
   "obs": "Aluguel de geradores, compressores e plataformas elevatórias; só entram as vagas da região de Macaé e as offshore."
+ },
+ {
+  "nome": "Estrutural Serviços Industriais",
+  "origem": [
+   "MR"
+  ],
+  "site": "estruturalrs.com.br",
+  "linkedin": "https://www.linkedin.com/company/estrutural-servicos-industriais",
+  "ats": {
+   "tipo": "pandape",
+   "cfg": "estrutural"
+  },
+  "manter_local": "maca[eé]|rio das ostras|duque de caxias|paul[ií]nia|cosm[oó]polis|canoas|laranjeiras|s[aã]o mateus|^Brasil$",
+  "obs": "Montagem e manutenção industrial, offshore (base em Macaé) e onshore (paradas em refinarias). Também atende mineração e papel e celulose; ficam as vagas das bases de óleo e gás, de refinaria e de mobilização nacional."
  }
 ]
