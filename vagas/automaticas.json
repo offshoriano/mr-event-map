@@ -1,9 +1,9 @@
 {
- "atualizado": "2026-12-25T17:28:59+00:00",
+ "atualizado": "2026-12-26T16:35:33+00:00",
  "fontes": [
   {
    "empresa": "PRIO",
-   "vagas": 6,
+   "vagas": 5,
    "ok": true
   },
   {
@@ -73,7 +73,7 @@
   },
   {
    "empresa": "OceanPact",
-   "vagas": 82,
+   "vagas": 83,
    "ok": true
   },
   {
@@ -98,12 +98,12 @@
   },
   {
    "empresa": "SBM Offshore",
-   "vagas": 5,
+   "vagas": 4,
    "ok": true
   },
   {
    "empresa": "TechnipFMC",
-   "vagas": 8,
+   "vagas": 6,
    "ok": true
   },
   {
@@ -118,18 +118,18 @@
   },
   {
    "empresa": "Baker Hughes",
-   "vagas": 0,
-   "ok": false
+   "vagas": 9,
+   "ok": true
   },
   {
    "empresa": "Shell",
-   "vagas": 0,
-   "ok": false
+   "vagas": 2,
+   "ok": true
   },
   {
    "empresa": "Equinor",
    "vagas": 0,
-   "ok": false
+   "ok": true
   },
   {
    "empresa": "Noble",
@@ -138,23 +138,23 @@
   },
   {
    "empresa": "Fugro",
-   "vagas": 0,
-   "ok": false
+   "vagas": 6,
+   "ok": true
   },
   {
    "empresa": "Repsol Sinopec",
-   "vagas": 0,
-   "ok": false
+   "vagas": 1,
+   "ok": true
   },
   {
    "empresa": "Transocean",
-   "vagas": 0,
-   "ok": false
+   "vagas": 2,
+   "ok": true
   },
   {
    "empresa": "Bristow",
-   "vagas": 0,
-   "ok": false
+   "vagas": 2,
+   "ok": true
   },
   {
    "empresa": "NOV",
@@ -223,8 +223,8 @@
   },
   {
    "empresa": "Atlas NextWave",
-   "vagas": 25,
-   "ok": true
+   "vagas": 0,
+   "ok": false
   },
   {
    "empresa": "MDE Group",
@@ -458,7 +458,7 @@
   },
   {
    "empresa": "Vinci Energies",
-   "vagas": 31,
+   "vagas": 30,
    "ok": true
   },
   {
@@ -2356,6 +2356,32 @@
     [
      "bY0r9BqrwYw",
      "Vídeo do canal sobre a PRIO. Ajuda a chegar preparado na entrevista."
+    ]
+   ]
+  },
+  {
+   "id": "subsea7-marinheira-o-de-conv-s-86758",
+   "titulo": "Marinheira(o) de Convés",
+   "empresa": "Subsea7",
+   "local": "Brasil",
+   "link": "https://careers.subsea7.com/job/Offshore-Marinheira%28o%29-de-Conv%C3%A9s/1366277955/",
+   "regime": "Offshore",
+   "area": "Marítimo",
+   "tema": "maritimo",
+   "banco": false,
+   "vistaEm": "2026-12-26",
+   "videos": [
+    [
+     "-Fg2KN6627E",
+     "Fala de operador de convés e marinheiro, a função desta vaga."
+    ],
+    [
+     "QBVn43MYbVw",
+     "Fala de operador de convés e marinheiro, a função desta vaga."
+    ],
+    [
+     "kxMbpcGcYks",
+     "Vídeo do canal sobre a Subsea7. Ajuda a chegar preparado na entrevista."
     ]
    ]
   },
@@ -5324,32 +5350,6 @@
    ]
   },
   {
-   "id": "baker-hughes-sales-advisor-94755",
-   "titulo": "Sales Advisor",
-   "empresa": "Baker Hughes",
-   "local": "Rio de Janeiro, RJ",
-   "link": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-RJ-RIO-DE-JANEIRO-VENTURA-AV-REPUBLICA-DO-CHILE-330/Sales-Advisor_R174645",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-12-18",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
    "id": "baker-hughes-senior-environmental-analyst-2252",
    "titulo": "Senior Environmental Analyst",
    "empresa": "Baker Hughes",
@@ -7326,6 +7326,188 @@
    ]
   },
   {
+   "id": "estrutural-servi-os-industriais-engenheiro-47522",
+   "titulo": "Engenheiro",
+   "empresa": "Estrutural Serviços Industriais",
+   "local": "Brasil",
+   "link": "https://estrutural.pandape.infojobs.com.br/Detail/3965510",
+   "regime": "Onshore",
+   "area": "Engenharia",
+   "tema": "engenharia",
+   "banco": false,
+   "vistaEm": "2026-12-25",
+   "videos": [
+    [
+     "9ZlICqIBUMg",
+     "Fala de engenharia, a função desta vaga."
+    ],
+    [
+     "0uMWC3VBm8A",
+     "Fala de engenharia, a função desta vaga."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ]
+   ]
+  },
+  {
+   "id": "estrutural-servi-os-industriais-engenheiro-de-planejamento-brasil-63258",
+   "titulo": "Engenheiro de Planejamento - Brasil",
+   "empresa": "Estrutural Serviços Industriais",
+   "local": "Brasil",
+   "link": "https://estrutural.pandape.infojobs.com.br/Detail/3291011",
+   "regime": "Onshore",
+   "area": "Engenharia",
+   "tema": "engenharia",
+   "banco": false,
+   "vistaEm": "2026-12-25",
+   "videos": [
+    [
+     "9ZlICqIBUMg",
+     "Fala de engenharia, a função desta vaga."
+    ],
+    [
+     "0uMWC3VBm8A",
+     "Fala de engenharia, a função desta vaga."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ]
+   ]
+  },
+  {
+   "id": "estrutural-servi-os-industriais-inspetor-de-refrat-rio-obras-17426",
+   "titulo": "INSPETOR DE REFRATÁRIO - Obras",
+   "empresa": "Estrutural Serviços Industriais",
+   "local": "Laranjeiras, SE",
+   "link": "https://estrutural.pandape.infojobs.com.br/Detail/3872640",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-12-25",
+   "videos": [
+    [
+     "YTu30XI9rhg",
+     "Fala de inspeção e qualidade, a função desta vaga."
+    ],
+    [
+     "nmu4AyYiBC0",
+     "Fala de inspeção e qualidade, a função desta vaga."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ]
+   ]
+  },
+  {
+   "id": "estrutural-servi-os-industriais-inspetor-de-ultrassom-paul-nia-sp-19571",
+   "titulo": "INSPETOR DE ULTRASSOM - Paulínia SP",
+   "empresa": "Estrutural Serviços Industriais",
+   "local": "Cosmópolis, SP",
+   "link": "https://estrutural.pandape.infojobs.com.br/Detail/3664087",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-12-25",
+   "videos": [
+    [
+     "YTu30XI9rhg",
+     "Fala de inspeção e qualidade, a função desta vaga."
+    ],
+    [
+     "nmu4AyYiBC0",
+     "Fala de inspeção e qualidade, a função desta vaga."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ]
+   ]
+  },
+  {
+   "id": "estrutural-servi-os-industriais-t-cnico-de-planejamento-refinaria-brasil-33849",
+   "titulo": "Técnico de Planejamento - Refinaria - Brasil",
+   "empresa": "Estrutural Serviços Industriais",
+   "local": "Brasil",
+   "link": "https://estrutural.pandape.infojobs.com.br/Detail/3290974",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-12-25",
+   "videos": [
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ],
+    [
+     "eHqY18dRP8Q",
+     "As perguntas que mais aparecem na entrevista e como responder."
+    ]
+   ]
+  },
+  {
+   "id": "estrutural-servi-os-industriais-t-cnico-de-planejamento-refinaria-duque-de-caxia-75034",
+   "titulo": "Técnico de Planejamento - Refinaria | Duque de Caxias RJ",
+   "empresa": "Estrutural Serviços Industriais",
+   "local": "Duque de Caxias, RJ",
+   "link": "https://estrutural.pandape.infojobs.com.br/Detail/3926558",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-12-25",
+   "videos": [
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ],
+    [
+     "eHqY18dRP8Q",
+     "As perguntas que mais aparecem na entrevista e como responder."
+    ]
+   ]
+  },
+  {
+   "id": "estrutural-servi-os-industriais-t-cnico-de-planejamento-refinaria-paul-nia-sp-69396",
+   "titulo": "Técnico de Planejamento - Refinaria | Paulínia SP",
+   "empresa": "Estrutural Serviços Industriais",
+   "local": "Paulínia, SP",
+   "link": "https://estrutural.pandape.infojobs.com.br/Detail/3926649",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-12-25",
+   "videos": [
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ],
+    [
+     "eHqY18dRP8Q",
+     "As perguntas que mais aparecem na entrevista e como responder."
+    ]
+   ]
+  },
+  {
    "id": "ferroport-analista-administrativo-1220",
    "titulo": "ANALISTA ADMINISTRATIVO",
    "empresa": "Ferroport",
@@ -8626,6 +8808,32 @@
    ]
   },
   {
+   "id": "halliburton-assistente-de-opera-es-pipeline-and-process-services-56772",
+   "titulo": "Assistente de Operações (Pipeline and Process Services)",
+   "empresa": "Halliburton",
+   "local": "Macaé, RJ",
+   "link": "https://jobs.halliburton.com/job/Macae-Brasil-RJ-Maca%C3%A9-Assistente-de-Opera%C3%A7%C3%B5es-%28Pipeline-and-Process-Services%29-RJ-27930-070/1460724900/",
+   "regime": "Onshore",
+   "area": "Operação e produção",
+   "tema": "operacao",
+   "banco": false,
+   "vistaEm": "2026-12-22",
+   "videos": [
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ],
+    [
+     "eHqY18dRP8Q",
+     "As perguntas que mais aparecem na entrevista e como responder."
+    ]
+   ]
+  },
+  {
    "id": "halliburton-assistente-de-opera-es-pipeline-and-process-services-64751",
    "titulo": "Assistente de Operações (Pipeline and Process Services)",
    "empresa": "Halliburton",
@@ -8657,32 +8865,6 @@
    "empresa": "Halliburton",
    "local": "Macaé, RJ",
    "link": "https://jobs.halliburton.com/job/Macae-Brasil-RJ-Maca%C3%A9-Assistente-de-Opera%C3%A7%C3%B5es-%28Pipeline-and-Process-Services%29-RJ-27930-070/1460731400/",
-   "regime": "Onshore",
-   "area": "Operação e produção",
-   "tema": "operacao",
-   "banco": false,
-   "vistaEm": "2026-12-22",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
-   "id": "halliburton-assistente-de-opera-es-pipeline-and-process-services-56772",
-   "titulo": "Assistente de Operações (Pipeline and Process Services)",
-   "empresa": "Halliburton",
-   "local": "Macaé, RJ",
-   "link": "https://jobs.halliburton.com/job/Macae-Brasil-RJ-Maca%C3%A9-Assistente-de-Opera%C3%A7%C3%B5es-%28Pipeline-and-Process-Services%29-RJ-27930-070/1460724900/",
    "regime": "Onshore",
    "area": "Operação e produção",
    "tema": "operacao",
@@ -8756,11 +8938,11 @@
    ]
   },
   {
-   "id": "halliburton-consultor-de-opera-es-completion-tools-89129",
+   "id": "halliburton-consultor-de-opera-es-completion-tools-36572",
    "titulo": "Consultor de Operações (Completion Tools)",
    "empresa": "Halliburton",
    "local": "Macaé, RJ",
-   "link": "https://jobs.halliburton.com/job/Macae-Brasil-RJ-Maca%C3%A9-Consultor-de-Opera%C3%A7%C3%B5es-%28Completion-Tools%29-RJ-27930-070/1459859900/",
+   "link": "https://jobs.halliburton.com/job/Macae-Brasil-RJ-Maca%C3%A9-Consultor-de-Opera%C3%A7%C3%B5es-%28Completion-Tools%29-RJ-27930-070/1458853000/",
    "regime": "Onshore",
    "area": "Outras",
    "tema": "geral",
@@ -8808,11 +8990,11 @@
    ]
   },
   {
-   "id": "halliburton-consultor-de-opera-es-completion-tools-36572",
+   "id": "halliburton-consultor-de-opera-es-completion-tools-89129",
    "titulo": "Consultor de Operações (Completion Tools)",
    "empresa": "Halliburton",
    "local": "Macaé, RJ",
-   "link": "https://jobs.halliburton.com/job/Macae-Brasil-RJ-Maca%C3%A9-Consultor-de-Opera%C3%A7%C3%B5es-%28Completion-Tools%29-RJ-27930-070/1458853000/",
+   "link": "https://jobs.halliburton.com/job/Macae-Brasil-RJ-Maca%C3%A9-Consultor-de-Opera%C3%A7%C3%B5es-%28Completion-Tools%29-RJ-27930-070/1459859900/",
    "regime": "Onshore",
    "area": "Outras",
    "tema": "geral",
@@ -9692,11 +9874,11 @@
    ]
   },
   {
-   "id": "halliburton-tecnico-de-seguran-a-hse-37194",
+   "id": "halliburton-tecnico-de-seguran-a-hse-41726",
    "titulo": "Tecnico de Segurança [HSE]",
    "empresa": "Halliburton",
-   "local": "Catu, BA",
-   "link": "https://jobs.halliburton.com/job/Catu-BR-Maca%C3%A9-Tecnico-de-Seguran%C3%A7a-HSE-BA-48110-000/1457999600/",
+   "local": "Macaé, RJ",
+   "link": "https://jobs.halliburton.com/job/Macae-BR-Maca%C3%A9-Tecnico-de-Seguran%C3%A7a-HSE-RJ-27930-070/1457999400/",
    "regime": "Onshore",
    "area": "Segurança",
    "tema": "seguranca",
@@ -9718,11 +9900,11 @@
    ]
   },
   {
-   "id": "halliburton-tecnico-de-seguran-a-hse-41726",
+   "id": "halliburton-tecnico-de-seguran-a-hse-37194",
    "titulo": "Tecnico de Segurança [HSE]",
    "empresa": "Halliburton",
-   "local": "Macaé, RJ",
-   "link": "https://jobs.halliburton.com/job/Macae-BR-Maca%C3%A9-Tecnico-de-Seguran%C3%A7a-HSE-RJ-27930-070/1457999400/",
+   "local": "Catu, BA",
+   "link": "https://jobs.halliburton.com/job/Catu-BR-Maca%C3%A9-Tecnico-de-Seguran%C3%A7a-HSE-BA-48110-000/1457999600/",
    "regime": "Onshore",
    "area": "Segurança",
    "tema": "seguranca",
@@ -12262,6 +12444,32 @@
     [
      "sMTU-gjxcLU",
      "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ]
+   ]
+  },
+  {
+   "id": "oceanpact-analista-ambiental-pleno-maca-87756",
+   "titulo": "Analista Ambiental Pleno - Macaé",
+   "empresa": "OceanPact",
+   "local": "Brasil",
+   "link": "https://oceanpact.inhire.com.br/vagas/26a527cc-2755-4dbe-bfd8-b531222beb23",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-12-26",
+   "videos": [
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ],
+    [
+     "eHqY18dRP8Q",
+     "As perguntas que mais aparecem na entrevista e como responder."
     ]
    ]
   },
@@ -15282,32 +15490,6 @@
    ]
   },
   {
-   "id": "prio-engenheiro-a-de-dados-j-nior-pj-67396",
-   "titulo": "Engenheiro(a) de Dados Júnior (PJ)",
-   "empresa": "PRIO",
-   "local": "Rio de Janeiro, RJ",
-   "link": "https://prio.gupy.io/jobs/12783635",
-   "regime": "Onshore",
-   "area": "Engenharia",
-   "tema": "engenharia",
-   "banco": false,
-   "vistaEm": "2026-10-26",
-   "videos": [
-    [
-     "9ZlICqIBUMg",
-     "Fala de engenharia, a função desta vaga."
-    ],
-    [
-     "0uMWC3VBm8A",
-     "Fala de engenharia, a função desta vaga."
-    ],
-    [
-     "bY0r9BqrwYw",
-     "Vídeo do canal sobre a PRIO. Ajuda a chegar preparado na entrevista."
-    ]
-   ]
-  },
-  {
    "id": "prio-engenheiro-a-de-reparos-rotativos-s-nior-2505",
    "titulo": "Engenheiro(a) de Reparos Rotativos Sênior",
    "empresa": "PRIO",
@@ -15932,32 +16114,6 @@
    ]
   },
   {
-   "id": "sbm-offshore-assistant-safety-officer-88328",
-   "titulo": "Assistant Safety Officer",
-   "empresa": "SBM Offshore",
-   "local": "Rio de Janeiro, RJ",
-   "link": "https://careers.sbmoffshore.com/job/Rio-de-Janeiro-Assistant-Safety-Officer-20021-290/1379967257/",
-   "regime": "Onshore",
-   "area": "Segurança",
-   "tema": "seguranca",
-   "banco": false,
-   "vistaEm": "2026-12-12",
-   "videos": [
-    [
-     "VzHXNdUlHVA",
-     "Fala de técnico de segurança, a função desta vaga."
-    ],
-    [
-     "0uMWC3VBm8A",
-     "Fala de técnico de segurança, a função desta vaga."
-    ],
-    [
-     "fqj2M7KTR0U",
-     "Vídeo do canal sobre a SBM Offshore. Ajuda a chegar preparado na entrevista."
-    ]
-   ]
-  },
-  {
    "id": "sbm-offshore-engineering-project-manager-66364",
    "titulo": "Engineering Project Manager",
    "empresa": "SBM Offshore",
@@ -16244,6 +16400,32 @@
    ]
   },
   {
+   "id": "subsea7-contracts-manager-51099",
+   "titulo": "Contracts Manager",
+   "empresa": "Subsea7",
+   "local": "Brasil",
+   "link": "https://careers.subsea7.com/job/Kuala-Lumpur-Contracts-Manager/1382177555/",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2026-12-26",
+   "videos": [
+    [
+     "kxMbpcGcYks",
+     "Vídeo do canal sobre a Subsea7. Ajuda a chegar preparado na entrevista."
+    ],
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ]
+   ]
+  },
+  {
    "id": "subsea7-engenheira-o-s-nior-de-instala-o-42307",
    "titulo": "Engenheira(o) Sênior de Instalação",
    "empresa": "Subsea7",
@@ -16344,58 +16526,6 @@
     [
      "kxMbpcGcYks",
      "Vídeo do canal sobre a Subsea7. Ajuda a chegar preparado na entrevista."
-    ]
-   ]
-  },
-  {
-   "id": "subsea7-project-operations-manager-34347",
-   "titulo": "Project Operations Manager",
-   "empresa": "Subsea7",
-   "local": "Brasil",
-   "link": "https://careers.subsea7.com/job/Houston-Project-Operations-Manager-TX-77001/1378518555/",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-12-24",
-   "videos": [
-    [
-     "kxMbpcGcYks",
-     "Vídeo do canal sobre a Subsea7. Ajuda a chegar preparado na entrevista."
-    ],
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
-   "id": "subsea7-project-operations-manager-30190",
-   "titulo": "Project Operations Manager",
-   "empresa": "Subsea7",
-   "local": "Brasil",
-   "link": "https://careers.subsea7.com/job/Houston-Project-Operations-Manager-TX-77001/1378518455/",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-12-24",
-   "videos": [
-    [
-     "kxMbpcGcYks",
-     "Vídeo do canal sobre a Subsea7. Ajuda a chegar preparado na entrevista."
-    ],
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
     ]
    ]
   },
@@ -16556,16 +16686,16 @@
    ]
   },
   {
-   "id": "subsea7-senior-site-qc-advisor-62264",
-   "titulo": "Senior Site QC Advisor",
+   "id": "subsea7-senior-project-planner-project-planner-72262",
+   "titulo": "Senior Project Planner / Project Planner",
    "empresa": "Subsea7",
    "local": "Brasil",
-   "link": "https://careers.subsea7.com/job/Baku-Senior-Site-QC-Advisor/1382183155/",
+   "link": "https://careers.subsea7.com/job/St_-John%E2%80%99s-Senior-Project-Planner-Project-Planner/1382206355/",
    "regime": "Onshore",
    "area": "Outras",
    "tema": "geral",
    "banco": false,
-   "vistaEm": "2026-12-23",
+   "vistaEm": "2026-12-26",
    "videos": [
     [
      "kxMbpcGcYks",
@@ -16774,58 +16904,6 @@
    "tema": "engenharia",
    "banco": false,
    "vistaEm": "2026-12-18",
-   "videos": [
-    [
-     "-35oTYToV2A",
-     "Fala de eletricista, área vizinha desta vaga."
-    ],
-    [
-     "0uMWC3VBm8A",
-     "Vídeo do canal sobre a TechnipFMC. Ajuda a chegar preparado na entrevista."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
-   "id": "technipfmc-engenheiro-contr-automacao-sr-73050",
-   "titulo": "ENGENHEIRO CONTR AUTOMACAO SR",
-   "empresa": "TechnipFMC",
-   "local": "Rio de Janeiro, RJ",
-   "link": "https://careers.technipfmc.com/job/Rio-de-Janeiro-ENGENHEIRO-CONTR-AUTOMACAO-SR-RJ-21535-900/1435139400/",
-   "regime": "Onshore",
-   "area": "Elétrica e instrumentação",
-   "tema": "eletrica",
-   "banco": false,
-   "vistaEm": "2026-12-18",
-   "videos": [
-    [
-     "-35oTYToV2A",
-     "Fala de eletricista, área vizinha desta vaga."
-    ],
-    [
-     "0uMWC3VBm8A",
-     "Vídeo do canal sobre a TechnipFMC. Ajuda a chegar preparado na entrevista."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
-   "id": "technipfmc-project-engineering-lead-controls-and-automation-20706",
-   "titulo": "Project Engineering Lead - Controls and Automation",
-   "empresa": "TechnipFMC",
-   "local": "Rio de Janeiro, RJ",
-   "link": "https://careers.technipfmc.com/job/Rio-de-Janeiro-Project-Engineering-Lead-Controls-and-Automation-RJ-21535-900/1448878500/",
-   "regime": "Onshore",
-   "area": "Engenharia",
-   "tema": "engenharia",
-   "banco": false,
-   "vistaEm": "2026-11-23",
    "videos": [
     [
      "-35oTYToV2A",
@@ -17216,32 +17294,6 @@
    "tema": "geral",
    "banco": false,
    "vistaEm": "2026-11-27",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
-   "id": "vinci-energies-gerente-de-planejamento-3266",
-   "titulo": "GERENTE DE PLANEJAMENTO",
-   "empresa": "Vinci Energies",
-   "local": "Macaé, RJ",
-   "link": "https://vinci-energies.gupy.io/jobs/12987819",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-12-04",
    "videos": [
     [
      "lttRYy_P8T8",
@@ -20942,188 +20994,6 @@
     [
      "31OGhlFoE9Y",
      "Fala de hotelaria e taifa, a função desta vaga."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
-   "id": "estrutural-servi-os-industriais-engenheiro-47522",
-   "titulo": "Engenheiro",
-   "empresa": "Estrutural Serviços Industriais",
-   "local": "Brasil",
-   "link": "https://estrutural.pandape.infojobs.com.br/Detail/3965510",
-   "regime": "Onshore",
-   "area": "Engenharia",
-   "tema": "engenharia",
-   "banco": false,
-   "vistaEm": "2026-12-25",
-   "videos": [
-    [
-     "9ZlICqIBUMg",
-     "Fala de engenharia, a função desta vaga."
-    ],
-    [
-     "0uMWC3VBm8A",
-     "Fala de engenharia, a função desta vaga."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
-   "id": "estrutural-servi-os-industriais-engenheiro-de-planejamento-brasil-63258",
-   "titulo": "Engenheiro de Planejamento - Brasil",
-   "empresa": "Estrutural Serviços Industriais",
-   "local": "Brasil",
-   "link": "https://estrutural.pandape.infojobs.com.br/Detail/3291011",
-   "regime": "Onshore",
-   "area": "Engenharia",
-   "tema": "engenharia",
-   "banco": false,
-   "vistaEm": "2026-12-25",
-   "videos": [
-    [
-     "9ZlICqIBUMg",
-     "Fala de engenharia, a função desta vaga."
-    ],
-    [
-     "0uMWC3VBm8A",
-     "Fala de engenharia, a função desta vaga."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
-   "id": "estrutural-servi-os-industriais-t-cnico-de-planejamento-refinaria-paul-nia-sp-69396",
-   "titulo": "Técnico de Planejamento - Refinaria | Paulínia SP",
-   "empresa": "Estrutural Serviços Industriais",
-   "local": "Paulínia, SP",
-   "link": "https://estrutural.pandape.infojobs.com.br/Detail/3926649",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-12-25",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
-   "id": "estrutural-servi-os-industriais-t-cnico-de-planejamento-refinaria-duque-de-caxia-75034",
-   "titulo": "Técnico de Planejamento - Refinaria | Duque de Caxias RJ",
-   "empresa": "Estrutural Serviços Industriais",
-   "local": "Duque de Caxias, RJ",
-   "link": "https://estrutural.pandape.infojobs.com.br/Detail/3926558",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-12-25",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
-   "id": "estrutural-servi-os-industriais-inspetor-de-refrat-rio-obras-17426",
-   "titulo": "INSPETOR DE REFRATÁRIO - Obras",
-   "empresa": "Estrutural Serviços Industriais",
-   "local": "Laranjeiras, SE",
-   "link": "https://estrutural.pandape.infojobs.com.br/Detail/3872640",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-12-25",
-   "videos": [
-    [
-     "YTu30XI9rhg",
-     "Fala de inspeção e qualidade, a função desta vaga."
-    ],
-    [
-     "nmu4AyYiBC0",
-     "Fala de inspeção e qualidade, a função desta vaga."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
-   "id": "estrutural-servi-os-industriais-t-cnico-de-planejamento-refinaria-brasil-33849",
-   "titulo": "Técnico de Planejamento - Refinaria - Brasil",
-   "empresa": "Estrutural Serviços Industriais",
-   "local": "Brasil",
-   "link": "https://estrutural.pandape.infojobs.com.br/Detail/3290974",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-12-25",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
-   "id": "estrutural-servi-os-industriais-inspetor-de-ultrassom-paul-nia-sp-19571",
-   "titulo": "INSPETOR DE ULTRASSOM - Paulínia SP",
-   "empresa": "Estrutural Serviços Industriais",
-   "local": "Cosmópolis, SP",
-   "link": "https://estrutural.pandape.infojobs.com.br/Detail/3664087",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-12-25",
-   "videos": [
-    [
-     "YTu30XI9rhg",
-     "Fala de inspeção e qualidade, a função desta vaga."
-    ],
-    [
-     "nmu4AyYiBC0",
-     "Fala de inspeção e qualidade, a função desta vaga."
     ],
     [
      "sMTU-gjxcLU",
