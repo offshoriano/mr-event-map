@@ -1,0 +1,114 @@
+[
+ {
+  "arquivo": "/assets/banco/cais-estaleiro-selfie.jpg",
+  "descricao": "Selfie no cais de estaleiro, de macacão vermelho, rebocador ao fundo",
+  "local": "onshore",
+  "formato": "retrato",
+  "credito": "Foto: arquivo pessoal"
+ },
+ {
+  "arquivo": "/assets/banco/subsea7-fpso-flare.jpg",
+  "descricao": "Embarcado pela Subsea7, sentado na borda do navio com FPSO e flare ao fundo",
+  "local": "offshore",
+  "formato": "paisagem",
+  "credito": "Foto: arquivo pessoal"
+ },
+ {
+  "arquivo": "/assets/banco/subsea7-perfil-navio.jpg",
+  "descricao": "De perfil com capacete completo, navio de apoio no mar ao fundo",
+  "local": "offshore",
+  "formato": "paisagem",
+  "credito": "Foto: arquivo pessoal"
+ },
+ {
+  "arquivo": "/assets/banco/seven-cruzeiro-bracos-cruzados.jpg",
+  "descricao": "Polo do Seven Cruzeiro, braços cruzados, FPSO com flare ao fundo",
+  "local": "offshore",
+  "formato": "retrato",
+  "credito": "Foto: arquivo pessoal"
+ },
+ {
+  "arquivo": "/assets/banco/seven-cruzeiro-rindo.jpg",
+  "descricao": "Polo do Seven Cruzeiro, rindo na amurada, FPSO ao fundo",
+  "local": "offshore",
+  "formato": "retrato",
+  "credito": "Foto: arquivo pessoal"
+ },
+ {
+  "arquivo": "/assets/banco/seven-cruzeiro-apontando-fpso.jpg",
+  "descricao": "Polo do Seven Cruzeiro, mão apontando para o FPSO",
+  "local": "offshore",
+  "formato": "retrato",
+  "credito": "Foto: arquivo pessoal"
+ },
+ {
+  "arquivo": "/assets/banco/seven-cruzeiro-amurada.jpg",
+  "descricao": "Polo do Seven Cruzeiro, sorrindo apoiado na amurada, FPSO ao fundo",
+  "local": "offshore",
+  "formato": "retrato",
+  "credito": "Foto: arquivo pessoal"
+ },
+ {
+  "arquivo": "/assets/banco/capacete-baia.jpg",
+  "descricao": "Ajustando o capacete com abafador, mar calmo ao fundo",
+  "local": "offshore",
+  "formato": "retrato",
+  "credito": "Foto: arquivo pessoal"
+ },
+ {
+  "arquivo": "/assets/banco/baia-guanabara-perfil.jpg",
+  "descricao": "De perfil no convés na Baía de Guanabara, navio e Cristo ao fundo",
+  "local": "offshore",
+  "formato": "paisagem",
+  "credito": "Foto: arquivo pessoal"
+ },
+ {
+  "arquivo": "/assets/banco/cinto-fpso.jpg",
+  "descricao": "Com cinto de segurança e luvas na amurada, FPSO ao fundo",
+  "local": "offshore",
+  "formato": "retrato",
+  "credito": "Foto: arquivo pessoal"
+ },
+ {
+  "arquivo": "/assets/banco/p70-conves.jpg",
+  "descricao": "Sorrindo no convés com o FPSO P-70 ao fundo",
+  "local": "offshore",
+  "formato": "paisagem",
+  "credito": "Foto: arquivo pessoal"
+ },
+ {
+  "arquivo": "/assets/banco/cinto-sala-apontando.jpg",
+  "descricao": "Com cinto de segurança dentro do navio, apontando para a câmera",
+  "local": "offshore",
+  "formato": "retrato",
+  "credito": "Foto: arquivo pessoal"
+ },
+ {
+  "arquivo": "/assets/banco/briefing-rindo.jpg",
+  "descricao": "Rindo durante conversa a bordo, de macacão e rádio",
+  "local": "offshore",
+  "formato": "retrato",
+  "credito": "Foto: arquivo pessoal"
+ },
+ {
+  "arquivo": "/assets/banco/briefing-explicando.jpg",
+  "descricao": "Explicando algo a bordo, mãos abertas, de macacão e rádio",
+  "local": "offshore",
+  "formato": "retrato",
+  "credito": "Foto: arquivo pessoal"
+ },
+ {
+  "arquivo": "/assets/banco/briefing-mostrando.jpg",
+  "descricao": "Gesto de apresentação a bordo, mãos abertas",
+  "local": "offshore",
+  "formato": "retrato",
+  "credito": "Foto: arquivo pessoal"
+ },
+ {
+  "arquivo": "/assets/banco/briefing-gargalhada.jpg",
+  "descricao": "Gargalhada com a mão no peito a bordo",
+  "local": "offshore",
+  "formato": "retrato",
+  "credito": "Foto: arquivo pessoal"
+ }
+]
