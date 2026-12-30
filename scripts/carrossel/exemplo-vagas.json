@@ -1,0 +1,65 @@
+{
+ "nome": "vagas-semana",
+ "link": "mrgroup.com.br/vagas",
+ "legenda": "Tem empresa contratando para 2027 enquanto muita gente ainda está de férias.\n\nJuntei 34 vagas que entraram no site nos últimos 15 dias, em 9 frentes. Tem convés, ROV, produção, perfuração, caldeiraria e parada de refinaria.\n\nSubsea7: técnico de elétrica offshore, operador e marinheiro de convés\nTechnipFMC: operador de ROV I, operador de convés II, engenheiro VSO Jr\nAltera&Ocyan: operador de produção e de sala de controle offshore\nMODEC: supervisor de execução offshore, inspetor de fabricação, operador e supervisor de carga\nBW Energy: roustabout, production operator, utility supervisor\nOceanPact: supervisor de ROV, caldeireiro, soldador, rigger, pintor hidrojatista\nHalliburton: operador de serviços I, directional driller, assistente de operações\nNOV: field service BOP, engenheiro de confiabilidade, supervisor de produção\nEstrutural, Atlântico Sul e Perbras: planejamento de refinaria, inspetor, pintor, montador de andaime, soldador\n\nQuase todas pedem experiência. As embarcadas pedem CBSP e T-HUET em dia. Vaga pode fechar sem aviso.\n\nO link de cada vaga está no site: mrgroup.com.br/vagas (link na bio).\n\nComenta a sua profissão que eu te mostro onde ela mais aparece.\n\n#vagasoffshore #embarcado #oleoegas #vagasmacae #trabalharembarcado\n",
+ "slides": [
+  {
+   "tipo": "capa",
+   "f": "guia/img/matheus-embarcado.jpg",
+   "pos": "center 25%",
+   "cred": "Foto: arquivo pessoal",
+   "k": "Vagas da semana",
+   "h": "Tem empresa contratando <span>para 2027</span> enquanto muita gente está de férias",
+   "sub": "34 vagas em 9 frentes, publicadas no site nos últimos 15 dias. Arrasta para o lado.",
+   "chips": [
+    "Offshore",
+    "Onshore",
+    "Estaleiro e refinaria"
+   ],
+   "hs": 84
+  },
+  {
+   "tipo": "empresa",
+   "cena": "navio",
+   "tag": "Offshore e onshore",
+   "nome": "Subsea7",
+   "loc": "Vagas para o Brasil, com embarque",
+   "vagas": [
+    "Técnico(a) de Elétrica Offshore",
+    "Operador(a) de Convés",
+    "Marinheiro(a) de Convés"
+   ],
+   "leit": "<b>Leitura.</b> Convés e elétrica são vagas embarcadas. Para embarcar, CBSP e T-HUET em dia."
+  },
+  {
+   "tipo": "empresa",
+   "cena": "refinaria",
+   "tag": "Onshore",
+   "nome": "Estaleiro e refinaria",
+   "loc": "Estrutural, Atlântico Sul e Perbras",
+   "vagas": [
+    [
+     "Técnico de Planejamento de refinaria",
+     "Estrutural · Paulínia (SP)"
+    ],
+    [
+     "Soldador",
+     "Perbras · Macaé (RJ)"
+    ]
+   ],
+   "leit": "<b>Leitura.</b> Parada de refinaria conta como experiência industrial.",
+   "pequeno": true
+  },
+  {
+   "tipo": "cta",
+   "f": "guia/img/matheus-rog-e.jpg",
+   "pos": "center 30%",
+   "cred": "Foto: arquivo pessoal",
+   "k": "Todas as vagas",
+   "h": "Essas são 34 das mais de <span>700 vagas</span> abertas no site agora",
+   "corpo": "<p class=c>O site atualiza todo dia de manhã. Vaga pode fechar sem aviso.</p><p class=\"c m\" style=\"font-size:28px\">Link na bio ou direto no endereço</p>",
+   "link": "mrgroup.com.br/vagas",
+   "hs": 66
+  }
+ ]
+}
