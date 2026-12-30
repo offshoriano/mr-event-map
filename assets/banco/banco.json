@@ -286,5 +286,149 @@
   "credito": "Foto: arquivo pessoal",
   "outras_pessoas": false,
   "liberada": true
+ },
+ {
+  "arquivo": "/assets/banco/painel-eletrico-apontando.jpg",
+  "descricao": "Apontando ao lado de painel elétrico e telefone de bordo",
+  "local": "offshore",
+  "formato": "paisagem",
+  "credito": "Foto: arquivo pessoal",
+  "outras_pessoas": false,
+  "liberada": true
+ },
+ {
+  "arquivo": "/assets/banco/amurada-luvas-sorriso.jpg",
+  "descricao": "Sorrindo apoiado na amurada, de luvas, mar ao fundo",
+  "local": "offshore",
+  "formato": "retrato",
+  "credito": "Foto: arquivo pessoal",
+  "outras_pessoas": false,
+  "liberada": true
+ },
+ {
+  "arquivo": "/assets/banco/amurada-apontando-camera.jpg",
+  "descricao": "Apontando para a câmera no convés, mar ao fundo",
+  "local": "offshore",
+  "formato": "paisagem",
+  "credito": "Foto: arquivo pessoal",
+  "outras_pessoas": false,
+  "liberada": true
+ },
+ {
+  "arquivo": "/assets/banco/conves-fpsos-horizonte.jpg",
+  "descricao": "Mãos abertas no convés, dois FPSOs no horizonte",
+  "local": "offshore",
+  "formato": "paisagem",
+  "credito": "Foto: arquivo pessoal",
+  "outras_pessoas": false,
+  "liberada": true
+ },
+ {
+  "arquivo": "/assets/banco/conves-olhando-lado.jpg",
+  "descricao": "Em pé no convés olhando para o lado, FPSO no horizonte",
+  "local": "offshore",
+  "formato": "paisagem",
+  "credito": "Foto: arquivo pessoal",
+  "outras_pessoas": false,
+  "liberada": true
+ },
+ {
+  "arquivo": "/assets/banco/perfil-rindo-capacete.jpg",
+  "descricao": "De perfil rindo, capacete e macacão da Subsea7",
+  "local": "offshore",
+  "formato": "retrato",
+  "credito": "Foto: arquivo pessoal",
+  "outras_pessoas": false,
+  "liberada": true
+ },
+ {
+  "arquivo": "/assets/banco/gargalhada-conves.jpg",
+  "descricao": "Gargalhada no convés, macacão da Subsea7",
+  "local": "offshore",
+  "formato": "retrato",
+  "credito": "Foto: arquivo pessoal",
+  "outras_pessoas": false,
+  "liberada": true
+ },
+ {
+  "arquivo": "/assets/banco/capacete-faina-mecanico.jpg",
+  "descricao": "Olhando para baixo, capacete Faina Mecânico com o nome",
+  "local": "offshore",
+  "formato": "retrato",
+  "credito": "Foto: arquivo pessoal",
+  "outras_pessoas": false,
+  "liberada": true
+ },
+ {
+  "arquivo": "/assets/banco/escada-guindaste.jpg",
+  "descricao": "Sentado na escada de acesso, gancho de guindaste acima",
+  "local": "offshore",
+  "formato": "retrato",
+  "credito": "Foto: arquivo pessoal",
+  "outras_pessoas": false,
+  "liberada": true
+ },
+ {
+  "arquivo": "/assets/banco/ponte-rio-niteroi.jpg",
+  "descricao": "Braços cruzados no convés, ponte Rio-Niterói ao fundo",
+  "local": "offshore",
+  "formato": "retrato",
+  "credito": "Foto: arquivo pessoal",
+  "outras_pessoas": false,
+  "liberada": true
+ },
+ {
+  "arquivo": "/assets/banco/pao-de-acucar-sorriso.jpg",
+  "descricao": "Sorrindo no convés, Pão de Açúcar ao fundo",
+  "local": "offshore",
+  "formato": "retrato",
+  "credito": "Foto: arquivo pessoal",
+  "outras_pessoas": false,
+  "liberada": true
+ },
+ {
+  "arquivo": "/assets/banco/pao-de-acucar-rindo.jpg",
+  "descricao": "Rindo de lado, Pão de Açúcar ao fundo",
+  "local": "offshore",
+  "formato": "retrato",
+  "credito": "Foto: arquivo pessoal",
+  "outras_pessoas": false,
+  "liberada": true
+ },
+ {
+  "arquivo": "/assets/banco/olhando-p76-tanque.jpg",
+  "descricao": "De costas olhando o FPSO P-76 e um navio aliviador",
+  "local": "offshore",
+  "formato": "paisagem",
+  "credito": "Foto: arquivo pessoal",
+  "outras_pessoas": false,
+  "liberada": true
+ },
+ {
+  "arquivo": "/assets/banco/p76-amurada.jpg",
+  "descricao": "Sentado na amurada, FPSO P-76 e navio aliviador ao fundo",
+  "local": "offshore",
+  "formato": "paisagem",
+  "credito": "Foto: arquivo pessoal",
+  "outras_pessoas": false,
+  "liberada": true
+ },
+ {
+  "arquivo": "/assets/banco/por-do-sol-oracao.jpg",
+  "descricao": "Silhueta em oração no pôr do sol a bordo",
+  "local": "offshore",
+  "formato": "paisagem",
+  "credito": "Foto: arquivo pessoal",
+  "outras_pessoas": false,
+  "liberada": true
+ },
+ {
+  "arquivo": "/assets/banco/sala-controle-rov.jpg",
+  "descricao": "Na cadeira de pilotagem da sala de controle do ROV",
+  "local": "offshore",
+  "formato": "paisagem",
+  "credito": "Foto: arquivo pessoal",
+  "outras_pessoas": false,
+  "liberada": true
  }
 ]
