@@ -4,111 +4,287 @@
   "descricao": "Selfie no cais de estaleiro, de macacão vermelho, rebocador ao fundo",
   "local": "onshore",
   "formato": "retrato",
-  "credito": "Foto: arquivo pessoal"
+  "credito": "Foto: arquivo pessoal",
+  "liberada": true,
+  "outras_pessoas": false
  },
  {
   "arquivo": "/assets/banco/subsea7-fpso-flare.jpg",
   "descricao": "Embarcado pela Subsea7, sentado na borda do navio com FPSO e flare ao fundo",
   "local": "offshore",
   "formato": "paisagem",
-  "credito": "Foto: arquivo pessoal"
+  "credito": "Foto: arquivo pessoal",
+  "liberada": true,
+  "outras_pessoas": false
  },
  {
   "arquivo": "/assets/banco/subsea7-perfil-navio.jpg",
   "descricao": "De perfil com capacete completo, navio de apoio no mar ao fundo",
   "local": "offshore",
   "formato": "paisagem",
-  "credito": "Foto: arquivo pessoal"
+  "credito": "Foto: arquivo pessoal",
+  "liberada": true,
+  "outras_pessoas": false
  },
  {
   "arquivo": "/assets/banco/seven-cruzeiro-bracos-cruzados.jpg",
   "descricao": "Polo do Seven Cruzeiro, braços cruzados, FPSO com flare ao fundo",
   "local": "offshore",
   "formato": "retrato",
-  "credito": "Foto: arquivo pessoal"
+  "credito": "Foto: arquivo pessoal",
+  "liberada": true,
+  "outras_pessoas": false
  },
  {
   "arquivo": "/assets/banco/seven-cruzeiro-rindo.jpg",
   "descricao": "Polo do Seven Cruzeiro, rindo na amurada, FPSO ao fundo",
   "local": "offshore",
   "formato": "retrato",
-  "credito": "Foto: arquivo pessoal"
+  "credito": "Foto: arquivo pessoal",
+  "liberada": true,
+  "outras_pessoas": false
  },
  {
   "arquivo": "/assets/banco/seven-cruzeiro-apontando-fpso.jpg",
   "descricao": "Polo do Seven Cruzeiro, mão apontando para o FPSO",
   "local": "offshore",
   "formato": "retrato",
-  "credito": "Foto: arquivo pessoal"
+  "credito": "Foto: arquivo pessoal",
+  "liberada": true,
+  "outras_pessoas": false
  },
  {
   "arquivo": "/assets/banco/seven-cruzeiro-amurada.jpg",
   "descricao": "Polo do Seven Cruzeiro, sorrindo apoiado na amurada, FPSO ao fundo",
   "local": "offshore",
   "formato": "retrato",
-  "credito": "Foto: arquivo pessoal"
+  "credito": "Foto: arquivo pessoal",
+  "liberada": true,
+  "outras_pessoas": false
  },
  {
   "arquivo": "/assets/banco/capacete-baia.jpg",
   "descricao": "Ajustando o capacete com abafador, mar calmo ao fundo",
   "local": "offshore",
   "formato": "retrato",
-  "credito": "Foto: arquivo pessoal"
+  "credito": "Foto: arquivo pessoal",
+  "liberada": true,
+  "outras_pessoas": false
  },
  {
   "arquivo": "/assets/banco/baia-guanabara-perfil.jpg",
   "descricao": "De perfil no convés na Baía de Guanabara, navio e Cristo ao fundo",
   "local": "offshore",
   "formato": "paisagem",
-  "credito": "Foto: arquivo pessoal"
+  "credito": "Foto: arquivo pessoal",
+  "liberada": true,
+  "outras_pessoas": false
  },
  {
   "arquivo": "/assets/banco/cinto-fpso.jpg",
   "descricao": "Com cinto de segurança e luvas na amurada, FPSO ao fundo",
   "local": "offshore",
   "formato": "retrato",
-  "credito": "Foto: arquivo pessoal"
+  "credito": "Foto: arquivo pessoal",
+  "liberada": true,
+  "outras_pessoas": false
  },
  {
   "arquivo": "/assets/banco/p70-conves.jpg",
   "descricao": "Sorrindo no convés com o FPSO P-70 ao fundo",
   "local": "offshore",
   "formato": "paisagem",
-  "credito": "Foto: arquivo pessoal"
+  "credito": "Foto: arquivo pessoal",
+  "liberada": true,
+  "outras_pessoas": false
  },
  {
   "arquivo": "/assets/banco/cinto-sala-apontando.jpg",
   "descricao": "Com cinto de segurança dentro do navio, apontando para a câmera",
   "local": "offshore",
   "formato": "retrato",
-  "credito": "Foto: arquivo pessoal"
+  "credito": "Foto: arquivo pessoal",
+  "liberada": true,
+  "outras_pessoas": false
  },
  {
   "arquivo": "/assets/banco/briefing-rindo.jpg",
   "descricao": "Rindo durante conversa a bordo, de macacão e rádio",
   "local": "offshore",
   "formato": "retrato",
-  "credito": "Foto: arquivo pessoal"
+  "credito": "Foto: arquivo pessoal",
+  "liberada": true,
+  "outras_pessoas": false
  },
  {
   "arquivo": "/assets/banco/briefing-explicando.jpg",
   "descricao": "Explicando algo a bordo, mãos abertas, de macacão e rádio",
   "local": "offshore",
   "formato": "retrato",
-  "credito": "Foto: arquivo pessoal"
+  "credito": "Foto: arquivo pessoal",
+  "liberada": true,
+  "outras_pessoas": false
  },
  {
   "arquivo": "/assets/banco/briefing-mostrando.jpg",
   "descricao": "Gesto de apresentação a bordo, mãos abertas",
   "local": "offshore",
   "formato": "retrato",
-  "credito": "Foto: arquivo pessoal"
+  "credito": "Foto: arquivo pessoal",
+  "liberada": true,
+  "outras_pessoas": false
  },
  {
   "arquivo": "/assets/banco/briefing-gargalhada.jpg",
   "descricao": "Gargalhada com a mão no peito a bordo",
   "local": "offshore",
   "formato": "retrato",
-  "credito": "Foto: arquivo pessoal"
+  "credito": "Foto: arquivo pessoal",
+  "liberada": true,
+  "outras_pessoas": false
+ },
+ {
+  "arquivo": "/assets/banco/rog-e-tela-drone.jpg",
+  "descricao": "Rosto do Matheus na tela do controle de drone, Rio Oil & Gas (ROG.e)",
+  "local": "evento",
+  "formato": "retrato",
+  "credito": "a confirmar",
+  "outras_pessoas": false,
+  "liberada": false
+ },
+ {
+  "arquivo": "/assets/banco/rog-e-laptop-conversa.jpg",
+  "descricao": "Conversa diante de um notebook em estande, ROG.e",
+  "local": "evento",
+  "formato": "retrato",
+  "credito": "a confirmar",
+  "outras_pessoas": true,
+  "liberada": false
+ },
+ {
+  "arquivo": "/assets/banco/rog-e-tablet-conversa.jpg",
+  "descricao": "Olhando um tablet com um visitante, ROG.e",
+  "local": "evento",
+  "formato": "retrato",
+  "credito": "a confirmar",
+  "outras_pessoas": true,
+  "liberada": false
+ },
+ {
+  "arquivo": "/assets/banco/rog-e-brinde.jpg",
+  "descricao": "Brinde com Jan Lomholdt (M&O Partners), ROG.e",
+  "local": "evento",
+  "formato": "retrato",
+  "credito": "a confirmar",
+  "outras_pessoas": true,
+  "liberada": false
+ },
+ {
+  "arquivo": "/assets/banco/rog-e-estande-ikm.jpg",
+  "descricao": "Conversa no estande da IKM, ROG.e",
+  "local": "evento",
+  "formato": "retrato",
+  "credito": "a confirmar",
+  "outras_pessoas": true,
+  "liberada": false
+ },
+ {
+  "arquivo": "/assets/banco/rog-e-networking.jpg",
+  "descricao": "Conversa com executivo no pavilhão, ROG.e",
+  "local": "evento",
+  "formato": "retrato",
+  "credito": "a confirmar",
+  "outras_pessoas": true,
+  "liberada": false
+ },
+ {
+  "arquivo": "/assets/banco/rog-e-fone-traducao.jpg",
+  "descricao": "De terno e fone de tradução no pavilhão, ROG.e",
+  "local": "evento",
+  "formato": "retrato",
+  "credito": "a confirmar",
+  "outras_pessoas": false,
+  "liberada": false
+ },
+ {
+  "arquivo": "/assets/banco/heliponto-fpso-bracos-cruzados.jpg",
+  "descricao": "Braços cruzados no heliponto, FPSO ao fundo",
+  "local": "offshore",
+  "formato": "retrato",
+  "credito": "Foto: arquivo pessoal",
+  "outras_pessoas": false,
+  "liberada": true
+ },
+ {
+  "arquivo": "/assets/banco/heliponto-fpso-pensando.jpg",
+  "descricao": "Mão no queixo, sorrindo, FPSO ao fundo",
+  "local": "offshore",
+  "formato": "retrato",
+  "credito": "Foto: arquivo pessoal",
+  "outras_pessoas": false,
+  "liberada": true
+ },
+ {
+  "arquivo": "/assets/banco/heliponto-fpso-sorriso.jpg",
+  "descricao": "Sorriso de lado no heliponto, FPSO ao fundo",
+  "local": "offshore",
+  "formato": "retrato",
+  "credito": "Foto: arquivo pessoal",
+  "outras_pessoas": false,
+  "liberada": true
+ },
+ {
+  "arquivo": "/assets/banco/heliponto-fpso-sol.jpg",
+  "descricao": "Olhos fechados ao sol, FPSO ao fundo",
+  "local": "offshore",
+  "formato": "retrato",
+  "credito": "Foto: arquivo pessoal",
+  "outras_pessoas": false,
+  "liberada": true
+ },
+ {
+  "arquivo": "/assets/banco/heliponto-fpso-centro.jpg",
+  "descricao": "Braços cruzados no centro da foto, FPSO ao fundo",
+  "local": "offshore",
+  "formato": "retrato",
+  "credito": "Foto: arquivo pessoal",
+  "outras_pessoas": false,
+  "liberada": true
+ },
+ {
+  "arquivo": "/assets/banco/seven-pacific-frente.jpg",
+  "descricao": "Na frente do Seven Pacific (Subsea7), braços cruzados",
+  "local": "offshore",
+  "formato": "retrato",
+  "credito": "Foto: arquivo pessoal",
+  "outras_pessoas": false,
+  "liberada": true
+ },
+ {
+  "arquivo": "/assets/banco/seven-pacific-olhando.jpg",
+  "descricao": "Olhando para o lado com o Seven Pacific ao fundo",
+  "local": "offshore",
+  "formato": "retrato",
+  "credito": "Foto: arquivo pessoal",
+  "outras_pessoas": false,
+  "liberada": true
+ },
+ {
+  "arquivo": "/assets/banco/seven-pacific-conves.jpg",
+  "descricao": "Corpo inteiro no convés, Seven Pacific ao lado",
+  "local": "offshore",
+  "formato": "retrato",
+  "credito": "Foto: arquivo pessoal",
+  "outras_pessoas": false,
+  "liberada": true
+ },
+ {
+  "arquivo": "/assets/banco/oficina-bordo-cinto.jpg",
+  "descricao": "Na oficina de bordo com cinto de segurança e luva",
+  "local": "offshore",
+  "formato": "retrato",
+  "credito": "Foto: arquivo pessoal",
+  "outras_pessoas": false,
+  "liberada": true
  }
 ]
