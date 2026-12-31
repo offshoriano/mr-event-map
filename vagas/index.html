@@ -372,13 +372,16 @@ function endereco(v){
   if (v.cep) a.postalCode = v.cep;
   return a;
 }
+// Vaga sem prazo divulgado: o Google pede uma data de validade; usamos 45 dias depois da publicação.
+// A vaga sai da página antes disso se a empresa fechar, e a data se renova se ela continuar aberta.
+function validade(d){ const t = new Date((d || hoje) + 'T12:00'); t.setDate(t.getDate() + 45); const r = t.toISOString().slice(0,10); return r < hoje ? new Date(Date.now() + 15*864e5).toISOString().slice(0,10) : r; }
 function jsonLd(lista){
   const s = document.createElement('script');
   s.type = 'application/ld+json';
   s.textContent = JSON.stringify(lista.map(v => ({
     '@context':'https://schema.org/', '@type':'JobPosting',
     title:v.titulo, description: v.descricao ? `<p>${v.descricao.replace(/\n+/g, '</p><p>')}</p>` : `<p>${v.resumo}</p><ul>${(v.atividades||[]).map(a=>`<li>${a}</li>`).join('')}</ul><p>Requisitos:</p><ul>${(v.requisitos||[]).map(a=>`<li>${a}</li>`).join('')}</ul>`,
-    datePosted:v.publicada, validThrough:v.inscricoesAte ? v.inscricoesAte + 'T23:59' : undefined,
+    datePosted:v.publicada, validThrough:(v.inscricoesAte || validade(v.publicada)) + 'T23:59',
     employmentType:'FULL_TIME', hiringOrganization:{'@type':'Organization', name:v.empresa},
     jobLocation:{'@type':'Place', address: endereco(v)},
     // Salário só entra quando a empresa divulgou (campo salario: {min, max, unidade} no JSON da vaga)
