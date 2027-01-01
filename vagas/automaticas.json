@@ -1,14 +1,14 @@
 {
- "atualizado": "2026-12-31T18:00:00+00:00",
+ "atualizado": "2027-01-01T18:41:23+00:00",
  "fontes": [
   {
    "empresa": "PRIO",
-   "vagas": 4,
+   "vagas": 3,
    "ok": true
   },
   {
    "empresa": "Brava Energia",
-   "vagas": 19,
+   "vagas": 18,
    "ok": true
   },
   {
@@ -18,17 +18,17 @@
   },
   {
    "empresa": "Foresea",
-   "vagas": 6,
+   "vagas": 0,
    "ok": true
   },
   {
    "empresa": "MODEC",
-   "vagas": 5,
+   "vagas": 3,
    "ok": true
   },
   {
    "empresa": "Perbras",
-   "vagas": 44,
+   "vagas": 32,
    "ok": true
   },
   {
@@ -58,12 +58,12 @@
   },
   {
    "empresa": "Kaefer",
-   "vagas": 8,
+   "vagas": 7,
    "ok": true
   },
   {
    "empresa": "Macnor Marine",
-   "vagas": 10,
+   "vagas": 6,
    "ok": true
   },
   {
@@ -103,12 +103,12 @@
   },
   {
    "empresa": "TechnipFMC",
-   "vagas": 11,
+   "vagas": 9,
    "ok": true
   },
   {
    "empresa": "Subsea7",
-   "vagas": 20,
+   "vagas": 17,
    "ok": true
   },
   {
@@ -118,18 +118,18 @@
   },
   {
    "empresa": "Baker Hughes",
-   "vagas": 6,
-   "ok": true
+   "vagas": 0,
+   "ok": false
   },
   {
    "empresa": "Shell",
-   "vagas": 3,
-   "ok": true
+   "vagas": 0,
+   "ok": false
   },
   {
    "empresa": "Equinor",
-   "vagas": 2,
-   "ok": true
+   "vagas": 0,
+   "ok": false
   },
   {
    "empresa": "Noble",
@@ -138,23 +138,23 @@
   },
   {
    "empresa": "Fugro",
-   "vagas": 6,
-   "ok": true
+   "vagas": 0,
+   "ok": false
   },
   {
    "empresa": "Repsol Sinopec",
    "vagas": 0,
-   "ok": true
+   "ok": false
   },
   {
    "empresa": "Transocean",
-   "vagas": 2,
-   "ok": true
+   "vagas": 0,
+   "ok": false
   },
   {
    "empresa": "Bristow",
-   "vagas": 2,
-   "ok": true
+   "vagas": 0,
+   "ok": false
   },
   {
    "empresa": "NOV",
@@ -183,7 +183,7 @@
   },
   {
    "empresa": "Oceânica",
-   "vagas": 36,
+   "vagas": 35,
    "ok": true
   },
   {
@@ -203,7 +203,7 @@
   },
   {
    "empresa": "Mota-Engil",
-   "vagas": 10,
+   "vagas": 12,
    "ok": true
   },
   {
@@ -284,7 +284,7 @@
   {
    "empresa": "Framo Do Brasil Ltda",
    "vagas": 0,
-   "ok": true
+   "ok": false
   },
   {
    "empresa": "Iconic Lubrificantes S/A",
@@ -349,7 +349,7 @@
   {
    "empresa": "Damen",
    "vagas": 0,
-   "ok": true
+   "ok": false
   },
   {
    "empresa": "DNV",
@@ -359,7 +359,7 @@
   {
    "empresa": "Jotun",
    "vagas": 0,
-   "ok": true
+   "ok": false
   },
   {
    "empresa": "MHWIRTH DO BRASIL EQUIPAMENTOS LTDA.",
@@ -439,7 +439,7 @@
   {
    "empresa": "Prysmian",
    "vagas": 0,
-   "ok": true
+   "ok": false
   },
   {
    "empresa": "Fluxo Soluções Integradas",
@@ -458,7 +458,7 @@
   },
   {
    "empresa": "Vinci Energies",
-   "vagas": 28,
+   "vagas": 23,
    "ok": true
   },
   {
@@ -691,7 +691,6 @@
   "sMTU-gjxcLU": "Como alinhar meu currículo para uma vaga offshore?",
   "sUpavBK4AFM": "De enfermeiro à piloto de ROV",
   "soNSsLJtOdo": "Piloto de ROV trainee - processo seletivo da fugro",
-  "wNai9-JZxOI": "LIVE 29: desvendando o programa trainee foresea (antiga ocyan)",
   "wj-tFC2Qpxs": "Como trabalhar na nov flextubos?",
   "yTeMvIeKy14": "FPSO anita garibaldi parte para bacia de campos!"
  },
@@ -1265,58 +1264,6 @@
     [
      "eHqY18dRP8Q",
      "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
-   "id": "foresea-especialista-de-perfura-o-drilling-specialist-45170",
-   "titulo": "Especialista de Perfuração / Drilling Specialist",
-   "empresa": "Foresea",
-   "local": "Macaé, RJ",
-   "link": "https://foresea.gupy.io/jobs/12686951",
-   "regime": "Offshore",
-   "area": "Perfuração e poços",
-   "tema": "pocos",
-   "banco": false,
-   "vistaEm": "2026-10-15",
-   "videos": [
-    [
-     "bFgYyXPn2Bc",
-     "Fala de sondador e equipe de perfuração, a função desta vaga."
-    ],
-    [
-     "NVZzQiqt8_w",
-     "Fala de sondador e equipe de perfuração, a função desta vaga."
-    ],
-    [
-     "wNai9-JZxOI",
-     "Vídeo do canal sobre a Foresea. Ajuda a chegar preparado na entrevista."
-    ]
-   ]
-  },
-  {
-   "id": "foresea-sondador-cyber-cyber-driller-67458",
-   "titulo": "Sondador Cyber | Cyber Driller",
-   "empresa": "Foresea",
-   "local": "Macaé, RJ",
-   "link": "https://foresea.gupy.io/jobs/12730532",
-   "regime": "Offshore",
-   "area": "Perfuração e poços",
-   "tema": "pocos",
-   "banco": false,
-   "vistaEm": "2026-10-15",
-   "videos": [
-    [
-     "bFgYyXPn2Bc",
-     "Fala de sondador e equipe de perfuração, a função desta vaga."
-    ],
-    [
-     "NVZzQiqt8_w",
-     "Fala de sondador e equipe de perfuração, a função desta vaga."
-    ],
-    [
-     "wNai9-JZxOI",
-     "Vídeo do canal sobre a Foresea. Ajuda a chegar preparado na entrevista."
     ]
    ]
   },
@@ -2795,32 +2742,6 @@
     [
      "NVZzQiqt8_w",
      "Fala de sondador e equipe de perfuração, a função desta vaga."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
-   "id": "vinci-energies-inspetor-de-solda-n1-lp-pm-us-escalador-49849",
-   "titulo": "INSPETOR DE SOLDA N1/LP/PM/US ESCALADOR",
-   "empresa": "Vinci Energies",
-   "local": "Macaé, RJ",
-   "link": "https://vinci-energies.gupy.io/jobs/12810909",
-   "regime": "Offshore",
-   "area": "Mecânica e manutenção",
-   "tema": "mecanica",
-   "banco": false,
-   "vistaEm": "2026-10-30",
-   "videos": [
-    [
-     "89nmfX5NnpI",
-     "Fala de soldador, caldeireiro e acesso por corda, a função desta vaga."
-    ],
-    [
-     "1xePUBawZBU",
-     "Fala de soldador, caldeireiro e acesso por corda, a função desta vaga."
     ],
     [
      "sMTU-gjxcLU",
@@ -8029,32 +7950,6 @@
    ]
   },
   {
-   "id": "foresea-t-cnico-de-eletr-nica-ii-electronic-technician-39701",
-   "titulo": "Técnico de Eletrônica  II | Electronic Technician",
-   "empresa": "Foresea",
-   "local": "Macaé, RJ",
-   "link": "https://foresea.gupy.io/jobs/12758918",
-   "regime": "Onshore",
-   "area": "Elétrica e instrumentação",
-   "tema": "eletrica",
-   "banco": false,
-   "vistaEm": "2026-10-15",
-   "videos": [
-    [
-     "wNai9-JZxOI",
-     "Vídeo do canal sobre a Foresea. Ajuda a chegar preparado na entrevista."
-    ],
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
    "id": "forship-almoxarife-itabora-rj-3869",
    "titulo": "Almoxarife -itaboraí-rj",
    "empresa": "Forship",
@@ -8601,11 +8496,11 @@
    ]
   },
   {
-   "id": "halliburton-assistente-de-opera-es-pipeline-and-process-services-56772",
+   "id": "halliburton-assistente-de-opera-es-pipeline-and-process-services-99500",
    "titulo": "Assistente de Operações (Pipeline and Process Services)",
    "empresa": "Halliburton",
    "local": "Macaé, RJ",
-   "link": "https://jobs.halliburton.com/job/Macae-Brasil-RJ-Maca%C3%A9-Assistente-de-Opera%C3%A7%C3%B5es-%28Pipeline-and-Process-Services%29-RJ-27930-070/1460724900/",
+   "link": "https://jobs.halliburton.com/job/Macae-Brasil-RJ-Maca%C3%A9-Assistente-de-Opera%C3%A7%C3%B5es-%28Pipeline-and-Process-Services%29-RJ-27930-070/1460731400/",
    "regime": "Onshore",
    "area": "Operação e produção",
    "tema": "operacao",
@@ -8653,11 +8548,11 @@
    ]
   },
   {
-   "id": "halliburton-assistente-de-opera-es-pipeline-and-process-services-99500",
+   "id": "halliburton-assistente-de-opera-es-pipeline-and-process-services-56772",
    "titulo": "Assistente de Operações (Pipeline and Process Services)",
    "empresa": "Halliburton",
    "local": "Macaé, RJ",
-   "link": "https://jobs.halliburton.com/job/Macae-Brasil-RJ-Maca%C3%A9-Assistente-de-Opera%C3%A7%C3%B5es-%28Pipeline-and-Process-Services%29-RJ-27930-070/1460731400/",
+   "link": "https://jobs.halliburton.com/job/Macae-Brasil-RJ-Maca%C3%A9-Assistente-de-Opera%C3%A7%C3%B5es-%28Pipeline-and-Process-Services%29-RJ-27930-070/1460724900/",
    "regime": "Onshore",
    "area": "Operação e produção",
    "tema": "operacao",
@@ -9173,11 +9068,11 @@
    ]
   },
   {
-   "id": "halliburton-landmark-22899",
+   "id": "halliburton-landmark-34577",
    "titulo": "Landmark",
    "empresa": "Halliburton",
    "local": "Rio de Janeiro, RJ",
-   "link": "https://jobs.halliburton.com/job/Rio-de-Janeiro-Brazil-RJ-Geology-Consultant-Landmark-RJ-20011-000/1449783500/",
+   "link": "https://jobs.halliburton.com/job/Rio-de-Janeiro-Brazil-RJ-Geomechanics-Consultant-Landmark-RJ-20011-000/1449788600/",
    "regime": "Onshore",
    "area": "Outras",
    "tema": "geral",
@@ -9199,11 +9094,11 @@
    ]
   },
   {
-   "id": "halliburton-landmark-34577",
+   "id": "halliburton-landmark-22899",
    "titulo": "Landmark",
    "empresa": "Halliburton",
    "local": "Rio de Janeiro, RJ",
-   "link": "https://jobs.halliburton.com/job/Rio-de-Janeiro-Brazil-RJ-Geomechanics-Consultant-Landmark-RJ-20011-000/1449788600/",
+   "link": "https://jobs.halliburton.com/job/Rio-de-Janeiro-Brazil-RJ-Geology-Consultant-Landmark-RJ-20011-000/1449783500/",
    "regime": "Onshore",
    "area": "Outras",
    "tema": "geral",
@@ -9927,32 +9822,6 @@
    ]
   },
   {
-   "id": "kaefer-analista-financeiro-contas-a-pagar-indaiatuba-sp-62421",
-   "titulo": "Analista Financeiro - Contas a Pagar - Indaiatuba/SP",
-   "empresa": "Kaefer",
-   "local": "Indaiatuba, SP",
-   "link": "https://kaeferbrasil.gupy.io/jobs/12956899",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-11-28",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
    "id": "kaefer-analista-de-controladoria-jr-reporting-indaiatuba-sp-68350",
    "titulo": "Analista de Controladoria Jr (Reporting)  - Indaiatuba/SP",
    "empresa": "Kaefer",
@@ -10577,32 +10446,6 @@
    ]
   },
   {
-   "id": "modec-almoxarife-storekeeper-77416",
-   "titulo": "ALMOXARIFE / Storekeeper",
-   "empresa": "MODEC",
-   "local": "Rio de Janeiro, RJ",
-   "link": "https://modec-br.gupy.io/jobs/13003358",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-12-08",
-   "videos": [
-    [
-     "7u0m6SwMtzc",
-     "Vídeo do canal sobre a MODEC. Ajuda a chegar preparado na entrevista."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
    "id": "modec-engenheiro-de-turnaround-execu-o-turnaround-engineer-execution-93859",
    "titulo": "ENGENHEIRO DE TURNAROUND (Execução) / Turnaround Engineer (Execution)",
    "empresa": "MODEC",
@@ -10625,32 +10468,6 @@
     [
      "7u0m6SwMtzc",
      "Vídeo do canal sobre a MODEC. Ajuda a chegar preparado na entrevista."
-    ]
-   ]
-  },
-  {
-   "id": "modec-especialista-em-controle-de-trabalho-cow-specialist-35714",
-   "titulo": "ESPECIALISTA EM CONTROLE DE TRABALHO / COW Specialist",
-   "empresa": "MODEC",
-   "local": "Rio de Janeiro, RJ",
-   "link": "https://modec-br.gupy.io/jobs/11486799",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-11-12",
-   "videos": [
-    [
-     "7u0m6SwMtzc",
-     "Vídeo do canal sobre a MODEC. Ajuda a chegar preparado na entrevista."
-    ],
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
     ]
    ]
   },
@@ -10733,32 +10550,6 @@
    ]
   },
   {
-   "id": "macnor-marine-assistente-de-servi-os-refrigera-o-hvac-48658",
-   "titulo": "Assistente de Serviços - Refrigeração (HVAC)",
-   "empresa": "Macnor Marine",
-   "local": "Niterói, RJ",
-   "link": "https://macnor.gupy.io/jobs/12923653",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-11-20",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
    "id": "macnor-marine-assistente-de-servi-os-refrigera-o-hvac-porto-do-a-u-95209",
    "titulo": "Assistente de Serviços - Refrigeração (HVAC) - Porto do Açu",
    "empresa": "Macnor Marine",
@@ -10795,58 +10586,6 @@
    "tema": "geral",
    "banco": false,
    "vistaEm": "2026-11-27",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
-   "id": "macnor-marine-estagi-rio-a-de-engenharia-90722",
-   "titulo": "Estagiário (a) de Engenharia",
-   "empresa": "Macnor Marine",
-   "local": "Niterói, RJ",
-   "link": "https://macnor.gupy.io/jobs/12934784",
-   "regime": "Onshore",
-   "area": "Engenharia",
-   "tema": "engenharia",
-   "banco": false,
-   "vistaEm": "2026-11-24",
-   "videos": [
-    [
-     "iKkxsnu9rZ8",
-     "Fala de estágio, trainee e primeiro emprego, a função desta vaga."
-    ],
-    [
-     "4eWz_1hX3OI",
-     "Fala de estágio, trainee e primeiro emprego, a função desta vaga."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
-   "id": "macnor-marine-supervisor-de-servi-os-5899",
-   "titulo": "Supervisor de Serviços",
-   "empresa": "Macnor Marine",
-   "local": "Niterói, RJ",
-   "link": "https://macnor.gupy.io/jobs/12740209",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-12-04",
    "videos": [
     [
      "lttRYy_P8T8",
@@ -11487,6 +11226,32 @@
    ]
   },
   {
+   "id": "mota-engil-analista-de-ti-39228",
+   "titulo": "Analista de TI",
+   "empresa": "Mota-Engil",
+   "local": "São Paulo, SP",
+   "link": "https://careers.mota-engil.com/job/S%C3%A3o-Paulo-Analista-de-TI-SP/1463156033/",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2027-01-01",
+   "videos": [
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ],
+    [
+     "eHqY18dRP8Q",
+     "As perguntas que mais aparecem na entrevista e como responder."
+    ]
+   ]
+  },
+  {
    "id": "mota-engil-analista-de-ti-j-nior-sistemas-67670",
    "titulo": "Analista de TI (Júnior - Sistemas)",
    "empresa": "Mota-Engil",
@@ -11639,6 +11404,32 @@
     [
      "sMTU-gjxcLU",
      "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ]
+   ]
+  },
+  {
+   "id": "mota-engil-gerente-de-comunica-ao-55269",
+   "titulo": "Gerente de Comunicaçao",
+   "empresa": "Mota-Engil",
+   "local": "São Paulo, SP",
+   "link": "https://careers.mota-engil.com/job/S%C3%A3o-Paulo-Gerente-de-Comunica%C3%A7ao-SP/1463161033/",
+   "regime": "Onshore",
+   "area": "Outras",
+   "tema": "geral",
+   "banco": false,
+   "vistaEm": "2027-01-01",
+   "videos": [
+    [
+     "lttRYy_P8T8",
+     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
+    ],
+    [
+     "sMTU-gjxcLU",
+     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
+    ],
+    [
+     "eHqY18dRP8Q",
+     "As perguntas que mais aparecem na entrevista e como responder."
     ]
    ]
   },
@@ -14451,32 +14242,6 @@
    ]
   },
   {
-   "id": "oce-nica-engenheiro-barra-da-tijuca-rio-de-janeiro-rj-4234",
-   "titulo": "Engenheiro| Barra da Tijuca - Rio de Janeiro/RJ",
-   "empresa": "Oceânica",
-   "local": "Rio de Janeiro, RJ",
-   "link": "https://sejaoceanica.gupy.io/jobs/12285515",
-   "regime": "Onshore",
-   "area": "Engenharia",
-   "tema": "engenharia",
-   "banco": false,
-   "vistaEm": "2026-11-30",
-   "videos": [
-    [
-     "9ZlICqIBUMg",
-     "Fala de engenharia, a função desta vaga."
-    ],
-    [
-     "0uMWC3VBm8A",
-     "Fala de engenharia, a função desta vaga."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
    "id": "oce-nica-especialista-jur-dico-rio-de-janeiro-rj-89899",
    "titulo": "Especialista Jurídico | Rio de Janeiro/RJ",
    "empresa": "Oceânica",
@@ -14893,32 +14658,6 @@
    ]
   },
   {
-   "id": "prio-analista-de-comunica-o-com-imprensa-s-nior-27833",
-   "titulo": "Analista de Comunicação com Imprensa Sênior",
-   "empresa": "PRIO",
-   "local": "Rio de Janeiro, RJ",
-   "link": "https://prio.gupy.io/jobs/12716037",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-12-16",
-   "videos": [
-    [
-     "bY0r9BqrwYw",
-     "Vídeo do canal sobre a PRIO. Ajuda a chegar preparado na entrevista."
-    ],
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
    "id": "prio-consultor-a-de-sistemas-pj-41904",
    "titulo": "Consultor(a) de Sistemas (PJ)",
    "empresa": "PRIO",
@@ -14993,58 +14732,6 @@
     [
      "eHqY18dRP8Q",
      "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
-   "id": "perbras-ajudante-de-manuten-o-industrial-fortaleza-ce-14980",
-   "titulo": "Ajudante de Manutenção Industrial - Fortaleza-CE",
-   "empresa": "Perbras",
-   "local": "Fortaleza, CE",
-   "link": "https://perbras.gupy.io/jobs/12890919",
-   "regime": "Onshore",
-   "area": "Mecânica e manutenção",
-   "tema": "mecanica",
-   "banco": false,
-   "vistaEm": "2026-11-14",
-   "videos": [
-    [
-     "3yOdA-HnSeg",
-     "Fala de mecânico e manutenção, a função desta vaga."
-    ],
-    [
-     "AFQCQwo_5Kc",
-     "Fala de mecânico e manutenção, a função desta vaga."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
-   "id": "perbras-caldeireiro-fortaleza-ce-72456",
-   "titulo": "Caldeireiro - Fortaleza/CE",
-   "empresa": "Perbras",
-   "local": "Fortaleza, CE",
-   "link": "https://perbras.gupy.io/jobs/12890779",
-   "regime": "Onshore",
-   "area": "Mecânica e manutenção",
-   "tema": "mecanica",
-   "banco": false,
-   "vistaEm": "2026-11-14",
-   "videos": [
-    [
-     "89nmfX5NnpI",
-     "Fala de soldador, caldeireiro e acesso por corda, a função desta vaga."
-    ],
-    [
-     "1xePUBawZBU",
-     "Fala de soldador, caldeireiro e acesso por corda, a função desta vaga."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
     ]
    ]
   },
@@ -15933,42 +15620,16 @@
    ]
   },
   {
-   "id": "subsea7-consultor-a-de-rh-pleno-administra-o-de-pessoal-15891",
-   "titulo": "Consultor(a) de RH Pleno (Administração de Pessoal)",
+   "id": "subsea7-engineer-level-i-21979",
+   "titulo": "Engineer Level I",
    "empresa": "Subsea7",
    "local": "Brasil",
-   "link": "https://careers.subsea7.com/job/Rio-de-Janeiro-Consultor%28a%29-de-RH-Pleno-%28Administra%C3%A7%C3%A3o-de-Pessoal%29/1377832655/",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-12-16",
-   "videos": [
-    [
-     "kxMbpcGcYks",
-     "Vídeo do canal sobre a Subsea7. Ajuda a chegar preparado na entrevista."
-    ],
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
-   "id": "subsea7-engenheira-o-s-nior-de-instala-o-42307",
-   "titulo": "Engenheira(o) Sênior de Instalação",
-   "empresa": "Subsea7",
-   "local": "Brasil",
-   "link": "https://careers.subsea7.com/job/Rio-de-Janeiro-Engenheira%28o%29-S%C3%AAnior-de-Instala%C3%A7%C3%A3o/1373526355/",
+   "link": "https://careers.subsea7.com/job/Rio-de-Janeiro-Engineer-Level-I/1381933155/",
    "regime": "Onshore",
    "area": "Engenharia",
    "tema": "engenharia",
    "banco": false,
-   "vistaEm": "2026-10-15",
+   "vistaEm": "2026-12-22",
    "videos": [
     [
      "9ZlICqIBUMg",
@@ -15985,16 +15646,16 @@
    ]
   },
   {
-   "id": "subsea7-engineer-level-i-21979",
-   "titulo": "Engineer Level I",
+   "id": "subsea7-materials-welding-engineer-ii-51896",
+   "titulo": "Materials & Welding Engineer II",
    "empresa": "Subsea7",
    "local": "Brasil",
-   "link": "https://careers.subsea7.com/job/Rio-de-Janeiro-Engineer-Level-I/1381933155/",
+   "link": "https://careers.subsea7.com/job/Houston-Materials-&amp;-Welding-Engineer-II-TX-77001/1379544555/",
    "regime": "Onshore",
    "area": "Engenharia",
    "tema": "engenharia",
    "banco": false,
-   "vistaEm": "2026-12-22",
+   "vistaEm": "2027-01-01",
    "videos": [
     [
      "9ZlICqIBUMg",
@@ -16115,58 +15776,6 @@
    ]
   },
   {
-   "id": "subsea7-senior-subcontract-scm-specialist-11038",
-   "titulo": "Senior Subcontract / SCM Specialist",
-   "empresa": "Subsea7",
-   "local": "Brasil",
-   "link": "https://careers.subsea7.com/job/Perth-Senior-Subcontract-SCM-Specialist/1379122655/",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-12-29",
-   "videos": [
-    [
-     "kxMbpcGcYks",
-     "Vídeo do canal sobre a Subsea7. Ajuda a chegar preparado na entrevista."
-    ],
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
-   "id": "subsea7-sr-hr-analyst-56974",
-   "titulo": "Sr HR Analyst",
-   "empresa": "Subsea7",
-   "local": "Brasil",
-   "link": "https://careers.subsea7.com/job/Rio-Das-Ostras-Sr-HR-Analyst/1380443855/",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-12-11",
-   "videos": [
-    [
-     "kxMbpcGcYks",
-     "Vídeo do canal sobre a Subsea7. Ajuda a chegar preparado na entrevista."
-    ],
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
    "id": "subsea7-t-cnico-lider-ubu-50330",
    "titulo": "Técnico Lider -UBU",
    "empresa": "Subsea7",
@@ -16271,32 +15880,6 @@
    ]
   },
   {
-   "id": "technipfmc-anl-administrativo-jr-44191",
-   "titulo": "ANL ADMINISTRATIVO JR",
-   "empresa": "TechnipFMC",
-   "local": "Vitória, Espirito Santo",
-   "link": "https://careers.technipfmc.com/job/Vit%C3%B3ria-ANL-ADMINISTRATIVO-JR-Espi-29020-300/1461214800/",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": false,
-   "vistaEm": "2026-12-24",
-   "videos": [
-    [
-     "0uMWC3VBm8A",
-     "Vídeo do canal sobre a TechnipFMC. Ajuda a chegar preparado na entrevista."
-    ],
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
    "id": "technipfmc-anl-planejamento-jr-afirmativa-pcd-25624",
    "titulo": "ANL PLANEJAMENTO JR - AFIRMATIVA PcD",
    "empresa": "TechnipFMC",
@@ -16319,32 +15902,6 @@
     [
      "eHqY18dRP8Q",
      "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
-   "id": "technipfmc-control-automation-devops-engineer-4311",
-   "titulo": "Control & Automation Devops Engineer",
-   "empresa": "TechnipFMC",
-   "local": "Rio de Janeiro, RJ",
-   "link": "https://careers.technipfmc.com/job/Rio-de-Janeiro-Control-&amp;-Automation-Devops-Engineer-RJ-21941-850/1434774800/",
-   "regime": "Onshore",
-   "area": "Engenharia",
-   "tema": "engenharia",
-   "banco": false,
-   "vistaEm": "2026-12-18",
-   "videos": [
-    [
-     "-35oTYToV2A",
-     "Fala de eletricista, área vizinha desta vaga."
-    ],
-    [
-     "0uMWC3VBm8A",
-     "Vídeo do canal sobre a TechnipFMC. Ajuda a chegar preparado na entrevista."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
     ]
    ]
   },
@@ -16692,32 +16249,6 @@
    "empresa": "Vinci Energies",
    "local": "Macaé, RJ",
    "link": "https://vinci-energies.gupy.io/jobs/13037592",
-   "regime": "Onshore",
-   "area": "Trainee e estágio",
-   "tema": "trainee",
-   "banco": false,
-   "vistaEm": "2026-12-16",
-   "videos": [
-    [
-     "iKkxsnu9rZ8",
-     "Fala de estágio, trainee e primeiro emprego, a função desta vaga."
-    ],
-    [
-     "4eWz_1hX3OI",
-     "Fala de estágio, trainee e primeiro emprego, a função desta vaga."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
-   "id": "vinci-energies-est-gio-ensino-superior-afirmativa-feminina-45475",
-   "titulo": "Estágio Ensino Superior - Afirmativa Feminina",
-   "empresa": "Vinci Energies",
-   "local": "Macaé, RJ",
-   "link": "https://vinci-energies.gupy.io/jobs/13039474",
    "regime": "Onshore",
    "area": "Trainee e estágio",
    "tema": "trainee",
@@ -17623,58 +17154,6 @@
    ]
   },
   {
-   "id": "vinci-energies-inspetor-de-solda-n1-lp-pm-escalador-35163",
-   "titulo": "INSPETOR DE SOLDA N1/LP/PM ESCALADOR",
-   "empresa": "Vinci Energies",
-   "local": "Macaé, RJ",
-   "link": "https://vinci-energies.gupy.io/jobs/12823058",
-   "regime": "Offshore",
-   "area": "Mecânica e manutenção",
-   "tema": "mecanica",
-   "banco": true,
-   "vistaEm": "2026-12-03",
-   "videos": [
-    [
-     "89nmfX5NnpI",
-     "Fala de soldador, caldeireiro e acesso por corda, a função desta vaga."
-    ],
-    [
-     "1xePUBawZBU",
-     "Fala de soldador, caldeireiro e acesso por corda, a função desta vaga."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
-   "id": "vinci-energies-soldador-tig-er-escalador-offshore-46204",
-   "titulo": "SOLDADOR TIG/ER ESCALADOR OFFSHORE",
-   "empresa": "Vinci Energies",
-   "local": "Macaé, RJ",
-   "link": "https://vinci-energies.gupy.io/jobs/12801968",
-   "regime": "Offshore",
-   "area": "Mecânica e manutenção",
-   "tema": "mecanica",
-   "banco": true,
-   "vistaEm": "2026-12-03",
-   "videos": [
-    [
-     "89nmfX5NnpI",
-     "Fala de soldador, caldeireiro e acesso por corda, a função desta vaga."
-    ],
-    [
-     "1xePUBawZBU",
-     "Fala de soldador, caldeireiro e acesso por corda, a função desta vaga."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
    "id": "altave-holding-s-a-operador-de-sistemas-de-ia-banco-de-talentos-78956",
    "titulo": "Operador de Sistemas de IA (Banco de Talentos)",
    "empresa": "Altave Holding S.A.",
@@ -17827,32 +17306,6 @@
     [
      "sMTU-gjxcLU",
      "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
-   "id": "brava-energia-banco-de-talentos-exclusivo-para-profissionais-com-defici-ncia-41007",
-   "titulo": "Banco de Talentos - Exclusivo para Profissionais com Deficiência",
-   "empresa": "Brava Energia",
-   "local": "Rio de Janeiro, RJ",
-   "link": "https://bravaenergia.gupy.io/jobs/7837117",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": true,
-   "vistaEm": "2026-10-15",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
     ]
    ]
   },
@@ -18221,84 +17674,6 @@
    ]
   },
   {
-   "id": "foresea-auxiliar-de-plataforma-plataformista-banco-de-talentos-9351",
-   "titulo": "Auxiliar de Plataforma | Plataformista (Banco de Talentos)",
-   "empresa": "Foresea",
-   "local": "Macaé, RJ",
-   "link": "https://foresea.gupy.io/jobs/10992150",
-   "regime": "Onshore",
-   "area": "Mecânica e manutenção",
-   "tema": "mecanica",
-   "banco": true,
-   "vistaEm": "2026-10-15",
-   "videos": [
-    [
-     "bFgYyXPn2Bc",
-     "Fala de sondador e equipe de perfuração, a função desta vaga."
-    ],
-    [
-     "NVZzQiqt8_w",
-     "Fala de sondador e equipe de perfuração, a função desta vaga."
-    ],
-    [
-     "wNai9-JZxOI",
-     "Vídeo do canal sobre a Foresea. Ajuda a chegar preparado na entrevista."
-    ]
-   ]
-  },
-  {
-   "id": "foresea-banco-de-talentos-cadastro-de-reserva-1711",
-   "titulo": "Banco de Talentos (cadastro de reserva)",
-   "empresa": "Foresea",
-   "local": "Macaé, RJ",
-   "link": "https://foresea.gupy.io/jobs/6460894",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": true,
-   "vistaEm": "2026-10-15",
-   "videos": [
-    [
-     "wNai9-JZxOI",
-     "Vídeo do canal sobre a Foresea. Ajuda a chegar preparado na entrevista."
-    ],
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
-   "id": "foresea-banco-de-talentos-exclusivo-para-pessoas-com-defici-ncia-pcd-36699",
-   "titulo": "Banco de Talentos - Exclusivo para Pessoas com Deficiência (PCD)",
-   "empresa": "Foresea",
-   "local": "Macaé, RJ",
-   "link": "https://foresea.gupy.io/jobs/9347746",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": true,
-   "vistaEm": "2026-10-15",
-   "videos": [
-    [
-     "wNai9-JZxOI",
-     "Vídeo do canal sobre a Foresea. Ajuda a chegar preparado na entrevista."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
    "id": "forship-1-banco-de-talentos-56386",
    "titulo": "1_banco de Talentos",
    "empresa": "Forship",
@@ -18408,32 +17783,6 @@
    "empresa": "MI Electric Brasil",
    "local": "Brasil",
    "link": "https://mielectricbrazil.pandape.infojobs.com.br/Detail/2070689",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": true,
-   "vistaEm": "2026-10-15",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
-   "id": "macnor-marine-supervisor-de-servi-os-refrigera-o-hvac-banco-de-talentos-36169",
-   "titulo": "Supervisor de Serviços - Refrigeração (HVAC) - Banco de Talentos",
-   "empresa": "Macnor Marine",
-   "local": "São João da Barra, RJ",
-   "link": "https://macnor.gupy.io/jobs/11591318",
    "regime": "Onshore",
    "area": "Outras",
    "tema": "geral",
@@ -18897,84 +18246,6 @@
    ]
   },
   {
-   "id": "perbras-banco-de-talentos-auxiliar-de-manuten-o-tfo-maca-rj-90940",
-   "titulo": "[BANCO DE TALENTOS] Auxiliar de Manutenção - TFO - Macaé/RJ",
-   "empresa": "Perbras",
-   "local": "Macaé, RJ",
-   "link": "https://perbras.gupy.io/jobs/7027866",
-   "regime": "Onshore",
-   "area": "Mecânica e manutenção",
-   "tema": "mecanica",
-   "banco": true,
-   "vistaEm": "2026-10-15",
-   "videos": [
-    [
-     "3yOdA-HnSeg",
-     "Fala de mecânico e manutenção, a função desta vaga."
-    ],
-    [
-     "AFQCQwo_5Kc",
-     "Fala de mecânico e manutenção, a função desta vaga."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
-   "id": "perbras-banco-de-talentos-engenheiro-offshore-tfo-maca-rj-76962",
-   "titulo": "[BANCO DE TALENTOS] Engenheiro Offshore - TFO - Macaé/RJ",
-   "empresa": "Perbras",
-   "local": "Macaé, RJ",
-   "link": "https://perbras.gupy.io/jobs/7026513",
-   "regime": "Onshore",
-   "area": "Engenharia",
-   "tema": "engenharia",
-   "banco": true,
-   "vistaEm": "2026-10-15",
-   "videos": [
-    [
-     "9ZlICqIBUMg",
-     "Fala de engenharia, a função desta vaga."
-    ],
-    [
-     "0uMWC3VBm8A",
-     "Fala de engenharia, a função desta vaga."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
-   "id": "perbras-banco-de-talentos-inspetor-de-manuten-o-tfo-maca-rj-25923",
-   "titulo": "[BANCO DE TALENTOS] Inspetor de Manutenção - TFO - Macaé/RJ",
-   "empresa": "Perbras",
-   "local": "Macaé, RJ",
-   "link": "https://perbras.gupy.io/jobs/7027068",
-   "regime": "Onshore",
-   "area": "Mecânica e manutenção",
-   "tema": "mecanica",
-   "banco": true,
-   "vistaEm": "2026-10-15",
-   "videos": [
-    [
-     "3yOdA-HnSeg",
-     "Fala de mecânico e manutenção, a função desta vaga."
-    ],
-    [
-     "AFQCQwo_5Kc",
-     "Fala de mecânico e manutenção, a função desta vaga."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
    "id": "perbras-banco-de-talentos-inspetor-de-pintura-industrial-fortaleza-ce-38604",
    "titulo": "[BANCO DE TALENTOS] Inspetor de Pintura Industrial - Fortaleza-CE",
    "empresa": "Perbras",
@@ -19023,110 +18294,6 @@
     [
      "sMTU-gjxcLU",
      "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
-   "id": "perbras-banco-de-talentos-operador-de-campo-rn-ce-97177",
-   "titulo": "[BANCO DE TALENTOS] OPERADOR DE CAMPO - RN/CE",
-   "empresa": "Perbras",
-   "local": "Mossoró, RN",
-   "link": "https://perbras.gupy.io/jobs/12857762",
-   "regime": "Onshore",
-   "area": "Operação e produção",
-   "tema": "operacao",
-   "banco": true,
-   "vistaEm": "2026-11-09",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
-   "id": "perbras-banco-de-talentos-operador-de-drone-rn-ce-6010",
-   "titulo": "[BANCO DE TALENTOS] OPERADOR DE DRONE - RN/CE",
-   "empresa": "Perbras",
-   "local": "Mossoró, RN",
-   "link": "https://perbras.gupy.io/jobs/12858460",
-   "regime": "Onshore",
-   "area": "Operação e produção",
-   "tema": "operacao",
-   "banco": true,
-   "vistaEm": "2026-11-09",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
-   "id": "perbras-banco-de-talentos-operador-de-esta-es-rn-ce-69438",
-   "titulo": "[BANCO DE TALENTOS] OPERADOR DE ESTAÇÕES - RN/CE",
-   "empresa": "Perbras",
-   "local": "Mossoró, RN",
-   "link": "https://perbras.gupy.io/jobs/12857894",
-   "regime": "Onshore",
-   "area": "Operação e produção",
-   "tema": "operacao",
-   "banco": true,
-   "vistaEm": "2026-11-09",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
-   "id": "perbras-banco-de-talentos-operador-de-gera-o-e-inje-o-de-vapor-rn-ce-94913",
-   "titulo": "[BANCO DE TALENTOS] OPERADOR DE GERAÇÂO E INJEÇÃO DE VAPOR- RN/CE",
-   "empresa": "Perbras",
-   "local": "Mossoró, RN",
-   "link": "https://perbras.gupy.io/jobs/12858136",
-   "regime": "Onshore",
-   "area": "Operação e produção",
-   "tema": "operacao",
-   "banco": true,
-   "vistaEm": "2026-11-09",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
     ]
    ]
   },
@@ -19391,32 +18558,6 @@
    ]
   },
   {
-   "id": "perbras-banco-de-talentos-supervisor-tfo-maca-rj-24836",
-   "titulo": "[BANCO DE TALENTOS] Supervisor - TFO - Macaé/RJ",
-   "empresa": "Perbras",
-   "local": "Macaé, RJ",
-   "link": "https://perbras.gupy.io/jobs/7026682",
-   "regime": "Onshore",
-   "area": "Outras",
-   "tema": "geral",
-   "banco": true,
-   "vistaEm": "2026-10-15",
-   "videos": [
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
    "id": "perbras-banco-de-talentos-torrista-maca-rj-89623",
    "titulo": "[BANCO DE TALENTOS] Torrista - Macaé/RJ",
    "empresa": "Perbras",
@@ -19635,58 +18776,6 @@
    "tema": "geral",
    "banco": true,
    "vistaEm": "2026-12-12",
-   "videos": [
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ],
-    [
-     "eHqY18dRP8Q",
-     "As perguntas que mais aparecem na entrevista e como responder."
-    ],
-    [
-     "lttRYy_P8T8",
-     "Como deixar o LinkedIn pronto para o recrutador que vai olhar seu perfil."
-    ]
-   ]
-  },
-  {
-   "id": "perbras-banco-de-talentos-t-cnico-de-seguran-a-do-trabalho-offshore-tfo-maca-rj-94913",
-   "titulo": "[BANCO DE TALENTOS] Técnico de Segurança do Trabalho Offshore - TFO - Macaé/RJ",
-   "empresa": "Perbras",
-   "local": "Macaé, RJ",
-   "link": "https://perbras.gupy.io/jobs/7086758",
-   "regime": "Onshore",
-   "area": "Segurança",
-   "tema": "seguranca",
-   "banco": true,
-   "vistaEm": "2026-10-15",
-   "videos": [
-    [
-     "VzHXNdUlHVA",
-     "Fala de técnico de segurança, a função desta vaga."
-    ],
-    [
-     "0uMWC3VBm8A",
-     "Fala de técnico de segurança, a função desta vaga."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
-    ]
-   ]
-  },
-  {
-   "id": "perbras-manutecne-ajudante-de-manuten-o-industrial-aracaju-se-exclusivo-pcd-52783",
-   "titulo": "[ManutecNE] Ajudante de Manutenção Industrial - Aracaju/SE Exclusivo PCD",
-   "empresa": "Perbras",
-   "local": "Aracaju, SE",
-   "link": "https://perbras.gupy.io/jobs/12767400",
-   "regime": "Onshore",
-   "area": "Mecânica e manutenção",
-   "tema": "mecanica",
-   "banco": true,
-   "vistaEm": "2026-10-22",
    "videos": [
     [
      "sMTU-gjxcLU",
@@ -20193,32 +19282,6 @@
     [
      "eHqY18dRP8Q",
      "As perguntas que mais aparecem na entrevista e como responder."
-    ]
-   ]
-  },
-  {
-   "id": "vinci-energies-caldeireiro-convencional-37560",
-   "titulo": "CALDEIREIRO - CONVENCIONAL",
-   "empresa": "Vinci Energies",
-   "local": "Macaé, RJ",
-   "link": "https://vinci-energies.gupy.io/jobs/12801870",
-   "regime": "Onshore",
-   "area": "Mecânica e manutenção",
-   "tema": "mecanica",
-   "banco": true,
-   "vistaEm": "2026-12-03",
-   "videos": [
-    [
-     "89nmfX5NnpI",
-     "Fala de soldador, caldeireiro e acesso por corda, a função desta vaga."
-    ],
-    [
-     "1xePUBawZBU",
-     "Fala de soldador, caldeireiro e acesso por corda, a função desta vaga."
-    ],
-    [
-     "sMTU-gjxcLU",
-     "Ajuste o currículo para esta vaga antes de clicar em candidatar."
     ]
    ]
   },
